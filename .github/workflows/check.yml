@@ -7,7 +7,7 @@
 # PUBLIC repo (roqia78) — GitHub Actions minutes are unlimited for
 # public repos. Each run checks ~513 products (one batch of 6) with a
 # polite 1,000 ms delay + 4 workers, about 5 min/run. All 3,075 products
-# are covered every 6 runs (every 36 hours at the 6-hour cadence). The
+# are covered every 6 runs (every 9 hours at the 90-minute cadence). The
 # faster full sweep comes from Muse's hourly full checks on the local
 # machine. FREE ONLY — no payment method on file anywhere.
 #
@@ -26,7 +26,7 @@
 #      so a failed decrypt fails LOUDLY instead of running a 0-product check.
 #   2. Runs a LIVE rotating check: DRY_RUN=0 node src/check.js --batch <N> --batches 6.
 #      src/check.js is live only when DRY_RUN=0, so the env var below is
-#      required for a live run. Batch = run index % 6 (epoch / 6h), so all
+#      required for a live run. Batch = run index % 6 (epoch / 90 min), so all
 #      products are covered every 6 runs. Live mode fetches jumia.com.eg
 #      directly (free, no paid service) via the page JSON-LD Offer price.
 #      Baselines are set ONLY from a successful first live pull (actual
@@ -50,8 +50,9 @@ name: Jumia Egypt price check (Part 1)
 
 on:
   schedule:
-    # Every 6 hours: 00, 06, 12, 18 UTC = 02, 08, 14, 20 EET
-    - cron: '0 */6 * * *'
+    # Every 90 minutes (16 runs/day): 00:00, 01:30, 03:00, 04:30, 06:00, 07:30, 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00, 22:30 UTC
+    - cron: '0 0,3,6,9,12,15,18,21 * * *'
+    - cron: '30 1,4,7,10,13,16,19,22 * * *'
   workflow_dispatch:
 
 permissions:
@@ -126,7 +127,7 @@ jobs:
         env:
           DRY_RUN: '0'
         run: |
-          BATCH=$(( ($(date -u +%s) / 21600) % 6 ))
+          BATCH=$(( ($(date -u +%s) / 5400) % 6 ))
           echo "Batch $BATCH of 6"
           node src/check.js --batch $BATCH --batches 6
 
