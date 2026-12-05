@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-05T17:57:11.168045+00:00",
-  "total": 4596,
-  "priced": 4228,
-  "blocked": 3,
+  "run_at": "2026-12-05T19:27:33.430761+00:00",
+  "total": 4714,
+  "priced": 4349,
+  "blocked": 0,
   "no_price": 0,
   "out_of_stock": 365,
-  "priced_rate": 92.0,
+  "priced_rate": 92.3,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -163,20 +163,20 @@
       "url": "https://www.jumia.com.eg/realme-earbuds-anc-38-hours-playback-bluetooth-fast-charge-t110-white-135469681.html"
     },
     {
-      "id": "jumia-135285759",
-      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
-      "baseline": 450.0,
-      "price": 249.0,
-      "drop_pct": 44.7,
-      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285759.html"
-    },
-    {
       "id": "jumia-135285762",
       "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
       "baseline": 450.0,
       "price": 249.0,
       "drop_pct": 44.7,
       "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285762.html"
+    },
+    {
+      "id": "jumia-135285759",
+      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
+      "baseline": 450.0,
+      "price": 249.0,
+      "drop_pct": 44.7,
+      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285759.html"
     },
     {
       "id": "jumia-134241663",
@@ -227,20 +227,20 @@
       "url": "https://www.jumia.com.eg/defacto-modern-fit-shirt-collar-striped-twill-long-sleeve-shirt-134483253.html"
     },
     {
-      "id": "jumia-134336576",
-      "name": "Defacto Boxy Fit NBA Golden State Warriors Licensed Long Sleeve Sweatshirt",
-      "baseline": 1359.0,
-      "price": 799.0,
-      "drop_pct": 41.2,
-      "url": "https://www.jumia.com.eg/defacto-boxy-fit-nba-golden-state-warriors-licensed-long-sleeve-sweatshirt-134336576.html"
-    },
-    {
       "id": "jumia-134660170",
       "name": "Defacto Balloon Fit Regular Hem Linen Blended Trousers",
       "baseline": 1359.0,
       "price": 799.0,
       "drop_pct": 41.2,
       "url": "https://www.jumia.com.eg/defacto-balloon-fit-regular-hem-linen-blended-trousers-134660170.html"
+    },
+    {
+      "id": "jumia-134336576",
+      "name": "Defacto Boxy Fit NBA Golden State Warriors Licensed Long Sleeve Sweatshirt",
+      "baseline": 1359.0,
+      "price": 799.0,
+      "drop_pct": 41.2,
+      "url": "https://www.jumia.com.eg/defacto-boxy-fit-nba-golden-state-warriors-licensed-long-sleeve-sweatshirt-134336576.html"
     },
     {
       "id": "jumia-135312884",
@@ -416,22 +416,22 @@
   "light_by_shard": {
     "0": {
       "light": 0,
-      "total": 1149,
+      "total": 1179,
       "rate": 0.0
     },
     "1": {
       "light": 0,
-      "total": 1149,
+      "total": 1179,
       "rate": 0.0
     },
     "2": {
       "light": 0,
-      "total": 1149,
+      "total": 1178,
       "rate": 0.0
     },
     "3": {
       "light": 0,
-      "total": 1149,
+      "total": 1178,
       "rate": 0.0
     }
   }
