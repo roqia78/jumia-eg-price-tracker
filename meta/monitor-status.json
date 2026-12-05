@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-05T05:58:45.315058+00:00",
+  "run_at": "2026-12-05T07:37:08.409980+00:00",
   "total": 3075,
   "priced": 2722,
-  "blocked": 1,
+  "blocked": 0,
   "no_price": 0,
-  "out_of_stock": 352,
+  "out_of_stock": 353,
   "priced_rate": 88.5,
   "light_pages": 0,
   "light_rate": 0.0,
@@ -273,6 +273,14 @@
       "price": 799.0,
       "drop_pct": 38.0,
       "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-mens-cargo-pants-130030513.html"
+    },
+    {
+      "id": "jumia-134242322",
+      "name": "Slim Fit Long Sleeve Linen Blend Men's Shirt",
+      "baseline": 1169.0,
+      "price": 739.0,
+      "drop_pct": 36.8,
+      "url": "https://www.jumia.com.eg/lc-waikiki-slim-fit-long-sleeve-linen-blend-mens-shirt-134242322.html"
     },
     {
       "id": "jumia-135067380",
