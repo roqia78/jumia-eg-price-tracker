@@ -1,5 +1,12 @@
 {
- "pending": {},
+ "pending": {
+  "jumia-135282036": {
+   "status": "out_of_stock",
+   "price": null,
+   "run_id": "47499940362",
+   "at": "2026-12-05T08:36:36.787948+00:00"
+  }
+ },
  "flips": [
   {
    "id": "jumia-mpg933712",
