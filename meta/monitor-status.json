@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-05T13:34:47.808897+00:00",
-  "total": 4291,
-  "priced": 3939,
-  "blocked": 2,
+  "run_at": "2026-12-05T14:54:48.909091+00:00",
+  "total": 4409,
+  "priced": 4046,
+  "blocked": 1,
   "no_price": 0,
-  "out_of_stock": 350,
+  "out_of_stock": 362,
   "priced_rate": 91.8,
   "light_pages": 0,
   "light_rate": 0.0,
@@ -416,22 +416,22 @@
   "light_by_shard": {
     "0": {
       "light": 0,
-      "total": 1073,
+      "total": 1103,
       "rate": 0.0
     },
     "1": {
       "light": 0,
-      "total": 1073,
+      "total": 1102,
       "rate": 0.0
     },
     "2": {
       "light": 0,
-      "total": 1073,
+      "total": 1102,
       "rate": 0.0
     },
     "3": {
       "light": 0,
-      "total": 1072,
+      "total": 1102,
       "rate": 0.0
     }
   }
