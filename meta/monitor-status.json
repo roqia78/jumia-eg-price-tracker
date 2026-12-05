@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-05T00:40:48.330076+00:00",
+  "run_at": "2026-12-05T04:30:41.539801+00:00",
   "total": 3075,
-  "priced": 2771,
-  "blocked": 0,
+  "priced": 2722,
+  "blocked": 1,
   "no_price": 0,
-  "out_of_stock": 304,
-  "priced_rate": 90.1,
+  "out_of_stock": 352,
+  "priced_rate": 88.5,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -145,14 +145,6 @@
       "price": 612.0,
       "drop_pct": 56.3,
       "url": "https://www.jumia.com.eg/defacto-slim-fit-v-neck-basic-100-cotton-t-shirt-135228397.html"
-    },
-    {
-      "id": "jumia-134265810",
-      "name": "Promod Floral Dressprinted",
-      "baseline": 4450.0,
-      "price": 2225.0,
-      "drop_pct": 50.0,
-      "url": "https://www.jumia.com.eg/promod-floral-dressprinted-134265810.html"
     },
     {
       "id": "jumia-135469681",
