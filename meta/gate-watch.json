@@ -1,18 +1,26 @@
 {
- "pending": {
-  "jumia-mpg933712": {
-   "status": "out_of_stock",
+ "pending": {},
+ "flips": [
+  {
+   "id": "jumia-mpg933712",
+   "expected": "out_of_stock",
    "price": null,
-   "run_id": "47469343231",
-   "at": "2026-12-05T02:45:27.694087+00:00"
+   "date": "2026-12-05",
+   "runs": [
+    "47469343231",
+    "47477103989"
+   ]
   },
-  "jumia-134639355": {
-   "status": "out_of_stock",
+  {
+   "id": "jumia-134639355",
+   "expected": "out_of_stock",
    "price": null,
-   "run_id": "47469343231",
-   "at": "2026-12-05T02:45:27.694111+00:00"
+   "date": "2026-12-05",
+   "runs": [
+    "47469343231",
+    "47477103989"
+   ]
   }
- },
- "flips": [],
+ ],
  "pinned": {}
 }

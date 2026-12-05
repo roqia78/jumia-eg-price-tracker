@@ -76,8 +76,8 @@ GOLDEN = {
     "jumia-135282036": ("https://www.jumia.com.eg/remy-marquis-paris-deodorant-spray-175ml-135282036.html", "priced", 209.0),
     "jumia-135401857": ("https://www.jumia.com.eg/fogg-agar-perfume-body-spray-for-men-120ml-135401857.html", "priced", 210.0),
     "jumia-111476467": ("https://www.jumia.com.eg/generic-m19-tws-earbuds-111476467.html", "priced", 315.0),
-    "jumia-mpg933712": ("https://www.jumia.com.eg/vacuum-sealer-90w-5-bags-generic-mpg933712.html", "priced", 1555.0),
-    "jumia-134639355": ("https://www.jumia.com.eg/trefl-manhattan-new-york-odyssey-puzzle-1000-pieces-10828-134639355.html", "priced", 730.0),
+    "jumia-mpg933712": ("https://www.jumia.com.eg/vacuum-sealer-90w-5-bags-generic-mpg933712.html", "out_of_stock", None),  # AUTO-FLIP 2026-12-05: two consecutive reads (runs 47469343231, 47477103989)
+    "jumia-134639355": ("https://www.jumia.com.eg/trefl-manhattan-new-york-odyssey-puzzle-1000-pieces-10828-134639355.html", "out_of_stock", None),  # AUTO-FLIP 2026-12-05: two consecutive reads (runs 47469343231, 47477103989)
     "jumia-135493550": ("https://www.jumia.com.eg/ibraq-tobacco-perfume-collection-set-for-men-9pcs-135493550.html", "out_of_stock", None),
 }
 
