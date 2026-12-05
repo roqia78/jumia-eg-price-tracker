@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-05T19:27:33.430761+00:00",
-  "total": 4714,
-  "priced": 4349,
+  "run_at": "2026-12-05T20:55:11.151197+00:00",
+  "total": 4752,
+  "priced": 4387,
   "blocked": 0,
   "no_price": 0,
   "out_of_stock": 365,
@@ -91,14 +91,6 @@
       "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
     },
     {
-      "id": "jumia-133178731",
-      "name": "HONEY&MILK  Whitening Deodorant 50 ml",
-      "baseline": 275.0,
-      "price": 99.0,
-      "drop_pct": 64.0,
-      "url": "https://www.jumia.com.eg/vacation-honeymilk-whitening-deodorant-50-ml-133178731.html"
-    },
-    {
       "id": "jumia-133178743",
       "name": "FRENCH LUST Whitening Deodorant 50 ml",
       "baseline": 275.0,
@@ -107,12 +99,28 @@
       "url": "https://www.jumia.com.eg/vacation-french-lust-whitening-deodorant-50-ml-133178743.html"
     },
     {
+      "id": "jumia-133178731",
+      "name": "HONEY&MILK  Whitening Deodorant 50 ml",
+      "baseline": 275.0,
+      "price": 99.0,
+      "drop_pct": 64.0,
+      "url": "https://www.jumia.com.eg/vacation-honeymilk-whitening-deodorant-50-ml-133178731.html"
+    },
+    {
       "id": "jumia-135312092",
       "name": "P8016 THERMAL RECEIPT PRINTER",
       "baseline": 4999.0,
       "price": 1822.0,
       "drop_pct": 63.6,
       "url": "https://www.jumia.com.eg/zkteco-p8016-thermal-receipt-printer-135312092.html"
+    },
+    {
+      "id": "jumia-mpg3977502",
+      "name": "Silicone Fridge Mat - Multipurpose Kitchen Masterpiece! -",
+      "baseline": 320.0,
+      "price": 117.0,
+      "drop_pct": 63.4,
+      "url": "https://www.jumia.com.eg/silicone-fridge-mat-multipurpose-kitchen-masterpiece-generic-mpg3977502.html"
     },
     {
       "id": "jumia-134874789",
@@ -163,20 +171,20 @@
       "url": "https://www.jumia.com.eg/realme-earbuds-anc-38-hours-playback-bluetooth-fast-charge-t110-white-135469681.html"
     },
     {
-      "id": "jumia-135285762",
-      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
-      "baseline": 450.0,
-      "price": 249.0,
-      "drop_pct": 44.7,
-      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285762.html"
-    },
-    {
       "id": "jumia-135285759",
       "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
       "baseline": 450.0,
       "price": 249.0,
       "drop_pct": 44.7,
       "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285759.html"
+    },
+    {
+      "id": "jumia-135285762",
+      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
+      "baseline": 450.0,
+      "price": 249.0,
+      "drop_pct": 44.7,
+      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285762.html"
     },
     {
       "id": "jumia-134241663",
@@ -211,6 +219,14 @@
       "url": "https://www.jumia.com.eg/lc-waikiki-man-jeans-134570760.html"
     },
     {
+      "id": "jumia-134839995",
+      "name": "Regular Fit Men's Jeans",
+      "baseline": 1559.0,
+      "price": 899.0,
+      "drop_pct": 42.3,
+      "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-mens-jeans-134839995.html"
+    },
+    {
       "id": "jumia-135073508",
       "name": "Crew Neck Men's T-Shirt",
       "baseline": 479.0,
@@ -227,20 +243,20 @@
       "url": "https://www.jumia.com.eg/defacto-modern-fit-shirt-collar-striped-twill-long-sleeve-shirt-134483253.html"
     },
     {
-      "id": "jumia-134660170",
-      "name": "Defacto Balloon Fit Regular Hem Linen Blended Trousers",
-      "baseline": 1359.0,
-      "price": 799.0,
-      "drop_pct": 41.2,
-      "url": "https://www.jumia.com.eg/defacto-balloon-fit-regular-hem-linen-blended-trousers-134660170.html"
-    },
-    {
       "id": "jumia-134336576",
       "name": "Defacto Boxy Fit NBA Golden State Warriors Licensed Long Sleeve Sweatshirt",
       "baseline": 1359.0,
       "price": 799.0,
       "drop_pct": 41.2,
       "url": "https://www.jumia.com.eg/defacto-boxy-fit-nba-golden-state-warriors-licensed-long-sleeve-sweatshirt-134336576.html"
+    },
+    {
+      "id": "jumia-134660170",
+      "name": "Defacto Balloon Fit Regular Hem Linen Blended Trousers",
+      "baseline": 1359.0,
+      "price": 799.0,
+      "drop_pct": 41.2,
+      "url": "https://www.jumia.com.eg/defacto-balloon-fit-regular-hem-linen-blended-trousers-134660170.html"
     },
     {
       "id": "jumia-135312884",
@@ -416,22 +432,22 @@
   "light_by_shard": {
     "0": {
       "light": 0,
-      "total": 1179,
+      "total": 1188,
       "rate": 0.0
     },
     "1": {
       "light": 0,
-      "total": 1179,
+      "total": 1188,
       "rate": 0.0
     },
     "2": {
       "light": 0,
-      "total": 1178,
+      "total": 1188,
       "rate": 0.0
     },
     "3": {
       "light": 0,
-      "total": 1178,
+      "total": 1188,
       "rate": 0.0
     }
   }
