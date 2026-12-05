@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-05T22:19:57.016120+00:00",
+  "run_at": "2026-12-05T23:19:44.325143+00:00",
   "total": 4793,
-  "priced": 4410,
-  "blocked": 1,
+  "priced": 4407,
+  "blocked": 6,
   "no_price": 0,
-  "out_of_stock": 382,
-  "priced_rate": 92.0,
+  "out_of_stock": 380,
+  "priced_rate": 91.9,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -265,14 +265,6 @@
       "price": 649.0,
       "drop_pct": 40.9,
       "url": "https://www.jumia.com.eg/vgr-v-360-digital-display-cordless-dual-sided-oneblade-trimmer-shaver-0.5-9mm-adjustable-comb-for-complete-beard-styling-body-hair-trimming-90-mins-runtime-fully-washable-ipx5-waterproof-green-135312884.html"
-    },
-    {
-      "id": "jumia-133716837",
-      "name": "Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 649.0,
-      "price": 389.0,
-      "drop_pct": 40.1,
-      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-printed-jersey-mens-t-shirt-133716837.html"
     },
     {
       "id": "jumia-135430248",
