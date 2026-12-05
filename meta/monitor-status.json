@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-05T04:30:41.539801+00:00",
+  "run_at": "2026-12-05T05:58:45.315058+00:00",
   "total": 3075,
   "priced": 2722,
   "blocked": 1,
@@ -363,8 +363,29 @@
       "url": "https://www.jumia.com.eg/usams-usams-xj13-tws-wireless-earbuds-bluetooth-5.3-dual-mic-enc-60ms-low-latency-gaming-mode-up-to-7h-playtime-black-133786410.html"
     }
   ],
-  "gate_flips_7d": 0,
-  "gate_flips": [],
+  "gate_flips_7d": 2,
+  "gate_flips": [
+    {
+      "id": "jumia-mpg933712",
+      "expected": "out_of_stock",
+      "price": null,
+      "date": "2026-12-05",
+      "runs": [
+        "47469343231",
+        "47477103989"
+      ]
+    },
+    {
+      "id": "jumia-134639355",
+      "expected": "out_of_stock",
+      "price": null,
+      "date": "2026-12-05",
+      "runs": [
+        "47469343231",
+        "47477103989"
+      ]
+    }
+  ],
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
