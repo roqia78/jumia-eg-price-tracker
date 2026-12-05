@@ -1,0 +1,18 @@
+{
+ "pending": {
+  "jumia-mpg933712": {
+   "status": "out_of_stock",
+   "price": null,
+   "run_id": "47469343231",
+   "at": "2026-12-05T02:45:27.694087+00:00"
+  },
+  "jumia-134639355": {
+   "status": "out_of_stock",
+   "price": null,
+   "run_id": "47469343231",
+   "at": "2026-12-05T02:45:27.694111+00:00"
+  }
+ },
+ "flips": [],
+ "pinned": {}
+}
