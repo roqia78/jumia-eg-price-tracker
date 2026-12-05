@@ -1,0 +1,399 @@
+{
+  "run_at": "2026-12-05T00:40:48.330076+00:00",
+  "total": 3075,
+  "priced": 2771,
+  "blocked": 0,
+  "no_price": 0,
+  "out_of_stock": 304,
+  "priced_rate": 90.1,
+  "light_pages": 0,
+  "light_rate": 0.0,
+  "duration_secs": null,
+  "candidates": [
+    {
+      "id": "jumia-130207589",
+      "name": "cto Woman Bodycon Dress Strappy Knitted Dress",
+      "baseline": 2999.0,
+      "price": 395.0,
+      "drop_pct": 86.8,
+      "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-strappy-knitted-dress-130207589.html"
+    },
+    {
+      "id": "jumia-134090814",
+      "name": "Defacto Boy Crew Neck Regular Fit Short Sleeve T-Shirt - White",
+      "baseline": 799.0,
+      "price": 145.0,
+      "drop_pct": 81.9,
+      "url": "https://www.jumia.com.eg/defacto-boy-crew-neck-regular-fit-short-sleeve-t-shirt-white-134090814.html"
+    },
+    {
+      "id": "jumia-130207556",
+      "name": "cto Woman Bodycon Dress Crew Neck Short Sleeve Knitted Dress",
+      "baseline": 2999.0,
+      "price": 562.0,
+      "drop_pct": 81.3,
+      "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-crew-neck-short-sleeve-knitted-dress-130207556.html"
+    },
+    {
+      "id": "jumia-130154082",
+      "name": "Defacto 100% Cotton Regular Fit Crew Neck Short Sleeve Basic T-Shirt Men Kids",
+      "baseline": 799.0,
+      "price": 152.0,
+      "drop_pct": 81.0,
+      "url": "https://www.jumia.com.eg/defacto-100-cotton-regular-fit-crew-neck-short-sleeve-basic-t-shirt-men-kids-130154082.html"
+    },
+    {
+      "id": "jumia-134257744",
+      "name": "Defacto Knitted Short Sleeve T-Shirt - Pink",
+      "baseline": 699.0,
+      "price": 145.0,
+      "drop_pct": 79.3,
+      "url": "https://www.jumia.com.eg/defacto-knitted-short-sleeve-t-shirt-pink-134257744.html"
+    },
+    {
+      "id": "jumia-130154100",
+      "name": "cto Man Boxy Fit Short Sleeve Knitted T-Shirt",
+      "baseline": 2499.0,
+      "price": 598.0,
+      "drop_pct": 76.1,
+      "url": "https://www.jumia.com.eg/defacto-cto-man-boxy-fit-short-sleeve-knitted-t-shirt-130154100.html"
+    },
+    {
+      "id": "jumia-130207542",
+      "name": "Defacto cto Boy Regular Fit Knitted Bottom Trousers",
+      "baseline": 2599.0,
+      "price": 638.0,
+      "drop_pct": 75.5,
+      "url": "https://www.jumia.com.eg/defacto-cto-boy-regular-fit-knitted-bottom-trousers-130207542.html"
+    },
+    {
+      "id": "jumia-130207510",
+      "name": "cto Woman Fitted Polo Neck Short Sleeve Tricot Dress",
+      "baseline": 1999.0,
+      "price": 519.0,
+      "drop_pct": 74.0,
+      "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207510.html"
+    },
+    {
+      "id": "jumia-130154037",
+      "name": "cto Man Slim Fit Chino Chino Trousers",
+      "baseline": 3499.0,
+      "price": 928.0,
+      "drop_pct": 73.5,
+      "url": "https://www.jumia.com.eg/defacto-cto-man-slim-fit-chino-chino-trousers-130154037.html"
+    },
+    {
+      "id": "jumia-130207553",
+      "name": "cto Woman Fitted Polo Neck Short Sleeve Tricot Dress",
+      "baseline": 1999.0,
+      "price": 703.0,
+      "drop_pct": 64.8,
+      "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
+    },
+    {
+      "id": "jumia-133178731",
+      "name": "HONEY&MILK  Whitening Deodorant 50 ml",
+      "baseline": 275.0,
+      "price": 99.0,
+      "drop_pct": 64.0,
+      "url": "https://www.jumia.com.eg/vacation-honeymilk-whitening-deodorant-50-ml-133178731.html"
+    },
+    {
+      "id": "jumia-133178743",
+      "name": "FRENCH LUST Whitening Deodorant 50 ml",
+      "baseline": 275.0,
+      "price": 99.0,
+      "drop_pct": 64.0,
+      "url": "https://www.jumia.com.eg/vacation-french-lust-whitening-deodorant-50-ml-133178743.html"
+    },
+    {
+      "id": "jumia-135312092",
+      "name": "P8016 THERMAL RECEIPT PRINTER",
+      "baseline": 4999.0,
+      "price": 1822.0,
+      "drop_pct": 63.6,
+      "url": "https://www.jumia.com.eg/zkteco-p8016-thermal-receipt-printer-135312092.html"
+    },
+    {
+      "id": "jumia-134874789",
+      "name": "V Neck Printed Jersey Men's T-Shirt",
+      "baseline": 959.0,
+      "price": 399.0,
+      "drop_pct": 58.4,
+      "url": "https://www.jumia.com.eg/lc-waikiki-v-neck-printed-jersey-mens-t-shirt-134874789.html"
+    },
+    {
+      "id": "jumia-134837326",
+      "name": "Standard Fit Elastic Waist Men's Trousers",
+      "baseline": 1689.0,
+      "price": 719.0,
+      "drop_pct": 57.4,
+      "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-elastic-waist-mens-trousers-134837326.html"
+    },
+    {
+      "id": "jumia-134885324",
+      "name": "Crew Neck Striped Jersey Men's T-Shirt",
+      "baseline": 1169.0,
+      "price": 499.0,
+      "drop_pct": 57.3,
+      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-striped-jersey-mens-t-shirt-134885324.html"
+    },
+    {
+      "id": "jumia-135228397",
+      "name": "Slim Fit V-Neck Basic %100 Cotton T-Shirt",
+      "baseline": 1399.0,
+      "price": 612.0,
+      "drop_pct": 56.3,
+      "url": "https://www.jumia.com.eg/defacto-slim-fit-v-neck-basic-100-cotton-t-shirt-135228397.html"
+    },
+    {
+      "id": "jumia-134265810",
+      "name": "Promod Floral Dressprinted",
+      "baseline": 4450.0,
+      "price": 2225.0,
+      "drop_pct": 50.0,
+      "url": "https://www.jumia.com.eg/promod-floral-dressprinted-134265810.html"
+    },
+    {
+      "id": "jumia-135469681",
+      "name": "Earbuds , ANC, 38 hours Playback Bluetooth, Fast Charge, T110 - White",
+      "baseline": 1799.0,
+      "price": 949.0,
+      "drop_pct": 47.2,
+      "url": "https://www.jumia.com.eg/realme-earbuds-anc-38-hours-playback-bluetooth-fast-charge-t110-white-135469681.html"
+    },
+    {
+      "id": "jumia-135285762",
+      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
+      "baseline": 450.0,
+      "price": 249.0,
+      "drop_pct": 44.7,
+      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285762.html"
+    },
+    {
+      "id": "jumia-135285759",
+      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
+      "baseline": 450.0,
+      "price": 249.0,
+      "drop_pct": 44.7,
+      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285759.html"
+    },
+    {
+      "id": "jumia-134241663",
+      "name": "Standard Fit Men's Trousers",
+      "baseline": 1949.0,
+      "price": 1079.0,
+      "drop_pct": 44.6,
+      "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-mens-trousers-134241663.html"
+    },
+    {
+      "id": "jumia-134592644",
+      "name": "Man Young Knitted - Black",
+      "baseline": 899.0,
+      "price": 509.0,
+      "drop_pct": 43.4,
+      "url": "https://www.jumia.com.eg/defacto-man-young-knitted-black-134592644.html"
+    },
+    {
+      "id": "jumia-135065511",
+      "name": "Regular Fit Waist Lace-up Textured Bermuda Shorts",
+      "baseline": 999.0,
+      "price": 570.0,
+      "drop_pct": 42.9,
+      "url": "https://www.jumia.com.eg/defacto-regular-fit-waist-lace-up-textured-bermuda-shorts-135065511.html"
+    },
+    {
+      "id": "jumia-134570760",
+      "name": "Man Jeans",
+      "baseline": 1559.0,
+      "price": 899.0,
+      "drop_pct": 42.3,
+      "url": "https://www.jumia.com.eg/lc-waikiki-man-jeans-134570760.html"
+    },
+    {
+      "id": "jumia-135073508",
+      "name": "Crew Neck Men's T-Shirt",
+      "baseline": 479.0,
+      "price": 279.0,
+      "drop_pct": 41.8,
+      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-mens-t-shirt-135073508.html"
+    },
+    {
+      "id": "jumia-134483253",
+      "name": "Defacto Modern Fit Shirt Collar Striped Twill Long Sleeve Shirt",
+      "baseline": 1199.0,
+      "price": 699.0,
+      "drop_pct": 41.7,
+      "url": "https://www.jumia.com.eg/defacto-modern-fit-shirt-collar-striped-twill-long-sleeve-shirt-134483253.html"
+    },
+    {
+      "id": "jumia-134660170",
+      "name": "Defacto Balloon Fit Regular Hem Linen Blended Trousers",
+      "baseline": 1359.0,
+      "price": 799.0,
+      "drop_pct": 41.2,
+      "url": "https://www.jumia.com.eg/defacto-balloon-fit-regular-hem-linen-blended-trousers-134660170.html"
+    },
+    {
+      "id": "jumia-134336576",
+      "name": "Defacto Boxy Fit NBA Golden State Warriors Licensed Long Sleeve Sweatshirt",
+      "baseline": 1359.0,
+      "price": 799.0,
+      "drop_pct": 41.2,
+      "url": "https://www.jumia.com.eg/defacto-boxy-fit-nba-golden-state-warriors-licensed-long-sleeve-sweatshirt-134336576.html"
+    },
+    {
+      "id": "jumia-135312884",
+      "name": "V-360 Digital Display Cordless Dual Sided OneBlade Trimmer & Shaver 0.5-9mm Adjustable Comb for com",
+      "baseline": 1099.0,
+      "price": 649.0,
+      "drop_pct": 40.9,
+      "url": "https://www.jumia.com.eg/vgr-v-360-digital-display-cordless-dual-sided-oneblade-trimmer-shaver-0.5-9mm-adjustable-comb-for-complete-beard-styling-body-hair-trimming-90-mins-runtime-fully-washable-ipx5-waterproof-green-135312884.html"
+    },
+    {
+      "id": "jumia-133716837",
+      "name": "Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 649.0,
+      "price": 389.0,
+      "drop_pct": 40.1,
+      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-printed-jersey-mens-t-shirt-133716837.html"
+    },
+    {
+      "id": "jumia-135430248",
+      "name": "B-33 In-Ear True Wireless Earbuds Bluetooth  Type-C - Black",
+      "baseline": 1000.0,
+      "price": 600.0,
+      "drop_pct": 40.0,
+      "url": "https://www.jumia.com.eg/bright-b-33-in-ear-true-wireless-earbuds-bluetooth-type-c-black-135430248.html"
+    },
+    {
+      "id": "jumia-135493223",
+      "name": "Nike Dunk High Retro High Top Sneakers Multicolor",
+      "baseline": 12500.0,
+      "price": 7600.0,
+      "drop_pct": 39.2,
+      "url": "https://www.jumia.com.eg/nike-dunk-high-retro-high-top-sneakers-multicolor-135493223.html"
+    },
+    {
+      "id": "jumia-130030513",
+      "name": "Standard Fit Men's Cargo Pants",
+      "baseline": 1289.0,
+      "price": 799.0,
+      "drop_pct": 38.0,
+      "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-mens-cargo-pants-130030513.html"
+    },
+    {
+      "id": "jumia-135067380",
+      "name": "Shirt Collar Belted Linen Blend Short Sleeve Mini Dress",
+      "baseline": 899.0,
+      "price": 570.0,
+      "drop_pct": 36.6,
+      "url": "https://www.jumia.com.eg/defacto-shirt-collar-belted-linen-blend-short-sleeve-mini-dress-135067380.html"
+    },
+    {
+      "id": "jumia-134354135",
+      "name": "Hamilton Eau De Parfum for Men, 100ml, Luxury Long Lasting Woody Floral Oriental Fragrance, Premium",
+      "baseline": 1095.0,
+      "price": 700.0,
+      "drop_pct": 36.1,
+      "url": "https://www.jumia.com.eg/sainte-valere-hamilton-eau-de-parfum-for-men-100ml-luxury-long-lasting-woody-floral-oriental-fragrance-premium-oud-lavender-patchouli-perfume-spray-elegant-mens-scent-for-daily-wear-special-occasions-gift-for-men-134354135.html"
+    },
+    {
+      "id": "jumia-135083010",
+      "name": "Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 649.0,
+      "price": 419.0,
+      "drop_pct": 35.4,
+      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-printed-jersey-mens-t-shirt-135083010.html"
+    },
+    {
+      "id": "jumia-134772532",
+      "name": "710 Loose Fit Men's Jeans",
+      "baseline": 1529.0,
+      "price": 989.0,
+      "drop_pct": 35.3,
+      "url": "https://www.jumia.com.eg/lc-waikiki-710-loose-fit-mens-jeans-134772532.html"
+    },
+    {
+      "id": "jumia-135476366",
+      "name": "LC Waikiki Suede Look Teenage Girls' Jacket",
+      "baseline": 5399.0,
+      "price": 3509.0,
+      "drop_pct": 35.0,
+      "url": "https://www.jumia.com.eg/lc-waikiki-suede-look-teenage-girls-jacket-135476366.html"
+    },
+    {
+      "id": "jumia-134861607",
+      "name": "Relaxed Fit Linen-Look Men's Trousers",
+      "baseline": 1559.0,
+      "price": 1019.0,
+      "drop_pct": 34.6,
+      "url": "https://www.jumia.com.eg/lc-waikiki-relaxed-fit-linen-look-mens-trousers-134861607.html"
+    },
+    {
+      "id": "jumia-134242444",
+      "name": "Regular Fit Long Sleeve Striped Men's Shirt",
+      "baseline": 1169.0,
+      "price": 769.0,
+      "drop_pct": 34.2,
+      "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-long-sleeve-striped-mens-shirt-134242444.html"
+    },
+    {
+      "id": "jumia-135494954",
+      "name": "Avon A Von Pur Blanca Roll On Anti Perspirant Deodorant 50Ml Pack Of 2",
+      "baseline": 450.0,
+      "price": 300.0,
+      "drop_pct": 33.3,
+      "url": "https://www.jumia.com.eg/avon-a-von-pur-blanca-roll-on-anti-perspirant-deodorant-50ml-pack-of-2-135494954.html"
+    },
+    {
+      "id": "jumia-134539350",
+      "name": "%100 Cotton Crew Neck Men's T-Shirt",
+      "baseline": 659.0,
+      "price": 449.0,
+      "drop_pct": 31.9,
+      "url": "https://www.jumia.com.eg/lc-waikiki-100-cotton-crew-neck-mens-t-shirt-134539350.html"
+    },
+    {
+      "id": "jumia-135061115",
+      "name": "Regular Fit Printed Men's Shorts Pyjamas Set",
+      "baseline": 1429.0,
+      "price": 989.0,
+      "drop_pct": 30.8,
+      "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-printed-mens-shorts-pyjamas-set-135061115.html"
+    },
+    {
+      "id": "jumia-133786410",
+      "name": "USAMS XJ13 TWS Wireless Earbuds, Bluetooth 5.3, Dual Mic ENC, 60ms Low Latency Gaming Mode, Up to 7H",
+      "baseline": 1865.0,
+      "price": 1299.0,
+      "drop_pct": 30.3,
+      "url": "https://www.jumia.com.eg/usams-usams-xj13-tws-wireless-earbuds-bluetooth-5.3-dual-mic-enc-60ms-low-latency-gaming-mode-up-to-7h-playtime-black-133786410.html"
+    }
+  ],
+  "gate_flips_7d": 0,
+  "gate_flips": [],
+  "gate_pinned": [],
+  "light_by_shard": {
+    "0": {
+      "light": 0,
+      "total": 769,
+      "rate": 0.0
+    },
+    "1": {
+      "light": 0,
+      "total": 769,
+      "rate": 0.0
+    },
+    "2": {
+      "light": 0,
+      "total": 769,
+      "rate": 0.0
+    },
+    "3": {
+      "light": 0,
+      "total": 768,
+      "rate": 0.0
+    }
+  }
+}
