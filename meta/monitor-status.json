@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-05T20:55:11.151197+00:00",
-  "total": 4752,
-  "priced": 4387,
-  "blocked": 0,
+  "run_at": "2026-12-05T22:19:57.016120+00:00",
+  "total": 4793,
+  "priced": 4410,
+  "blocked": 1,
   "no_price": 0,
-  "out_of_stock": 365,
-  "priced_rate": 92.3,
+  "out_of_stock": 382,
+  "priced_rate": 92.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -91,20 +91,20 @@
       "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
     },
     {
-      "id": "jumia-133178743",
-      "name": "FRENCH LUST Whitening Deodorant 50 ml",
-      "baseline": 275.0,
-      "price": 99.0,
-      "drop_pct": 64.0,
-      "url": "https://www.jumia.com.eg/vacation-french-lust-whitening-deodorant-50-ml-133178743.html"
-    },
-    {
       "id": "jumia-133178731",
       "name": "HONEY&MILK  Whitening Deodorant 50 ml",
       "baseline": 275.0,
       "price": 99.0,
       "drop_pct": 64.0,
       "url": "https://www.jumia.com.eg/vacation-honeymilk-whitening-deodorant-50-ml-133178731.html"
+    },
+    {
+      "id": "jumia-133178743",
+      "name": "FRENCH LUST Whitening Deodorant 50 ml",
+      "baseline": 275.0,
+      "price": 99.0,
+      "drop_pct": 64.0,
+      "url": "https://www.jumia.com.eg/vacation-french-lust-whitening-deodorant-50-ml-133178743.html"
     },
     {
       "id": "jumia-135312092",
@@ -432,22 +432,22 @@
   "light_by_shard": {
     "0": {
       "light": 0,
-      "total": 1188,
+      "total": 1199,
       "rate": 0.0
     },
     "1": {
       "light": 0,
-      "total": 1188,
+      "total": 1198,
       "rate": 0.0
     },
     "2": {
       "light": 0,
-      "total": 1188,
+      "total": 1198,
       "rate": 0.0
     },
     "3": {
       "light": 0,
-      "total": 1188,
+      "total": 1198,
       "rate": 0.0
     }
   }
