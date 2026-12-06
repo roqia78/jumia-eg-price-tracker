@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-06T07:45:20.270618+00:00",
-  "total": 4969,
-  "priced": 4580,
-  "blocked": 2,
+  "run_at": "2026-12-06T23:22:26.099926+00:00",
+  "total": 4976,
+  "priced": 4622,
+  "blocked": 0,
   "no_price": 0,
-  "out_of_stock": 387,
-  "priced_rate": 92.2,
+  "out_of_stock": 354,
+  "priced_rate": 92.9,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -17,6 +17,14 @@
       "price": 395.0,
       "drop_pct": 86.8,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-strappy-knitted-dress-130207589.html"
+    },
+    {
+      "id": "jumia-130154082",
+      "name": "Defacto 100% Cotton Regular Fit Crew Neck Short Sleeve Basic T-Shirt Men Kids",
+      "baseline": 799.0,
+      "price": 140.0,
+      "drop_pct": 82.5,
+      "url": "https://www.jumia.com.eg/defacto-100-cotton-regular-fit-crew-neck-short-sleeve-basic-t-shirt-men-kids-130154082.html"
     },
     {
       "id": "jumia-134090814",
@@ -33,14 +41,6 @@
       "price": 562.0,
       "drop_pct": 81.3,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-crew-neck-short-sleeve-knitted-dress-130207556.html"
-    },
-    {
-      "id": "jumia-130154082",
-      "name": "Defacto 100% Cotton Regular Fit Crew Neck Short Sleeve Basic T-Shirt Men Kids",
-      "baseline": 799.0,
-      "price": 152.0,
-      "drop_pct": 81.0,
-      "url": "https://www.jumia.com.eg/defacto-100-cotton-regular-fit-crew-neck-short-sleeve-basic-t-shirt-men-kids-130154082.html"
     },
     {
       "id": "jumia-134257744",
@@ -91,20 +91,12 @@
       "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
     },
     {
-      "id": "jumia-133178731",
-      "name": "HONEY&MILK  Whitening Deodorant 50 ml",
-      "baseline": 275.0,
-      "price": 99.0,
-      "drop_pct": 64.0,
-      "url": "https://www.jumia.com.eg/vacation-honeymilk-whitening-deodorant-50-ml-133178731.html"
-    },
-    {
-      "id": "jumia-133178743",
-      "name": "FRENCH LUST Whitening Deodorant 50 ml",
-      "baseline": 275.0,
-      "price": 99.0,
-      "drop_pct": 64.0,
-      "url": "https://www.jumia.com.eg/vacation-french-lust-whitening-deodorant-50-ml-133178743.html"
+      "id": "jumia-134187607",
+      "name": "Man Regular Fit Short Sleeve Polo T-Shirt - GREY",
+      "baseline": 799.0,
+      "price": 289.0,
+      "drop_pct": 63.8,
+      "url": "https://www.jumia.com.eg/defacto-man-regular-fit-short-sleeve-polo-t-shirt-grey-134187607.html"
     },
     {
       "id": "jumia-135312092",
@@ -155,6 +147,118 @@
       "url": "https://www.jumia.com.eg/defacto-slim-fit-v-neck-basic-100-cotton-t-shirt-135228397.html"
     },
     {
+      "id": "jumia-134352334",
+      "name": "Incense CHOCOLATE Oud Azraq 40g",
+      "baseline": 360.0,
+      "price": 160.0,
+      "drop_pct": 55.6,
+      "url": "https://www.jumia.com.eg/almas-incense-chocolate-oud-azraq-40g-134352334.html"
+    },
+    {
+      "id": "jumia-134352335",
+      "name": "Incense CHOCOLATE Oud Touch 40g",
+      "baseline": 360.0,
+      "price": 160.0,
+      "drop_pct": 55.6,
+      "url": "https://www.jumia.com.eg/almas-incense-chocolate-oud-touch-40g-134352335.html"
+    },
+    {
+      "id": "jumia-134353770",
+      "name": "Mega Blue MEGABLUE Eau De Parfum 100ml for Men, Long Lasting Marine Woody Aromatic Fragrance with Be",
+      "baseline": 830.0,
+      "price": 370.0,
+      "drop_pct": 55.4,
+      "url": "https://www.jumia.com.eg/sainte-valere-mega-blue-megablue-eau-de-parfum-100ml-for-men-long-lasting-marine-woody-aromatic-fragrance-with-bergamot-lemon-seaweed-white-musk-and-cedarwood-134353770.html"
+    },
+    {
+      "id": "jumia-134353094",
+      "name": "Incense Jawaher al Oud 30g",
+      "baseline": 805.0,
+      "price": 360.0,
+      "drop_pct": 55.3,
+      "url": "https://www.jumia.com.eg/almas-incense-jawaher-al-oud-30g-134353094.html"
+    },
+    {
+      "id": "jumia-134354144",
+      "name": "Sainte Valere Ronaq Al Oud 100ml Eau De Parfum Unisex, Luxury Oud Perfume, Oriental Woody Amber Frag",
+      "baseline": 1115.0,
+      "price": 500.0,
+      "drop_pct": 55.2,
+      "url": "https://www.jumia.com.eg/sainte-valere-sainte-valere-ronaq-al-oud-100ml-eau-de-parfum-unisex-luxury-oud-perfume-oriental-woody-amber-fragrance-long-lasting-strong-sillage-arabic-oud-scent-for-men-and-women-premium-signature-fragrance-134354144.html"
+    },
+    {
+      "id": "jumia-134353089",
+      "name": "Incense Oud Khususi 50g",
+      "baseline": 1110.0,
+      "price": 500.0,
+      "drop_pct": 55.0,
+      "url": "https://www.jumia.com.eg/almas-incense-oud-khususi-50g-134353089.html"
+    },
+    {
+      "id": "jumia-134354149",
+      "name": "Samaa al Oud Eau De Perfum for Unisex 100ml",
+      "baseline": 955.0,
+      "price": 430.0,
+      "drop_pct": 55.0,
+      "url": "https://www.jumia.com.eg/almas-samaa-al-oud-eau-de-perfum-for-unisex-100ml-134354149.html"
+    },
+    {
+      "id": "jumia-134833550",
+      "name": "745 Baggy Fit Men's Jean Pants",
+      "baseline": 1559.0,
+      "price": 719.0,
+      "drop_pct": 53.9,
+      "url": "https://www.jumia.com.eg/lc-waikiki-745-baggy-fit-mens-jean-pants-134833550.html"
+    },
+    {
+      "id": "jumia-135167276",
+      "name": "Defacto Crew Neck Printed Tank Top Men Kids",
+      "baseline": 179.0,
+      "price": 89.0,
+      "drop_pct": 50.3,
+      "url": "https://www.jumia.com.eg/defacto-crew-neck-printed-tank-top-men-kids-135167276.html"
+    },
+    {
+      "id": "jumia-134567454",
+      "name": "Narrow Cut Pants",
+      "baseline": 519.0,
+      "price": 259.0,
+      "drop_pct": 50.1,
+      "url": "https://www.jumia.com.eg/defacto-narrow-cut-pants-134567454.html"
+    },
+    {
+      "id": "jumia-134352332",
+      "name": "Incense Astorat Al.Oud 40g",
+      "baseline": 805.0,
+      "price": 402.5,
+      "drop_pct": 50.0,
+      "url": "https://www.jumia.com.eg/almas-incense-astorat-al.oud-40g-134352332.html"
+    },
+    {
+      "id": "jumia-133178731",
+      "name": "HONEY&MILK  Whitening Deodorant 50 ml",
+      "baseline": 275.0,
+      "price": 137.5,
+      "drop_pct": 50.0,
+      "url": "https://www.jumia.com.eg/vacation-honeymilk-whitening-deodorant-50-ml-133178731.html"
+    },
+    {
+      "id": "jumia-133178743",
+      "name": "FRENCH LUST Whitening Deodorant 50 ml",
+      "baseline": 275.0,
+      "price": 137.5,
+      "drop_pct": 50.0,
+      "url": "https://www.jumia.com.eg/vacation-french-lust-whitening-deodorant-50-ml-133178743.html"
+    },
+    {
+      "id": "jumia-133671955",
+      "name": "U Neck Jersey Men's Vest 2 Pack.",
+      "baseline": 649.0,
+      "price": 329.0,
+      "drop_pct": 49.3,
+      "url": "https://www.jumia.com.eg/lc-waikiki-u-neck-jersey-mens-vest-2-pack.-133671955.html"
+    },
+    {
       "id": "jumia-134614996",
       "name": "N/A Bristol Coloring Board Mandala Drawings 50  70 cm",
       "baseline": 47.0,
@@ -171,12 +275,12 @@
       "url": "https://www.jumia.com.eg/realme-earbuds-anc-38-hours-playback-bluetooth-fast-charge-t110-white-135469681.html"
     },
     {
-      "id": "jumia-135285762",
-      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
-      "baseline": 450.0,
-      "price": 249.0,
-      "drop_pct": 44.7,
-      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285762.html"
+      "id": "jumia-134885192",
+      "name": "Crew Neck Color Block Men's T-Shirt",
+      "baseline": 779.0,
+      "price": 429.0,
+      "drop_pct": 44.9,
+      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-color-block-mens-t-shirt-134885192.html"
     },
     {
       "id": "jumia-135285759",
@@ -185,6 +289,14 @@
       "price": 249.0,
       "drop_pct": 44.7,
       "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285759.html"
+    },
+    {
+      "id": "jumia-135285762",
+      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
+      "baseline": 450.0,
+      "price": 249.0,
+      "drop_pct": 44.7,
+      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285762.html"
     },
     {
       "id": "jumia-134241663",
@@ -219,14 +331,6 @@
       "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-mens-jeans-134839995.html"
     },
     {
-      "id": "jumia-134570760",
-      "name": "Man Jeans",
-      "baseline": 1559.0,
-      "price": 899.0,
-      "drop_pct": 42.3,
-      "url": "https://www.jumia.com.eg/lc-waikiki-man-jeans-134570760.html"
-    },
-    {
       "id": "jumia-135073508",
       "name": "Crew Neck Men's T-Shirt",
       "baseline": 479.0,
@@ -243,20 +347,20 @@
       "url": "https://www.jumia.com.eg/defacto-modern-fit-shirt-collar-striped-twill-long-sleeve-shirt-134483253.html"
     },
     {
-      "id": "jumia-134660170",
-      "name": "Defacto Balloon Fit Regular Hem Linen Blended Trousers",
-      "baseline": 1359.0,
-      "price": 799.0,
-      "drop_pct": 41.2,
-      "url": "https://www.jumia.com.eg/defacto-balloon-fit-regular-hem-linen-blended-trousers-134660170.html"
-    },
-    {
       "id": "jumia-134336576",
       "name": "Defacto Boxy Fit NBA Golden State Warriors Licensed Long Sleeve Sweatshirt",
       "baseline": 1359.0,
       "price": 799.0,
       "drop_pct": 41.2,
       "url": "https://www.jumia.com.eg/defacto-boxy-fit-nba-golden-state-warriors-licensed-long-sleeve-sweatshirt-134336576.html"
+    },
+    {
+      "id": "jumia-134660170",
+      "name": "Defacto Balloon Fit Regular Hem Linen Blended Trousers",
+      "baseline": 1359.0,
+      "price": 799.0,
+      "drop_pct": 41.2,
+      "url": "https://www.jumia.com.eg/defacto-balloon-fit-regular-hem-linen-blended-trousers-134660170.html"
     },
     {
       "id": "jumia-135312884",
@@ -424,22 +528,22 @@
   "light_by_shard": {
     "0": {
       "light": 0,
-      "total": 1243,
+      "total": 1244,
       "rate": 0.0
     },
     "1": {
       "light": 0,
-      "total": 1242,
+      "total": 1244,
       "rate": 0.0
     },
     "2": {
       "light": 0,
-      "total": 1242,
+      "total": 1244,
       "rate": 0.0
     },
     "3": {
       "light": 0,
-      "total": 1242,
+      "total": 1244,
       "rate": 0.0
     }
   }
