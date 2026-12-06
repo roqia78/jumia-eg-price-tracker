@@ -76,8 +76,8 @@ GOLDEN = {
     "jumia-135282036": ("https://www.jumia.com.eg/remy-marquis-paris-deodorant-spray-175ml-135282036.html", "out_of_stock", None),  # AUTO-FLIP 2026-12-05: two consecutive reads (runs 47499940362, 47507030110)
     "jumia-135401857": ("https://www.jumia.com.eg/fogg-agar-perfume-body-spray-for-men-120ml-135401857.html", "priced", 210.0),
     "jumia-111476467": ("https://www.jumia.com.eg/generic-m19-tws-earbuds-111476467.html", "priced", 315.0),
-    "jumia-mpg933712": ("https://www.jumia.com.eg/vacuum-sealer-90w-5-bags-generic-mpg933712.html", "out_of_stock", None),  # AUTO-FLIP 2026-12-05: two consecutive reads (runs 47469343231, 47477103989)
-    "jumia-134639355": ("https://www.jumia.com.eg/trefl-manhattan-new-york-odyssey-puzzle-1000-pieces-10828-134639355.html", "out_of_stock", None),  # AUTO-FLIP 2026-12-05: two consecutive reads (runs 47469343231, 47477103989)
+    "jumia-133558099": ("https://www.jumia.com.eg/generic-silicon-oven-gloves-multicolor-133558099.html", "priced", 218.0),  # GOLDEN 2026-12-07: replaces mpg933712 (retired: stock toggle), live-verified 218.0
+    "jumia-134271601": ("https://www.jumia.com.eg/generic-girls-autumn-dress-with-sleeves-134271601.html", "priced", 375.0),  # GOLDEN 2026-12-07: replaces 134639355 (retired: stock toggle), live-verified 375.0
     "jumia-135493550": ("https://www.jumia.com.eg/ibraq-tobacco-perfume-collection-set-for-men-9pcs-135493550.html", "out_of_stock", None),
 }
 
