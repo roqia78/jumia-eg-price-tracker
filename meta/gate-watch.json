@@ -32,16 +32,17 @@
    ]
   }
  ],
- "pinned": {
-  "jumia-mpg933712": {
-   "since": "2026-12-06",
-   "price": 1555.0,
-   "flips_7d": 2
+ "pinned": {},
+ "retired": [
+  {
+   "id": "jumia-mpg933712",
+   "date": "2026-12-07",
+   "reason": "stock toggle Dec 5-6"
   },
-  "jumia-134639355": {
-   "since": "2026-12-06",
-   "price": 730.0,
-   "flips_7d": 2
+  {
+   "id": "jumia-134639355",
+   "date": "2026-12-07",
+   "reason": "stock toggle Dec 5-6"
   }
- }
+ ]
 }
