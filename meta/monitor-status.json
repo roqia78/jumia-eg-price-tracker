@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-06T00:22:35.229953+00:00",
-  "total": 4827,
-  "priced": 4446,
-  "blocked": 0,
+  "run_at": "2026-12-06T01:42:38.611926+00:00",
+  "total": 4857,
+  "priced": 4473,
+  "blocked": 2,
   "no_price": 0,
-  "out_of_stock": 381,
+  "out_of_stock": 382,
   "priced_rate": 92.1,
   "light_pages": 0,
   "light_rate": 0.0,
@@ -91,20 +91,20 @@
       "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
     },
     {
-      "id": "jumia-133178731",
-      "name": "HONEY&MILK  Whitening Deodorant 50 ml",
-      "baseline": 275.0,
-      "price": 99.0,
-      "drop_pct": 64.0,
-      "url": "https://www.jumia.com.eg/vacation-honeymilk-whitening-deodorant-50-ml-133178731.html"
-    },
-    {
       "id": "jumia-133178743",
       "name": "FRENCH LUST Whitening Deodorant 50 ml",
       "baseline": 275.0,
       "price": 99.0,
       "drop_pct": 64.0,
       "url": "https://www.jumia.com.eg/vacation-french-lust-whitening-deodorant-50-ml-133178743.html"
+    },
+    {
+      "id": "jumia-133178731",
+      "name": "HONEY&MILK  Whitening Deodorant 50 ml",
+      "baseline": 275.0,
+      "price": 99.0,
+      "drop_pct": 64.0,
+      "url": "https://www.jumia.com.eg/vacation-honeymilk-whitening-deodorant-50-ml-133178731.html"
     },
     {
       "id": "jumia-135312092",
@@ -171,20 +171,20 @@
       "url": "https://www.jumia.com.eg/realme-earbuds-anc-38-hours-playback-bluetooth-fast-charge-t110-white-135469681.html"
     },
     {
-      "id": "jumia-135285759",
-      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
-      "baseline": 450.0,
-      "price": 249.0,
-      "drop_pct": 44.7,
-      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285759.html"
-    },
-    {
       "id": "jumia-135285762",
       "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
       "baseline": 450.0,
       "price": 249.0,
       "drop_pct": 44.7,
       "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285762.html"
+    },
+    {
+      "id": "jumia-135285759",
+      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
+      "baseline": 450.0,
+      "price": 249.0,
+      "drop_pct": 44.7,
+      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285759.html"
     },
     {
       "id": "jumia-134241663",
@@ -243,20 +243,20 @@
       "url": "https://www.jumia.com.eg/defacto-modern-fit-shirt-collar-striped-twill-long-sleeve-shirt-134483253.html"
     },
     {
-      "id": "jumia-134660170",
-      "name": "Defacto Balloon Fit Regular Hem Linen Blended Trousers",
-      "baseline": 1359.0,
-      "price": 799.0,
-      "drop_pct": 41.2,
-      "url": "https://www.jumia.com.eg/defacto-balloon-fit-regular-hem-linen-blended-trousers-134660170.html"
-    },
-    {
       "id": "jumia-134336576",
       "name": "Defacto Boxy Fit NBA Golden State Warriors Licensed Long Sleeve Sweatshirt",
       "baseline": 1359.0,
       "price": 799.0,
       "drop_pct": 41.2,
       "url": "https://www.jumia.com.eg/defacto-boxy-fit-nba-golden-state-warriors-licensed-long-sleeve-sweatshirt-134336576.html"
+    },
+    {
+      "id": "jumia-134660170",
+      "name": "Defacto Balloon Fit Regular Hem Linen Blended Trousers",
+      "baseline": 1359.0,
+      "price": 799.0,
+      "drop_pct": 41.2,
+      "url": "https://www.jumia.com.eg/defacto-balloon-fit-regular-hem-linen-blended-trousers-134660170.html"
     },
     {
       "id": "jumia-135312884",
@@ -424,22 +424,22 @@
   "light_by_shard": {
     "0": {
       "light": 0,
-      "total": 1207,
+      "total": 1215,
       "rate": 0.0
     },
     "1": {
       "light": 0,
-      "total": 1207,
+      "total": 1214,
       "rate": 0.0
     },
     "2": {
       "light": 0,
-      "total": 1207,
+      "total": 1214,
       "rate": 0.0
     },
     "3": {
       "light": 0,
-      "total": 1206,
+      "total": 1214,
       "rate": 0.0
     }
   }
