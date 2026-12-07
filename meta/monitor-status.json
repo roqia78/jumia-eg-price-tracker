@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-07T00:18:30.209651+00:00",
+  "run_at": "2026-12-07T01:49:21.258375+00:00",
   "total": 4976,
-  "priced": 4614,
+  "priced": 4617,
   "blocked": 1,
   "no_price": 0,
-  "out_of_stock": 361,
-  "priced_rate": 92.7,
+  "out_of_stock": 358,
+  "priced_rate": 92.8,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -203,12 +203,12 @@
       "url": "https://www.jumia.com.eg/almas-samaa-al-oud-eau-de-perfum-for-unisex-100ml-134354149.html"
     },
     {
-      "id": "jumia-134833550",
-      "name": "745 Baggy Fit Men's Jean Pants",
-      "baseline": 1559.0,
-      "price": 719.0,
-      "drop_pct": 53.9,
-      "url": "https://www.jumia.com.eg/lc-waikiki-745-baggy-fit-mens-jean-pants-134833550.html"
+      "id": "jumia-134242231",
+      "name": "Crew Neck Short Sleeve Printed Combed Cotton Men's T-Shirt",
+      "baseline": 649.0,
+      "price": 319.0,
+      "drop_pct": 50.8,
+      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-short-sleeve-printed-combed-cotton-mens-t-shirt-134242231.html"
     },
     {
       "id": "jumia-135167276",
@@ -249,14 +249,6 @@
       "price": 137.5,
       "drop_pct": 50.0,
       "url": "https://www.jumia.com.eg/vacation-french-lust-whitening-deodorant-50-ml-133178743.html"
-    },
-    {
-      "id": "jumia-133671955",
-      "name": "U Neck Jersey Men's Vest 2 Pack.",
-      "baseline": 649.0,
-      "price": 329.0,
-      "drop_pct": 49.3,
-      "url": "https://www.jumia.com.eg/lc-waikiki-u-neck-jersey-mens-vest-2-pack.-133671955.html"
     },
     {
       "id": "jumia-134614996",
@@ -331,20 +323,20 @@
       "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-mens-jeans-134839995.html"
     },
     {
-      "id": "jumia-135073508",
-      "name": "Crew Neck Men's T-Shirt",
-      "baseline": 479.0,
-      "price": 279.0,
-      "drop_pct": 41.8,
-      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-mens-t-shirt-135073508.html"
-    },
-    {
       "id": "jumia-134483253",
       "name": "Defacto Modern Fit Shirt Collar Striped Twill Long Sleeve Shirt",
       "baseline": 1199.0,
       "price": 699.0,
       "drop_pct": 41.7,
       "url": "https://www.jumia.com.eg/defacto-modern-fit-shirt-collar-striped-twill-long-sleeve-shirt-134483253.html"
+    },
+    {
+      "id": "jumia-134467881",
+      "name": "Lc Waikiki Double Breasted Belted Womens Trench Coat",
+      "baseline": 2699.0,
+      "price": 1579.0,
+      "drop_pct": 41.5,
+      "url": "https://www.jumia.com.eg/lc-waikiki-double-breasted-belted-womens-trench-coat-134467881.html"
     },
     {
       "id": "jumia-134336576",
@@ -387,12 +379,36 @@
       "url": "https://www.jumia.com.eg/nike-dunk-high-retro-high-top-sneakers-multicolor-135493223.html"
     },
     {
+      "id": "jumia-134232237",
+      "name": "Crew Neck Jersey Men's T-Shirt",
+      "baseline": 419.0,
+      "price": 259.0,
+      "drop_pct": 38.2,
+      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-jersey-mens-t-shirt-134232237.html"
+    },
+    {
       "id": "jumia-130030513",
       "name": "Standard Fit Men's Cargo Pants",
       "baseline": 1289.0,
       "price": 799.0,
       "drop_pct": 38.0,
       "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-mens-cargo-pants-130030513.html"
+    },
+    {
+      "id": "jumia-134885963",
+      "name": "Relaxed Fit Linen-Look Men's Trousers",
+      "baseline": 959.0,
+      "price": 599.0,
+      "drop_pct": 37.5,
+      "url": "https://www.jumia.com.eg/lc-waikiki-relaxed-fit-linen-look-mens-trousers-134885963.html"
+    },
+    {
+      "id": "jumia-134470373",
+      "name": "Slim Fit Men's Chino Trousers",
+      "baseline": 1429.0,
+      "price": 899.0,
+      "drop_pct": 37.1,
+      "url": "https://www.jumia.com.eg/lc-waikiki-slim-fit-mens-chino-trousers-134470373.html"
     },
     {
       "id": "jumia-134242322",
