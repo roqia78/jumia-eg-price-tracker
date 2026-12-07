@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-07T21:29:19.750319+00:00",
+  "run_at": "2026-12-07T22:34:58.987482+00:00",
   "total": 4980,
-  "priced": 4604,
-  "blocked": 0,
+  "priced": 4592,
+  "blocked": 4,
   "no_price": 0,
-  "out_of_stock": 376,
-  "priced_rate": 92.4,
+  "out_of_stock": 384,
+  "priced_rate": 92.2,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -41,6 +41,14 @@
       "price": 562.0,
       "drop_pct": 81.3,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-crew-neck-short-sleeve-knitted-dress-130207556.html"
+    },
+    {
+      "id": "jumia-134187607",
+      "name": "Man Regular Fit Short Sleeve Polo T-Shirt - GREY",
+      "baseline": 799.0,
+      "price": 156.0,
+      "drop_pct": 80.5,
+      "url": "https://www.jumia.com.eg/defacto-man-regular-fit-short-sleeve-polo-t-shirt-grey-134187607.html"
     },
     {
       "id": "jumia-134257744",
@@ -89,14 +97,6 @@
       "price": 703.0,
       "drop_pct": 64.8,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
-    },
-    {
-      "id": "jumia-134187607",
-      "name": "Man Regular Fit Short Sleeve Polo T-Shirt - GREY",
-      "baseline": 799.0,
-      "price": 289.0,
-      "drop_pct": 63.8,
-      "url": "https://www.jumia.com.eg/defacto-man-regular-fit-short-sleeve-polo-t-shirt-grey-134187607.html"
     },
     {
       "id": "jumia-135312092",
@@ -537,6 +537,14 @@
       "price": 300.0,
       "drop_pct": 33.3,
       "url": "https://www.jumia.com.eg/avon-a-von-pur-blanca-roll-on-anti-perspirant-deodorant-50ml-pack-of-2-135494954.html"
+    },
+    {
+      "id": "jumia-134462335",
+      "name": "Generic Childrens Jeans Shirt Light Blue",
+      "baseline": 150.0,
+      "price": 99.99,
+      "drop_pct": 33.3,
+      "url": "https://www.jumia.com.eg/generic-childrens-jeans-shirt-light-blue-134462335.html"
     },
     {
       "id": "jumia-134539350",
