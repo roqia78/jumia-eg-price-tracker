@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-07T01:49:21.258375+00:00",
+  "run_at": "2026-12-07T03:31:43.144515+00:00",
   "total": 4976,
   "priced": 4617,
-  "blocked": 1,
+  "blocked": 0,
   "no_price": 0,
-  "out_of_stock": 358,
+  "out_of_stock": 359,
   "priced_rate": 92.8,
   "light_pages": 0,
   "light_rate": 0.0,
@@ -203,12 +203,28 @@
       "url": "https://www.jumia.com.eg/almas-samaa-al-oud-eau-de-perfum-for-unisex-100ml-134354149.html"
     },
     {
+      "id": "jumia-135158186",
+      "name": "Standard Fit Men's Jogger Sweatpants",
+      "baseline": 1189.0,
+      "price": 536.0,
+      "drop_pct": 54.9,
+      "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-mens-jogger-sweatpants-135158186.html"
+    },
+    {
       "id": "jumia-134242231",
       "name": "Crew Neck Short Sleeve Printed Combed Cotton Men's T-Shirt",
       "baseline": 649.0,
       "price": 319.0,
       "drop_pct": 50.8,
       "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-short-sleeve-printed-combed-cotton-mens-t-shirt-134242231.html"
+    },
+    {
+      "id": "jumia-134838570",
+      "name": "779 Regular Fit Men's Jeans",
+      "baseline": 1559.0,
+      "price": 769.0,
+      "drop_pct": 50.7,
+      "url": "https://www.jumia.com.eg/lc-waikiki-779-regular-fit-mens-jeans-134838570.html"
     },
     {
       "id": "jumia-135167276",
@@ -315,6 +331,14 @@
       "url": "https://www.jumia.com.eg/defacto-regular-fit-waist-lace-up-textured-bermuda-shorts-135065511.html"
     },
     {
+      "id": "jumia-130030513",
+      "name": "Standard Fit Men's Cargo Pants",
+      "baseline": 1289.0,
+      "price": 739.0,
+      "drop_pct": 42.7,
+      "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-mens-cargo-pants-130030513.html"
+    },
+    {
       "id": "jumia-134839995",
       "name": "Regular Fit Men's Jeans",
       "baseline": 1559.0,
@@ -387,14 +411,6 @@
       "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-jersey-mens-t-shirt-134232237.html"
     },
     {
-      "id": "jumia-130030513",
-      "name": "Standard Fit Men's Cargo Pants",
-      "baseline": 1289.0,
-      "price": 799.0,
-      "drop_pct": 38.0,
-      "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-mens-cargo-pants-130030513.html"
-    },
-    {
       "id": "jumia-134885963",
       "name": "Relaxed Fit Linen-Look Men's Trousers",
       "baseline": 959.0,
@@ -443,6 +459,14 @@
       "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-printed-jersey-mens-t-shirt-135083010.html"
     },
     {
+      "id": "jumia-134771342",
+      "name": "710 Loose Fit Men's Jeans",
+      "baseline": 1529.0,
+      "price": 989.0,
+      "drop_pct": 35.3,
+      "url": "https://www.jumia.com.eg/lc-waikiki-710-loose-fit-mens-jeans-134771342.html"
+    },
+    {
       "id": "jumia-134772532",
       "name": "710 Loose Fit Men's Jeans",
       "baseline": 1529.0,
@@ -465,6 +489,14 @@
       "price": 1019.0,
       "drop_pct": 34.6,
       "url": "https://www.jumia.com.eg/lc-waikiki-relaxed-fit-linen-look-mens-trousers-134861607.html"
+    },
+    {
+      "id": "jumia-134158177",
+      "name": "Crew Neck Striped Men's T-Shirt",
+      "baseline": 719.0,
+      "price": 472.0,
+      "drop_pct": 34.4,
+      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-striped-mens-t-shirt-134158177.html"
     },
     {
       "id": "jumia-134242444",
