@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-07T06:17:51.674877+00:00",
+  "run_at": "2026-12-07T06:49:45.048681+00:00",
   "total": 4976,
-  "priced": 4616,
-  "blocked": 1,
+  "priced": 4617,
+  "blocked": 0,
   "no_price": 0,
   "out_of_stock": 359,
   "priced_rate": 92.8,
@@ -273,6 +273,14 @@
       "price": 24.2,
       "drop_pct": 48.5,
       "url": "https://www.jumia.com.eg/generic-na-bristol-coloring-board-mandala-drawings-50-70-cm-134614996.html"
+    },
+    {
+      "id": "jumia-134242545",
+      "name": "Regular Fit Short Sleeve Striped Men's Shirt",
+      "baseline": 939.0,
+      "price": 489.0,
+      "drop_pct": 47.9,
+      "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-short-sleeve-striped-mens-shirt-134242545.html"
     },
     {
       "id": "jumia-135469681",
