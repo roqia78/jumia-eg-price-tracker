@@ -73,7 +73,7 @@ BLOCK_MARKERS = (
 # Priced entries: price must match within PRICE_TOLERANCE.
 # out_of_stock entry: page must redirect off its slug (dead listing).
 GOLDEN = {
-    "jumia-135282036": ("https://www.jumia.com.eg/remy-marquis-paris-deodorant-spray-175ml-135282036.html", "out_of_stock", None),  # AUTO-FLIP 2026-12-05: two consecutive reads (runs 47499940362, 47507030110)
+    "jumia-135282036": ("https://www.jumia.com.eg/remy-marquis-paris-deodorant-spray-175ml-135282036.html", "priced", 209.0),  # AUTO-FLIP 2026-12-08: two consecutive reads (runs 47961737699, 47975595330)
     "jumia-135401857": ("https://www.jumia.com.eg/fogg-agar-perfume-body-spray-for-men-120ml-135401857.html", "priced", 210.0),
     "jumia-111476467": ("https://www.jumia.com.eg/generic-m19-tws-earbuds-111476467.html", "priced", 315.0),
     "jumia-133558099": ("https://www.jumia.com.eg/generic-silicon-oven-gloves-multicolor-133558099.html", "priced", 218.0),  # GOLDEN 2026-12-07: replaces mpg933712 (retired: stock toggle), live-verified 218.0
