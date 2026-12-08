@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-08T03:30:19.340652+00:00",
+  "run_at": "2026-12-08T04:39:55.919902+00:00",
   "total": 4980,
-  "priced": 4603,
+  "priced": 4605,
   "blocked": 0,
   "no_price": 0,
-  "out_of_stock": 377,
-  "priced_rate": 92.4,
+  "out_of_stock": 375,
+  "priced_rate": 92.5,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -17,14 +17,6 @@
       "price": 395.0,
       "drop_pct": 86.8,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-strappy-knitted-dress-130207589.html"
-    },
-    {
-      "id": "jumia-130154082",
-      "name": "Defacto 100% Cotton Regular Fit Crew Neck Short Sleeve Basic T-Shirt Men Kids",
-      "baseline": 799.0,
-      "price": 140.0,
-      "drop_pct": 82.5,
-      "url": "https://www.jumia.com.eg/defacto-100-cotton-regular-fit-crew-neck-short-sleeve-basic-t-shirt-men-kids-130154082.html"
     },
     {
       "id": "jumia-134090814",
@@ -41,6 +33,14 @@
       "price": 562.0,
       "drop_pct": 81.3,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-crew-neck-short-sleeve-knitted-dress-130207556.html"
+    },
+    {
+      "id": "jumia-130154082",
+      "name": "Defacto 100% Cotton Regular Fit Crew Neck Short Sleeve Basic T-Shirt Men Kids",
+      "baseline": 799.0,
+      "price": 152.0,
+      "drop_pct": 81.0,
+      "url": "https://www.jumia.com.eg/defacto-100-cotton-regular-fit-crew-neck-short-sleeve-basic-t-shirt-men-kids-130154082.html"
     },
     {
       "id": "jumia-134257744",
@@ -587,7 +587,7 @@
       "url": "https://www.jumia.com.eg/usams-usams-xj13-tws-wireless-earbuds-bluetooth-5.3-dual-mic-enc-60ms-low-latency-gaming-mode-up-to-7h-playtime-black-133786410.html"
     }
   ],
-  "gate_flips_7d": 3,
+  "gate_flips_7d": 4,
   "gate_flips": [
     {
       "id": "jumia-mpg933712",
@@ -618,11 +618,19 @@
         "47499940362",
         "47507030110"
       ]
+    },
+    {
+      "id": "jumia-135282036",
+      "expected": "priced",
+      "price": 209.0,
+      "date": "2026-12-08",
+      "runs": [
+        "47961737699",
+        "47975595330"
+      ]
     }
   ],
-  "gate_pinned": [
-    "jumia-135282036"
-  ],
+  "gate_pinned": [],
   "light_by_shard": {
     "0": {
       "light": 0,
