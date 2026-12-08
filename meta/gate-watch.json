@@ -1,12 +1,5 @@
 {
- "pending": {
-  "jumia-135282036": {
-   "status": "priced",
-   "price": 209.0,
-   "run_id": "47941717301",
-   "at": "2026-12-07T23:10:52.345497+00:00"
-  }
- },
+ "pending": {},
  "flips": [
   {
    "id": "jumia-mpg933712",
@@ -39,7 +32,14 @@
    ]
   }
  ],
- "pinned": {},
+ "pinned": {
+  "jumia-135282036": {
+   "since": "2026-12-08",
+   "status": "priced",
+   "price": 209.0,
+   "flips_7d": 2
+  }
+ },
  "retired": [
   {
    "id": "jumia-mpg933712",
@@ -52,5 +52,11 @@
    "reason": "stock toggle Dec 5-6"
   }
  ],
- "pins": []
+ "pins": [
+  {
+   "id": "jumia-135282036",
+   "date": "2026-12-08",
+   "price": 209.0
+  }
+ ]
 }
