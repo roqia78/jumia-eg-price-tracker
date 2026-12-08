@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-07T22:34:58.987482+00:00",
+  "run_at": "2026-12-08T03:30:19.340652+00:00",
   "total": 4980,
-  "priced": 4592,
-  "blocked": 4,
+  "priced": 4603,
+  "blocked": 0,
   "no_price": 0,
-  "out_of_stock": 384,
-  "priced_rate": 92.2,
+  "out_of_stock": 377,
+  "priced_rate": 92.4,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -41,14 +41,6 @@
       "price": 562.0,
       "drop_pct": 81.3,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-crew-neck-short-sleeve-knitted-dress-130207556.html"
-    },
-    {
-      "id": "jumia-134187607",
-      "name": "Man Regular Fit Short Sleeve Polo T-Shirt - GREY",
-      "baseline": 799.0,
-      "price": 156.0,
-      "drop_pct": 80.5,
-      "url": "https://www.jumia.com.eg/defacto-man-regular-fit-short-sleeve-polo-t-shirt-grey-134187607.html"
     },
     {
       "id": "jumia-134257744",
@@ -97,6 +89,14 @@
       "price": 703.0,
       "drop_pct": 64.8,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
+    },
+    {
+      "id": "jumia-134187607",
+      "name": "Man Regular Fit Short Sleeve Polo T-Shirt - GREY",
+      "baseline": 799.0,
+      "price": 289.0,
+      "drop_pct": 63.8,
+      "url": "https://www.jumia.com.eg/defacto-man-regular-fit-short-sleeve-polo-t-shirt-grey-134187607.html"
     },
     {
       "id": "jumia-135312092",
@@ -219,6 +219,14 @@
       "url": "https://www.jumia.com.eg/ninetimes-roll-on-oud-50ml-130933075.html"
     },
     {
+      "id": "jumia-134246202",
+      "name": "Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 589.0,
+      "price": 289.0,
+      "drop_pct": 50.9,
+      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-printed-jersey-mens-t-shirt-134246202.html"
+    },
+    {
       "id": "jumia-134242231",
       "name": "Crew Neck Short Sleeve Printed Combed Cotton Men's T-Shirt",
       "baseline": 649.0,
@@ -243,14 +251,6 @@
       "url": "https://www.jumia.com.eg/defacto-crew-neck-printed-tank-top-men-kids-135167276.html"
     },
     {
-      "id": "jumia-134567454",
-      "name": "Narrow Cut Pants",
-      "baseline": 519.0,
-      "price": 259.0,
-      "drop_pct": 50.1,
-      "url": "https://www.jumia.com.eg/defacto-narrow-cut-pants-134567454.html"
-    },
-    {
       "id": "jumia-134352332",
       "name": "Incense Astorat Al.Oud 40g",
       "baseline": 805.0,
@@ -273,6 +273,14 @@
       "price": 137.5,
       "drop_pct": 50.0,
       "url": "https://www.jumia.com.eg/vacation-french-lust-whitening-deodorant-50-ml-133178743.html"
+    },
+    {
+      "id": "jumia-133671955",
+      "name": "U Neck Jersey Men's Vest 2 Pack.",
+      "baseline": 649.0,
+      "price": 329.0,
+      "drop_pct": 49.3,
+      "url": "https://www.jumia.com.eg/lc-waikiki-u-neck-jersey-mens-vest-2-pack.-133671955.html"
     },
     {
       "id": "jumia-134614996",
@@ -369,6 +377,14 @@
       "price": 639.0,
       "drop_pct": 41.9,
       "url": "https://www.jumia.com.eg/vgr-v-360-digital-display-cordless-dual-sided-oneblade-trimmer-shaver-0.5-9mm-adjustable-comb-for-complete-beard-styling-body-hair-trimming-90-mins-runtime-fully-washable-ipx5-waterproof-green-135312884.html"
+    },
+    {
+      "id": "jumia-135073508",
+      "name": "Crew Neck Men's T-Shirt",
+      "baseline": 479.0,
+      "price": 279.0,
+      "drop_pct": 41.8,
+      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-mens-t-shirt-135073508.html"
     },
     {
       "id": "jumia-134483253",
@@ -604,7 +620,9 @@
       ]
     }
   ],
-  "gate_pinned": [],
+  "gate_pinned": [
+    "jumia-135282036"
+  ],
   "light_by_shard": {
     "0": {
       "light": 0,
