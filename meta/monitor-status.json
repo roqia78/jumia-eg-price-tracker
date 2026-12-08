@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-08T12:37:24.041950+00:00",
+  "run_at": "2026-12-08T13:54:17.567008+00:00",
   "total": 4980,
-  "priced": 4567,
-  "blocked": 1,
+  "priced": 4568,
+  "blocked": 0,
   "no_price": 0,
   "out_of_stock": 412,
   "priced_rate": 91.7,
@@ -409,6 +409,22 @@
       "price": 799.0,
       "drop_pct": 41.2,
       "url": "https://www.jumia.com.eg/defacto-balloon-fit-regular-hem-linen-blended-trousers-134660170.html"
+    },
+    {
+      "id": "jumia-134629942",
+      "name": "Square Smart Speech Cards 7 Emotions and Transportation for Kids Educational Speech Therapy Flash Cards for Emotional Expression and Vocabulary",
+      "baseline": 200.0,
+      "price": 120.0,
+      "drop_pct": 40.0,
+      "url": "https://www.jumia.com.eg/square-smart-speech-cards-7-emotions-and-transportation-for-kids-educational-speech-therapy-flash-cards-for-emotional-expression-and-vocabulary-development-montessori-learning-tool-safe-for-children-18m-134629942.html"
+    },
+    {
+      "id": "jumia-134636688",
+      "name": "Square Smart Speech Cards 28 Sequencing Stories for Kids Educational Speech Therapy Flash Cards for Storytelling and Sequential Thinking Montessori",
+      "baseline": 200.0,
+      "price": 120.0,
+      "drop_pct": 40.0,
+      "url": "https://www.jumia.com.eg/square-smart-speech-cards-28-sequencing-stories-for-kids-educational-speech-therapy-flash-cards-for-storytelling-and-sequential-thinking-montessori-learning-tool-safe-for-children-18m-134636688.html"
     },
     {
       "id": "jumia-135430248",
