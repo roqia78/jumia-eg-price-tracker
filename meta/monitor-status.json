@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-08T21:28:40.719419+00:00",
+  "run_at": "2026-12-08T22:27:00.336740+00:00",
   "total": 4980,
-  "priced": 4602,
+  "priced": 4607,
   "blocked": 0,
   "no_price": 0,
-  "out_of_stock": 378,
-  "priced_rate": 92.4,
+  "out_of_stock": 373,
+  "priced_rate": 92.5,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -17,6 +17,14 @@
       "price": 395.0,
       "drop_pct": 86.8,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-strappy-knitted-dress-130207589.html"
+    },
+    {
+      "id": "jumia-130154082",
+      "name": "Defacto 100% Cotton Regular Fit Crew Neck Short Sleeve Basic T-Shirt Men Kids",
+      "baseline": 799.0,
+      "price": 140.0,
+      "drop_pct": 82.5,
+      "url": "https://www.jumia.com.eg/defacto-100-cotton-regular-fit-crew-neck-short-sleeve-basic-t-shirt-men-kids-130154082.html"
     },
     {
       "id": "jumia-134090814",
@@ -33,14 +41,6 @@
       "price": 562.0,
       "drop_pct": 81.3,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-crew-neck-short-sleeve-knitted-dress-130207556.html"
-    },
-    {
-      "id": "jumia-130154082",
-      "name": "Defacto 100% Cotton Regular Fit Crew Neck Short Sleeve Basic T-Shirt Men Kids",
-      "baseline": 799.0,
-      "price": 152.0,
-      "drop_pct": 81.0,
-      "url": "https://www.jumia.com.eg/defacto-100-cotton-regular-fit-crew-neck-short-sleeve-basic-t-shirt-men-kids-130154082.html"
     },
     {
       "id": "jumia-134257744",
@@ -89,6 +89,14 @@
       "price": 703.0,
       "drop_pct": 64.8,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
+    },
+    {
+      "id": "jumia-135150505",
+      "name": "Loose Comfortable Cut Wide Leg Summer Linen Pants",
+      "baseline": 1699.0,
+      "price": 606.0,
+      "drop_pct": 64.3,
+      "url": "https://www.jumia.com.eg/defacto-loose-comfortable-cut-wide-leg-summer-linen-pants-135150505.html"
     },
     {
       "id": "jumia-134187607",
@@ -361,6 +369,14 @@
       "price": 899.0,
       "drop_pct": 42.3,
       "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-mens-jeans-134839995.html"
+    },
+    {
+      "id": "jumia-134668298",
+      "name": "Defacto Tapered Fit Beige Trousers",
+      "baseline": 1599.0,
+      "price": 926.0,
+      "drop_pct": 42.1,
+      "url": "https://www.jumia.com.eg/defacto-tapered-fit-beige-trousers-134668298.html"
     },
     {
       "id": "jumia-135312884",
