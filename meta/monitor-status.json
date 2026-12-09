@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-09T05:49:27.650521+00:00",
+  "run_at": "2026-12-09T07:27:52.189456+00:00",
   "total": 4980,
   "priced": 4598,
-  "blocked": 2,
+  "blocked": 0,
   "no_price": 0,
-  "out_of_stock": 380,
+  "out_of_stock": 382,
   "priced_rate": 92.3,
   "light_pages": 0,
   "light_rate": 0.0,
@@ -169,6 +169,14 @@
       "price": 612.0,
       "drop_pct": 56.3,
       "url": "https://www.jumia.com.eg/defacto-slim-fit-v-neck-basic-100-cotton-t-shirt-135228397.html"
+    },
+    {
+      "id": "jumia-134581014",
+      "name": "Loose Fit Collared Neck Suede Men's Jacket",
+      "baseline": 2699.0,
+      "price": 1199.0,
+      "drop_pct": 55.6,
+      "url": "https://www.jumia.com.eg/lc-waikiki-loose-fit-collared-neck-suede-mens-jacket-134581014.html"
     },
     {
       "id": "jumia-134352334",
@@ -505,6 +513,14 @@
       "price": 700.0,
       "drop_pct": 36.1,
       "url": "https://www.jumia.com.eg/sainte-valere-hamilton-eau-de-parfum-for-men-100ml-luxury-long-lasting-woody-floral-oriental-fragrance-premium-oud-lavender-patchouli-perfume-spray-elegant-mens-scent-for-daily-wear-special-occasions-gift-for-men-134354135.html"
+    },
+    {
+      "id": "jumia-134876970",
+      "name": "Laced Men's Sneakers",
+      "baseline": 1689.0,
+      "price": 1079.0,
+      "drop_pct": 36.1,
+      "url": "https://www.jumia.com.eg/lc-waikiki-laced-mens-sneakers-134876970.html"
     },
     {
       "id": "jumia-135083010",
