@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-09T07:27:52.189456+00:00",
+  "run_at": "2026-12-09T08:22:05.422153+00:00",
   "total": 4980,
-  "priced": 4598,
-  "blocked": 0,
+  "priced": 4597,
+  "blocked": 2,
   "no_price": 0,
-  "out_of_stock": 382,
+  "out_of_stock": 381,
   "priced_rate": 92.3,
   "light_pages": 0,
   "light_rate": 0.0,
@@ -89,14 +89,6 @@
       "price": 703.0,
       "drop_pct": 64.8,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
-    },
-    {
-      "id": "jumia-135150505",
-      "name": "Loose Comfortable Cut Wide Leg Summer Linen Pants",
-      "baseline": 1699.0,
-      "price": 606.0,
-      "drop_pct": 64.3,
-      "url": "https://www.jumia.com.eg/defacto-loose-comfortable-cut-wide-leg-summer-linen-pants-135150505.html"
     },
     {
       "id": "jumia-134187607",
