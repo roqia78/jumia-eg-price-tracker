@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-09T14:10:53.451609+00:00",
+  "run_at": "2026-12-09T16:15:41.817656+00:00",
   "total": 4980,
-  "priced": 4574,
+  "priced": 4604,
   "blocked": 0,
   "no_price": 0,
-  "out_of_stock": 406,
-  "priced_rate": 91.8,
+  "out_of_stock": 376,
+  "priced_rate": 92.4,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -275,14 +275,6 @@
       "url": "https://www.jumia.com.eg/lc-waikiki-slim-fit-mens-pants-134887309.html"
     },
     {
-      "id": "jumia-135167276",
-      "name": "Defacto Crew Neck Printed Tank Top Men Kids",
-      "baseline": 179.0,
-      "price": 89.0,
-      "drop_pct": 50.3,
-      "url": "https://www.jumia.com.eg/defacto-crew-neck-printed-tank-top-men-kids-135167276.html"
-    },
-    {
       "id": "jumia-134352332",
       "name": "Incense Astorat Al.Oud 40g",
       "baseline": 805.0,
@@ -467,6 +459,14 @@
       "url": "https://www.jumia.com.eg/ninetimes-roll-on-orginal-50ml-131345210.html"
     },
     {
+      "id": "jumia-135203306",
+      "name": "Narrow Cut Trousers",
+      "baseline": 999.0,
+      "price": 612.0,
+      "drop_pct": 38.7,
+      "url": "https://www.jumia.com.eg/defacto-narrow-cut-trousers-135203306.html"
+    },
+    {
       "id": "jumia-134232237",
       "name": "Crew Neck Jersey Men's T-Shirt",
       "baseline": 419.0,
@@ -617,6 +617,14 @@
       "price": 1299.0,
       "drop_pct": 30.3,
       "url": "https://www.jumia.com.eg/usams-usams-xj13-tws-wireless-earbuds-bluetooth-5.3-dual-mic-enc-60ms-low-latency-gaming-mode-up-to-7h-playtime-black-133786410.html"
+    },
+    {
+      "id": "jumia-135345791",
+      "name": "Princess Bubble Toy Stand (12 PCS)",
+      "baseline": 70.0,
+      "price": 49.0,
+      "drop_pct": 30.0,
+      "url": "https://www.jumia.com.eg/generic-princess-bubble-toy-stand-12-pcs-135345791.html"
     }
   ],
   "gate_flips_7d": 4,
