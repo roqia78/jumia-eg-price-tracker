@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-09T19:32:15.402941+00:00",
+  "run_at": "2026-12-09T20:54:04.110053+00:00",
   "total": 4980,
-  "priced": 4601,
-  "blocked": 0,
+  "priced": 4602,
+  "blocked": 1,
   "no_price": 0,
-  "out_of_stock": 379,
+  "out_of_stock": 377,
   "priced_rate": 92.4,
   "light_pages": 0,
   "light_rate": 0.0,
@@ -313,14 +313,6 @@
       "price": 429.0,
       "drop_pct": 44.9,
       "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-color-block-mens-t-shirt-134885192.html"
-    },
-    {
-      "id": "jumia-135285759",
-      "name": "HAPPY Cute Doll with Glasses, Music, and Lights",
-      "baseline": 450.0,
-      "price": 249.0,
-      "drop_pct": 44.7,
-      "url": "https://www.jumia.com.eg/generic-happy-cute-doll-with-glasses-music-and-lights-135285759.html"
     },
     {
       "id": "jumia-135285762",
