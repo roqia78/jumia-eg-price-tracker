@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-09T16:15:41.817656+00:00",
+  "run_at": "2026-12-09T18:06:24.546962+00:00",
   "total": 4980,
   "priced": 4604,
-  "blocked": 0,
+  "blocked": 1,
   "no_price": 0,
-  "out_of_stock": 376,
+  "out_of_stock": 375,
   "priced_rate": 92.4,
   "light_pages": 0,
   "light_rate": 0.0,
