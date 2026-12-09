@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-09T01:51:46.609074+00:00",
+  "run_at": "2026-12-09T03:46:31.192169+00:00",
   "total": 4980,
-  "priced": 4602,
+  "priced": 4600,
   "blocked": 0,
   "no_price": 0,
-  "out_of_stock": 378,
+  "out_of_stock": 380,
   "priced_rate": 92.4,
   "light_pages": 0,
   "light_rate": 0.0,
@@ -233,6 +233,14 @@
       "price": 536.0,
       "drop_pct": 54.9,
       "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-mens-jogger-sweatpants-135158186.html"
+    },
+    {
+      "id": "jumia-134840057",
+      "name": "Regular Fit Men's Trousers",
+      "baseline": 1559.0,
+      "price": 719.0,
+      "drop_pct": 53.9,
+      "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-mens-trousers-134840057.html"
     },
     {
       "id": "jumia-130933075",
