@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-09T20:54:04.110053+00:00",
+  "run_at": "2026-12-09T22:50:26.302461+00:00",
   "total": 4980,
-  "priced": 4602,
-  "blocked": 1,
+  "priced": 4604,
+  "blocked": 3,
   "no_price": 0,
-  "out_of_stock": 377,
+  "out_of_stock": 373,
   "priced_rate": 92.4,
   "light_pages": 0,
   "light_rate": 0.0,
@@ -89,6 +89,14 @@
       "price": 703.0,
       "drop_pct": 64.8,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
+    },
+    {
+      "id": "jumia-135150505",
+      "name": "Loose Comfortable Cut Wide Leg Summer Linen Pants",
+      "baseline": 1699.0,
+      "price": 612.0,
+      "drop_pct": 64.0,
+      "url": "https://www.jumia.com.eg/defacto-loose-comfortable-cut-wide-leg-summer-linen-pants-135150505.html"
     },
     {
       "id": "jumia-134187607",
@@ -451,6 +459,14 @@
       "url": "https://www.jumia.com.eg/defacto-narrow-cut-trousers-135203306.html"
     },
     {
+      "id": "jumia-135180290",
+      "name": "Car adventure toys for children aged 3, 4, 5, 6, 7, 8 years old, toy car tracks for children with 4 toy vehicles, pre-school educational toy vehicles",
+      "baseline": 1100.0,
+      "price": 675.0,
+      "drop_pct": 38.6,
+      "url": "https://www.jumia.com.eg/generic-car-adventure-toys-for-children-aged-3-4-5-6-7-8-years-old-toy-car-tracks-for-children-with-4-toy-vehicles-pre-school-educational-toy-vehicles-for-children-vehicle-135180290.html"
+    },
+    {
       "id": "jumia-134232237",
       "name": "Crew Neck Jersey Men's T-Shirt",
       "baseline": 419.0,
@@ -507,20 +523,20 @@
       "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-printed-jersey-mens-t-shirt-135083010.html"
     },
     {
-      "id": "jumia-134772532",
-      "name": "710 Loose Fit Men's Jeans",
-      "baseline": 1529.0,
-      "price": 989.0,
-      "drop_pct": 35.3,
-      "url": "https://www.jumia.com.eg/lc-waikiki-710-loose-fit-mens-jeans-134772532.html"
-    },
-    {
       "id": "jumia-135476366",
       "name": "LC Waikiki Suede Look Teenage Girls' Jacket",
       "baseline": 5399.0,
       "price": 3509.0,
       "drop_pct": 35.0,
       "url": "https://www.jumia.com.eg/lc-waikiki-suede-look-teenage-girls-jacket-135476366.html"
+    },
+    {
+      "id": "jumia-135023751",
+      "name": "Toy Story 4 Toy Story Rocket 2-in-1 Space Toy for Kids, Authentic Movie Design Spaceship with Exciting Lights and Sounds, Safe Durable Plastic Vehicle",
+      "baseline": 2775.0,
+      "price": 1815.0,
+      "drop_pct": 34.6,
+      "url": "https://www.jumia.com.eg/toy-story-4-toy-story-rocket-2-in-1-space-toy-for-kids-authentic-movie-design-spaceship-with-exciting-lights-and-sounds-safe-durable-plastic-vehicle-for-boys-and-girls-ages-3-and-up-imaginative-play-135023751.html"
     },
     {
       "id": "jumia-134861607",
@@ -553,6 +569,14 @@
       "price": 769.0,
       "drop_pct": 34.2,
       "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-long-sleeve-striped-mens-shirt-134242444.html"
+    },
+    {
+      "id": "jumia-135205514",
+      "name": "Defacto Boxy Fit Crew Neck Sweatshirt",
+      "baseline": 1199.0,
+      "price": 799.0,
+      "drop_pct": 33.4,
+      "url": "https://www.jumia.com.eg/defacto-boxy-fit-crew-neck-sweatshirt-135205514.html"
     },
     {
       "id": "jumia-135494954",
