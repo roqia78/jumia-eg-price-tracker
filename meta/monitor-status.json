@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-10T07:07:16.955080+00:00",
+  "run_at": "2026-12-10T09:17:36.369617+00:00",
   "total": 4980,
-  "priced": 4579,
-  "blocked": 11,
+  "priced": 4587,
+  "blocked": 1,
   "no_price": 0,
-  "out_of_stock": 390,
-  "priced_rate": 91.9,
+  "out_of_stock": 392,
+  "priced_rate": 92.1,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -19,12 +19,12 @@
       "url": "https://www.jumia.com.eg/defacto-cto-woman-bodycon-dress-strappy-knitted-dress-130207589.html"
     },
     {
-      "id": "jumia-134090814",
-      "name": "Defacto Boy Crew Neck Regular Fit Short Sleeve T-Shirt - White",
-      "baseline": 799.0,
-      "price": 145.0,
-      "drop_pct": 81.9,
-      "url": "https://www.jumia.com.eg/defacto-boy-crew-neck-regular-fit-short-sleeve-t-shirt-white-134090814.html"
+      "id": "jumia-135228397",
+      "name": "Slim Fit V-Neck Basic %100 Cotton T-Shirt",
+      "baseline": 1399.0,
+      "price": 259.0,
+      "drop_pct": 81.5,
+      "url": "https://www.jumia.com.eg/defacto-slim-fit-v-neck-basic-100-cotton-t-shirt-135228397.html"
     },
     {
       "id": "jumia-130207556",
@@ -43,20 +43,28 @@
       "url": "https://www.jumia.com.eg/defacto-100-cotton-regular-fit-crew-neck-short-sleeve-basic-t-shirt-men-kids-130154082.html"
     },
     {
-      "id": "jumia-134257744",
-      "name": "Defacto Knitted Short Sleeve T-Shirt - Pink",
-      "baseline": 699.0,
-      "price": 145.0,
-      "drop_pct": 79.3,
-      "url": "https://www.jumia.com.eg/defacto-knitted-short-sleeve-t-shirt-pink-134257744.html"
-    },
-    {
       "id": "jumia-130154100",
       "name": "cto Man Boxy Fit Short Sleeve Knitted T-Shirt",
       "baseline": 2499.0,
       "price": 598.0,
       "drop_pct": 76.1,
       "url": "https://www.jumia.com.eg/defacto-cto-man-boxy-fit-short-sleeve-knitted-t-shirt-130154100.html"
+    },
+    {
+      "id": "jumia-135065511",
+      "name": "Regular Fit Waist Lace-up Textured Bermuda Shorts",
+      "baseline": 999.0,
+      "price": 239.0,
+      "drop_pct": 76.1,
+      "url": "https://www.jumia.com.eg/defacto-regular-fit-waist-lace-up-textured-bermuda-shorts-135065511.html"
+    },
+    {
+      "id": "jumia-134592644",
+      "name": "Man Young Knitted - Black",
+      "baseline": 899.0,
+      "price": 219.0,
+      "drop_pct": 75.6,
+      "url": "https://www.jumia.com.eg/defacto-man-young-knitted-black-134592644.html"
     },
     {
       "id": "jumia-130207542",
@@ -83,20 +91,52 @@
       "url": "https://www.jumia.com.eg/defacto-cto-man-slim-fit-chino-chino-trousers-130154037.html"
     },
     {
+      "id": "jumia-134257744",
+      "name": "Defacto Knitted Short Sleeve T-Shirt - Pink",
+      "baseline": 699.0,
+      "price": 189.0,
+      "drop_pct": 73.0,
+      "url": "https://www.jumia.com.eg/defacto-knitted-short-sleeve-t-shirt-pink-134257744.html"
+    },
+    {
+      "id": "jumia-134524305",
+      "name": "Loose Fit Crew Neck Short Sleeve Heavy Fabric Basic T-Shirt",
+      "baseline": 799.0,
+      "price": 259.0,
+      "drop_pct": 67.6,
+      "url": "https://www.jumia.com.eg/defacto-loose-fit-crew-neck-short-sleeve-heavy-fabric-basic-t-shirt-134524305.html"
+    },
+    {
+      "id": "jumia-134256570",
+      "name": "Knitted Athlete - Lt.Khaki",
+      "baseline": 799.0,
+      "price": 259.0,
+      "drop_pct": 67.6,
+      "url": "https://www.jumia.com.eg/defacto-knitted-athlete-lt.khaki-134256570.html"
+    },
+    {
+      "id": "jumia-134393487",
+      "name": "Defacto Regular Fit Trousers - Navy",
+      "baseline": 799.0,
+      "price": 259.0,
+      "drop_pct": 67.6,
+      "url": "https://www.jumia.com.eg/defacto-regular-fit-trousers-navy-134393487.html"
+    },
+    {
+      "id": "jumia-135203162",
+      "name": "100 Cotton Slim Fit Narrow Cut Crew Neck Printed Short Sleeved Tişört",
+      "baseline": 799.0,
+      "price": 259.0,
+      "drop_pct": 67.6,
+      "url": "https://www.jumia.com.eg/defacto-100-cotton-slim-fit-narrow-cut-crew-neck-printed-short-sleeved-tisort-135203162.html"
+    },
+    {
       "id": "jumia-130207553",
       "name": "cto Woman Fitted Polo Neck Short Sleeve Tricot Dress",
       "baseline": 1999.0,
       "price": 703.0,
       "drop_pct": 64.8,
       "url": "https://www.jumia.com.eg/defacto-cto-woman-fitted-polo-neck-short-sleeve-tricot-dress-130207553.html"
-    },
-    {
-      "id": "jumia-135150505",
-      "name": "Loose Comfortable Cut Wide Leg Summer Linen Pants",
-      "baseline": 1699.0,
-      "price": 612.0,
-      "drop_pct": 64.0,
-      "url": "https://www.jumia.com.eg/defacto-loose-comfortable-cut-wide-leg-summer-linen-pants-135150505.html"
     },
     {
       "id": "jumia-134187607",
@@ -161,14 +201,6 @@
       "price": 499.0,
       "drop_pct": 57.3,
       "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-striped-jersey-mens-t-shirt-134885324.html"
-    },
-    {
-      "id": "jumia-135228397",
-      "name": "Slim Fit V-Neck Basic %100 Cotton T-Shirt",
-      "baseline": 1399.0,
-      "price": 612.0,
-      "drop_pct": 56.3,
-      "url": "https://www.jumia.com.eg/defacto-slim-fit-v-neck-basic-100-cotton-t-shirt-135228397.html"
     },
     {
       "id": "jumia-134352334",
@@ -347,22 +379,6 @@
       "url": "https://www.jumia.com.eg/lc-waikiki-printed-jersey-girls-dress-134120059.html"
     },
     {
-      "id": "jumia-134592644",
-      "name": "Man Young Knitted - Black",
-      "baseline": 899.0,
-      "price": 509.0,
-      "drop_pct": 43.4,
-      "url": "https://www.jumia.com.eg/defacto-man-young-knitted-black-134592644.html"
-    },
-    {
-      "id": "jumia-135065511",
-      "name": "Regular Fit Waist Lace-up Textured Bermuda Shorts",
-      "baseline": 999.0,
-      "price": 570.0,
-      "drop_pct": 42.9,
-      "url": "https://www.jumia.com.eg/defacto-regular-fit-waist-lace-up-textured-bermuda-shorts-135065511.html"
-    },
-    {
       "id": "jumia-130030513",
       "name": "Standard Fit Men's Cargo Pants",
       "baseline": 1289.0,
@@ -419,6 +435,14 @@
       "url": "https://www.jumia.com.eg/defacto-balloon-fit-regular-hem-linen-blended-trousers-134660170.html"
     },
     {
+      "id": "jumia-135067580",
+      "name": "Defacto Boys' Elastic Waist and Cuff Cargo Pocket Plush Fleece Lined Jogger Trousers",
+      "baseline": 439.0,
+      "price": 259.0,
+      "drop_pct": 41.0,
+      "url": "https://www.jumia.com.eg/defacto-boys-elastic-waist-and-cuff-cargo-pocket-plush-fleece-lined-jogger-trousers-135067580.html"
+    },
+    {
       "id": "jumia-134629942",
       "name": "Square Smart Speech Cards 7 Emotions and Transportation for Kids Educational Speech Therapy Flash Cards for Emotional Expression and Vocabulary",
       "baseline": 200.0,
@@ -459,14 +483,6 @@
       "url": "https://www.jumia.com.eg/ninetimes-roll-on-orginal-50ml-131345210.html"
     },
     {
-      "id": "jumia-135203306",
-      "name": "Narrow Cut Trousers",
-      "baseline": 999.0,
-      "price": 612.0,
-      "drop_pct": 38.7,
-      "url": "https://www.jumia.com.eg/defacto-narrow-cut-trousers-135203306.html"
-    },
-    {
       "id": "jumia-135180290",
       "name": "Car adventure toys for children aged 3, 4, 5, 6, 7, 8 years old, toy car tracks for children with 4 toy vehicles, pre-school educational toy vehicles",
       "baseline": 1100.0,
@@ -497,14 +513,6 @@
       "price": 899.0,
       "drop_pct": 37.1,
       "url": "https://www.jumia.com.eg/lc-waikiki-slim-fit-mens-chino-trousers-134470373.html"
-    },
-    {
-      "id": "jumia-135067380",
-      "name": "Shirt Collar Belted Linen Blend Short Sleeve Mini Dress",
-      "baseline": 899.0,
-      "price": 570.0,
-      "drop_pct": 36.6,
-      "url": "https://www.jumia.com.eg/defacto-shirt-collar-belted-linen-blend-short-sleeve-mini-dress-135067380.html"
     },
     {
       "id": "jumia-134354135",
@@ -601,6 +609,14 @@
       "price": 99.99,
       "drop_pct": 33.3,
       "url": "https://www.jumia.com.eg/generic-childrens-jeans-shirt-light-blue-134462335.html"
+    },
+    {
+      "id": "jumia-135150505",
+      "name": "Loose Comfortable Cut Wide Leg Summer Linen Pants",
+      "baseline": 1699.0,
+      "price": 1150.99,
+      "drop_pct": 32.3,
+      "url": "https://www.jumia.com.eg/defacto-loose-comfortable-cut-wide-leg-summer-linen-pants-135150505.html"
     },
     {
       "id": "jumia-134539350",
