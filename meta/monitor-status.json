@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-10T05:22:49.054723+00:00",
+  "run_at": "2026-12-10T07:07:16.955080+00:00",
   "total": 4980,
-  "priced": 4586,
-  "blocked": 6,
+  "priced": 4579,
+  "blocked": 11,
   "no_price": 0,
-  "out_of_stock": 388,
-  "priced_rate": 92.1,
+  "out_of_stock": 390,
+  "priced_rate": 91.9,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -337,6 +337,14 @@
       "price": 1079.0,
       "drop_pct": 44.6,
       "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-mens-trousers-134241663.html"
+    },
+    {
+      "id": "jumia-134120059",
+      "name": "LC Waikiki Printed Jersey Girl's Dress",
+      "baseline": 389.0,
+      "price": 219.0,
+      "drop_pct": 43.7,
+      "url": "https://www.jumia.com.eg/lc-waikiki-printed-jersey-girls-dress-134120059.html"
     },
     {
       "id": "jumia-134592644",
