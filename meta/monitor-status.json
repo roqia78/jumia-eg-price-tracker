@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-10T11:02:36.941060+00:00",
+  "run_at": "2026-12-10T12:17:51.387547+00:00",
   "total": 4980,
-  "priced": 4585,
+  "priced": 4582,
   "blocked": 0,
   "no_price": 0,
-  "out_of_stock": 395,
-  "priced_rate": 92.1,
+  "out_of_stock": 398,
+  "priced_rate": 92.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "duration_secs": null,
@@ -105,14 +105,6 @@
       "price": 259.0,
       "drop_pct": 67.6,
       "url": "https://www.jumia.com.eg/defacto-knitted-athlete-lt.khaki-134256570.html"
-    },
-    {
-      "id": "jumia-134393487",
-      "name": "Defacto Regular Fit Trousers - Navy",
-      "baseline": 799.0,
-      "price": 259.0,
-      "drop_pct": 67.6,
-      "url": "https://www.jumia.com.eg/defacto-regular-fit-trousers-navy-134393487.html"
     },
     {
       "id": "jumia-135203162",
