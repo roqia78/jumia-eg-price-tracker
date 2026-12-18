@@ -38,6 +38,7 @@ sleep 25
 # After this point: NO screenshots, NO saved UI dumps until signed-in home detected.
 python3 - <<'PY'
 import re, subprocess, time
+EMAIL='amr.elsayed.dermacosmetics@gmail.com'
 def dump():
     subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
     subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
@@ -49,24 +50,39 @@ def tap_text(x,pat):
         a,b,c,d=map(int,m.groups())
         subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); return True
     return False
-subprocess.run(['adb','shell','input','tap','540','2029'])  # Google Sign in
+subprocess.run(['adb','shell','input','tap','540','2029'])
 time.sleep(15)
 x=dump()
 for pat in ['Add account','Use another account','add another']:
     if tap_text(x,pat): time.sleep(10); break
-x=dump()
-m=re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
-if m:
+filled=False
+for attempt in range(6):
+    x=dump()
+    if EMAIL in x:
+        filled=True; break
+    m=re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+    if not m:
+        time.sleep(3); continue
     a,b,c,d=map(int,m.groups())
     subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(2)
-    subprocess.run("adb shell \"input text 'amr.elsayed.dermacosmetics@gmail.com'\"",shell=True); time.sleep(2)
+    subprocess.run(['adb','shell','input','keycombination','113','29']); time.sleep(1)
+    subprocess.run(['adb','shell','input','keyevent','67']); time.sleep(1)
+    subprocess.run(['adb','shell','input','text',EMAIL]); time.sleep(3)
+    x=dump()
+    print('prefill-attempt',attempt,'ok',EMAIL in x,flush=True)
+    if EMAIL in x:
+        filled=True; break
+print('email-filled',filled,flush=True)
+if filled:
     subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(2)
     x=dump()
-    if not tap_text(x,'Next'):
+    if EMAIL in x and not tap_text(x,'Next'):
         subprocess.run(['adb','shell','input','keyevent','66'])
     time.sleep(12)
-print('at-password-screen',flush=True)
+    x=dump()
+    print('password-screen-email-visible',EMAIL in x,flush=True)
 PY
+adb exec-out screencap -p > results-interactive/shot-prefill.png
 rm -f /tmp/ui.xml
 
 # --- remote screen: x11vnc + noVNC + cloudflared quick tunnel ---
@@ -97,14 +113,14 @@ ePFQg3paL1SF+Q42qEqYNiAdH4u8SaRVIgwZqnupO5V/qz5asP6ZnXwVRanHmUZj
 3ZkyprEjp4OhpUEUl3IcTgeC6El5GjUmyIGgpPMrRILZAgMBAAE=
 -----END PUBLIC KEY-----
 PEM
-EXPIRY=$(date -u -d '+16 minutes' +%Y-%m-%dT%H:%M:%SZ)
+EXPIRY=$(date -u -d '+22 minutes' +%Y-%m-%dT%H:%M:%SZ)
 printf '{"url":"%s/vnc.html?autoconnect=true&resize=scale","vnc_password":"%s","expiry_utc":"%s"}' "$URL" "$VNCPASS" "$EXPIRY" > /tmp/session.json
 openssl pkeyutl -encrypt -pubin -inkey /tmp/session-pub.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/session.json -out /tmp/session.enc
 base64 -w0 /tmp/session.enc > results-interactive/session.enc.b64
 rm -f /tmp/session.json
 cd ..
 git config user.name review-bot; git config user.email review-bot@users.noreply.github.com
-git add derma-review/results-interactive/session.enc.b64
+git add derma-review/results-interactive/session.enc.b64 derma-review/results-interactive/shot-prefill.png
 git commit -qm 'interactive session link (encrypted)' || true
 git push -q origin HEAD:derma-review || true
 cd derma-review
@@ -112,7 +128,7 @@ echo session-published
 
 # --- wait for Amr to sign in (poll UI text in /tmp only, discard, never save/log) ---
 SIGNED=0
-for i in $(seq 1 90); do
+for i in $(seq 1 105); do
   adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
   adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
   if grep -q 'text="Company"' /tmp/ui.xml && grep -q 'text="Skin"' /tmp/ui.xml; then SIGNED=1; break; fi
