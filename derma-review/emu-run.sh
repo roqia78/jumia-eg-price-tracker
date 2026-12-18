@@ -11,7 +11,7 @@ cd derma-review
 
 # --- tools: Xvfb + x11vnc + noVNC + cloudflared (free) ---
 sudo apt-get update -qq >/dev/null 2>&1
-sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb x11vnc novnc websockify libgl1-mesa-dri libegl1 libgles2 libxkbcommon0 libdbus-1-3 >/dev/null 2>&1
+sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb x11vnc novnc websockify libgl1-mesa-dri libegl1 libgles2 libxkbcommon0 libdbus-1-3 libpulse0 libnss3 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libasound2t64 libatk1.0-0 libatk-bridge2.0-0 libcups2t64 libdrm2 libxkbfile1 >/dev/null 2>&1
 curl -sL -o /tmp/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
 chmod +x /tmp/cloudflared
 
