@@ -11,7 +11,7 @@ cd derma-review
 
 # --- tools: Xvfb + x11vnc + noVNC + cloudflared (free) ---
 sudo apt-get update -qq >/dev/null 2>&1
-sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb x11vnc novnc websockify >/dev/null 2>&1
+sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb x11vnc novnc websockify libgl1-mesa-dri libegl1 libgles2 libxkbcommon0 libdbus-1-3 >/dev/null 2>&1
 curl -sL -o /tmp/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
 chmod +x /tmp/cloudflared
 
@@ -22,10 +22,10 @@ yes | sdkmanager --licenses >/dev/null 2>&1 || true
 ls $ANDROID_HOME/system-images/android-34/ >/dev/null 2>&1 || sdkmanager 'system-images;android-34;google_apis;x86_64' 'platform-tools' 'emulator' >/dev/null
 echo no | avdmanager create avd -n review -k 'system-images;android-34;google_apis;x86_64' -d pixel_6 --force >/dev/null
 sudo chmod 666 /dev/kvm || true
-Xvfb :99 -screen 0 1150x2550x24 >/tmp/xvfb.log 2>&1 &
+Xvfb :99 -screen 0 1150x2550x24 -ac +extension GLX +render -noreset >/tmp/xvfb.log 2>&1 &
 export DISPLAY=:99
-emulator -avd review -no-audio -gpu swiftshader_indirect -no-snapshot -wipe-data -no-boot-anim >/tmp/emu.log 2>&1 &
-timeout 120 adb wait-for-device || { echo no-device; exit 1; }
+emulator -avd review -no-audio -gpu angle_indirect -no-snapshot -wipe-data -no-boot-anim >/tmp/emu.log 2>&1 &
+timeout 120 adb wait-for-device || { echo no-device; tail -30 /tmp/emu.log; exit 1; }
 for i in $(seq 1 60); do
   B=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
   [ "$B" = "1" ] && break; sleep 5
