@@ -32,8 +32,11 @@ m=re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+)
 if m:
     a,b,c,d=map(int,m.groups())
     subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(2)
-    subprocess.run(['adb','shell','input','text','ehdaa78323@gmail.com']); time.sleep(2)
+    subprocess.run(['adb','shell','input','text','ehdaa78323%40gmail.com']); time.sleep(2)
+    subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(2)
     x=dump('results/ui-signin3.xml'); print('signin3:',texts(x),flush=True)
+    for pat in ['Next','Continue']:
+        pass
     for pat in ['Next','Continue']:
         if tap_text(x,pat):
             print('tapped next',flush=True); break
