@@ -163,7 +163,7 @@ def tap_text(x,pat):
         a,b,c,d=map(int,m.groups()); subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); return True
     return False
 subprocess.run(['adb','shell','am','start','-a','android.settings.ADD_ACCOUNT_SETTINGS','--esa','account_types','com.google'],capture_output=True)
-for i in range(36):
+for i in range(72):
     x=dump()
     if 'Use your Google Account' in x: break
     if 'Checking info' in x: time.sleep(5); continue
@@ -240,6 +240,11 @@ PYEOF4
   rm -f /tmp/ui.xml
 }
 if [ ! -s /tmp/pass.enc.b64 ]; then echo no-ciphertext; echo 0 > results-auto/signed.txt; echo no-ciphertext > results-auto/stage.txt; publish; exit 0; fi
+FOCUS=$(adb shell dumpsys activity activities 2>/dev/null | grep -m1 topResumedActivity || true)
+echo "pre-decrypt-focus $FOCUS"
+case "$FOCUS" in *com.google.android.gms*) echo signin-still-open ;;
+  *) echo signin-reopen-before-decrypt; python3 /tmp/refill.py || true ;;
+esac
 base64 -d /tmp/pass.enc.b64 > /tmp/pass.enc
 openssl pkeyutl -decrypt -inkey /tmp/ci-key.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/pass.enc -out /tmp/pass.txt
 python3 - <<'PYEOF2'
