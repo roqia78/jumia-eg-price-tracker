@@ -5,7 +5,7 @@
 set +x
 export ANDROID_HOME=${ANDROID_HOME:-$ANDROID_SDK_ROOT}
 export PATH=$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH
-mkdir -p derma-review/results-auto $HOME/.android/avd
+rm -rf derma-review/results-auto; mkdir -p derma-review/results-auto $HOME/.android/avd
 export ANDROID_AVD_HOME=$HOME/.android/avd
 cd derma-review
 
@@ -57,7 +57,7 @@ for wait_i in range(36):
     tapped=False
     for pat in ['Skip','Not now',"Don't",'No thanks','Add account','Use another account']:
         if tap_text(x,pat):
-            print('tapped',pat,flush=True); tapped=True; break
+            print('tapped',pat,file=sys.stderr,flush=True); tapped=True; break
     if tapped:
         continue
     if 'Sign in' in x and 'Derma' in x:
@@ -115,7 +115,7 @@ for i in $(seq 1 36); do
   fi
   sleep 20
 done
-if [ ! -s /tmp/pass.enc.b64 ]; then echo no-ciphertext; echo 0 > results-auto/signed.txt; cd ..; git add derma-review/results-auto; git commit -qm 'auto no ciphertext' || true; git push -q origin HEAD:derma-review || true; exit 0; fi
+if [ ! -s /tmp/pass.enc.b64 ]; then echo no-ciphertext; echo 0 > results-auto/signed.txt; cd ..; git fetch -q origin derma-review || true; git reset -q --mixed origin/derma-review || true; git add -A derma-review/results-auto; git commit -qm 'auto no ciphertext' || true; git push -q origin HEAD:derma-review || true; exit 0; fi
 base64 -d /tmp/pass.enc.b64 > /tmp/pass.enc
 # decrypt to tmpfs file only, type it, shred; never echo/log/screenshot password screen
 openssl pkeyutl -decrypt -inkey /tmp/ci-key.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/pass.enc -out /tmp/pass.txt
@@ -133,6 +133,8 @@ if m:
     a,b,c,d=map(int,m.groups())
     subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(2)
 # adb input text: escape shell specials; password charset restricted to [A-Za-z0-9._-] by generator
+subprocess.run(['adb','shell','input','keycombination','113','29']); time.sleep(1)
+subprocess.run(['adb','shell','input','keyevent','67']); time.sleep(1)
 subprocess.run(['adb','shell','input','text',pw]); time.sleep(2)
 subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(2)
 x=dump()
@@ -147,17 +149,42 @@ shred -u /tmp/pass.txt /tmp/pass.enc /tmp/pass.enc.b64 /tmp/ci-key.pem 2>/dev/nu
 rm -f /tmp/ui.xml
 
 # --- wait signed-in home (poll UI text in /tmp only) ---
-SIGNED=0
-for i in $(seq 1 36); do
-  adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
-  adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
-  if grep -q 'text="Company"' /tmp/ui.xml && grep -q 'text="Skin"' /tmp/ui.xml; then SIGNED=1; break; fi
-  sleep 10
-done
+SIGNED=$(python3 - <<'PY3'
+import re, subprocess, time, sys
+def dump():
+    subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+    subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
+    try: return open('/tmp/ui.xml').read()
+    except Exception: return ''
+def tap_text(x,pat):
+    m=re.search(r'text="'+re.escape(pat)+r'"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+    if m:
+        a,b,c,d=map(int,m.groups())
+        subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); return True
+    return False
+signed=0
+for i in range(42):
+    x=dump()
+    texts=re.findall(r'text="([^"]+)"',x)
+    print('post-pass',i,texts[:14],file=sys.stderr,flush=True)
+    if 'Company' in texts and 'Skin' in texts:
+        signed=1; break
+    if any('wrong password' in t.lower() or 'incorrect' in t.lower() for t in texts):
+        print('password-rejected',file=sys.stderr,flush=True); break
+    tapped=False
+    for pat in ['I agree','Accept','Continue','Get started','Allow','OK','Next','Skip','Not now']:
+        if pat in texts and tap_text(x,pat):
+            print('tapped',pat,file=sys.stderr,flush=True); tapped=True; break
+    time.sleep(8 if tapped else 10)
+print(signed)
+PY3
+)
+SIGNED=$(echo "$SIGNED" | tail -1)
 rm -f /tmp/ui.xml
 echo "signed=$SIGNED"
 if [ "$SIGNED" = "1" ]; then
   sleep 3
+  adb exec-out screencap -p > results-auto/shot-home.png
   python3 - <<'PY'
 import re, subprocess, time
 subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
@@ -180,7 +207,9 @@ PY
 fi
 echo "$SIGNED" > results-auto/signed.txt
 cd ..
-git add derma-review/results-auto
+git fetch -q origin derma-review || true
+git reset -q --mixed origin/derma-review || true
+git add -A derma-review/results-auto
 git commit -qm 'auto counting results' || true
 git push -q origin HEAD:derma-review || true
 echo done
