@@ -89,7 +89,8 @@ for attempt in range(8):
     x=dump()
     if EMAIL in x and ('Use your Google Account' in x or 'Email or phone' in x or 'Welcome' in x):
         filled=True; break
-    if not any(k in x for k in ['Use your Google Account','Email or phone','Checking info','Sign in']):
+    pkgs=set(re.findall(r'package="([^"]+)"',x))
+    if pkgs & {'com.google.android.apps.nexuslauncher','com.google.android.googlequicksearchbox','com.android.launcher3'}:
         print('sys-left-signin-relaunch',attempt,flush=True)
         subprocess.run(['adb','shell','am','start','-a','android.settings.ADD_ACCOUNT_SETTINGS','--esa','account_types','com.google'],capture_output=True)
         time.sleep(10); continue
@@ -104,10 +105,20 @@ for attempt in range(8):
     else:
         tx,ty=540,[850,950,1050,1150,750,1250][attempt % 6]
     print('sys-field-try',attempt,tx,ty,'cands',len(cands),flush=True)
-    subprocess.run(['adb','shell','input','tap',str(tx),str(ty)]); time.sleep(2)
-    subprocess.run(['adb','shell','input','keycombination','113','29']); time.sleep(1)
-    subprocess.run(['adb','shell','input','keyevent','67']); time.sleep(1)
-    subprocess.run(['adb','shell','input','text',EMAIL]); time.sleep(3)
+    subprocess.run(['adb','shell','input','tap',str(tx),str(ty)]); time.sleep(3)
+    x2=dump(); print('sys-field-focused','focused="true"' in x2,flush=True)
+    if attempt==0:
+        subprocess.run(['adb','shell','input','text',EMAIL])
+    else:
+        # keyevent-by-keyevent fallback
+        for ch in EMAIL:
+            if ch.isalpha(): code=str(29+ord(ch.lower())-97); subprocess.run(['adb','shell','input','keyevent',code])
+            elif ch.isdigit(): subprocess.run(['adb','shell','input','keyevent',str(7+int(ch))])
+            elif ch=='@': subprocess.run(['adb','shell','input','keyevent','77'])
+            elif ch=='.': subprocess.run(['adb','shell','input','keyevent','56'])
+            elif ch=='_': subprocess.run(['adb','shell','input','keycombination','59','69'])
+            time.sleep(0.05)
+    time.sleep(3)
     if try_type():
         filled=True; break
     # NO back key anywhere: it exits WebView sign-in to launcher/search.
