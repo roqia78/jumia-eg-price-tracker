@@ -60,23 +60,37 @@ for i in range(36):
     if not tapped and i in (8,16,24):
         subprocess.run(['adb','shell','am','start','-a','android.settings.ADD_ACCOUNT_SETTINGS','--esa','account_types','com.google'],capture_output=True)
     time.sleep(5)
+# diagnostic dump of sign-in screen (no password yet)
+subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+subprocess.run(['adb','pull','/sdcard/ui.xml','results-auto/ui-sys-signin.xml'],capture_output=True)
 filled=False
-for attempt in range(6):
+def try_type():
+    x=dump()
+    return EMAIL in x
+for attempt in range(8):
     x=dump()
     if EMAIL in x:
         filled=True; break
-    m=re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
-    if not m:
-        time.sleep(3); continue
-    a,b,c,d=map(int,m.groups())
-    subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(2)
+    # candidate field nodes: EditText, or wide clickable in middle band
+    cands=[]
+    for m in re.finditer(r'class="([^"]*)"[^>]*clickable="(true|false)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x):
+        cls,click,a,b,c,d=m.group(1),m.group(2),*map(int,m.groups()[2:])
+        if 'EditText' in cls or (click=='true' and c-a>600 and 60<d-b<220 and 600<b<1500):
+            cands.append(((a+c)//2,(b+d)//2))
+    if attempt < len(cands):
+        tx,ty=cands[attempt]
+    else:
+        tx,ty=540,[850,950,1050,1150,750,1250][attempt % 6]
+    print('sys-field-try',attempt,tx,ty,'cands',len(cands),flush=True)
+    subprocess.run(['adb','shell','input','tap',str(tx),str(ty)]); time.sleep(2)
     subprocess.run(['adb','shell','input','keycombination','113','29']); time.sleep(1)
     subprocess.run(['adb','shell','input','keyevent','67']); time.sleep(1)
     subprocess.run(['adb','shell','input','text',EMAIL]); time.sleep(3)
-    x=dump(); print('sys-prefill',attempt,'ok',EMAIL in x,flush=True)
-    if EMAIL in x:
+    if try_type():
         filled=True; break
+    subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(1)
 print('sys-email-filled',filled,flush=True)
+open('results-auto/sys-email-filled.txt','w').write('1' if filled else '0')
 if filled:
     subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(2)
     x=dump()
@@ -84,9 +98,16 @@ if filled:
         subprocess.run(['adb','shell','input','keyevent','66'])
     time.sleep(12)
     x=dump(); print('sys-password-screen-email-visible',EMAIL in x,flush=True)
-PYEOF
+    open('results-auto/sys-pass-screen.txt','w').write('1' if EMAIL in x else '0')
 adb exec-out screencap -p > results-auto/shot-sys-prefill.png
 rm -f /tmp/ui.xml
+if [ "$(cat results-auto/sys-email-filled.txt 2>/dev/null)" != "1" ]; then
+  echo email-not-filled > results-auto/stage.txt; echo 0 > results-auto/sys-saved.txt; echo 0 > results-auto/signed.txt
+  cd ..; git config user.name review-bot; git config user.email review-bot@users.noreply.github.com
+  git fetch -q origin derma-review || true; git reset -q --mixed origin/derma-review || true
+  git add -A derma-review/results-auto; git commit -qm 'system signin email field diagnostic' || true; git push -q origin HEAD:derma-review || true
+  echo aborted-email-not-filled; exit 0
+fi
 openssl genrsa -out /tmp/ci-key.pem 2048 >/dev/null 2>&1
 openssl rsa -in /tmp/ci-key.pem -pubout -out results-auto/ci-pub.pem >/dev/null 2>&1
 rm -f results-auto/pass.enc.b64
@@ -162,7 +183,7 @@ def account_saved():
     r=subprocess.run(['adb','shell','dumpsys','account'],capture_output=True,text=True)
     return EMAIL in (r.stdout or '')
 saved=0
-for i in range(42):
+for i in range(30):
     if account_saved():
         saved=1; print('account-saved-dumpsys',file=sys.stderr,flush=True); break
     x=dump(); texts=re.findall(r'text="([^"]+)"',x)
