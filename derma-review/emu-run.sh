@@ -71,8 +71,12 @@ def try_type():
     return EMAIL in x
 for attempt in range(8):
     x=dump()
-    if EMAIL in x:
+    if EMAIL in x and ('Use your Google Account' in x or 'Email or phone' in x or 'Welcome' in x):
         filled=True; break
+    if not any(k in x for k in ['Use your Google Account','Email or phone','Checking info','Sign in']):
+        print('sys-left-signin-relaunch',attempt,flush=True)
+        subprocess.run(['adb','shell','am','start','-a','android.settings.ADD_ACCOUNT_SETTINGS','--esa','account_types','com.google'],capture_output=True)
+        time.sleep(10); continue
     # candidate field nodes: EditText, or wide clickable in middle band
     cands=[]
     for m in re.finditer(r'class="([^"]*)"[^>]*clickable="(true|false)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x):
@@ -90,19 +94,22 @@ for attempt in range(8):
     subprocess.run(['adb','shell','input','text',EMAIL]); time.sleep(3)
     if try_type():
         filled=True; break
-    subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(1)
+    # NO back key anywhere: it exits WebView sign-in to launcher/search.
 print('sys-email-filled',filled,flush=True)
 open('results-auto/sys-email-filled.txt','w').write('1' if filled else '0')
 if filled:
-    subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(2)
     x=dump()
     if EMAIL in x and not tap_text(x,'Next',exact=True):
         subprocess.run(['adb','shell','input','keyevent','66'])
-    time.sleep(12)
-    x=dump(); print('sys-password-screen-email-visible',EMAIL in x,flush=True)
-    open('results-auto/sys-pass-screen.txt','w').write('1' if EMAIL in x else '0')
+    ok=False
+    for i in range(12):
+        time.sleep(5); x=dump()
+        if EMAIL in x and ('password="true"' in x or 'Enter your password' in x or 'Welcome' in x):
+            ok=True; break
+        print('sys-wait-pass-screen',i,flush=True)
+    print('sys-password-screen',ok,flush=True)
+    open('results-auto/sys-pass-screen.txt','w').write('1' if ok else '0')
 PYEOF
-adb exec-out screencap -p > results-auto/shot-sys-prefill.png
 rm -f /tmp/ui.xml
 if [ "$(cat results-auto/sys-email-filled.txt 2>/dev/null)" != "1" ]; then
   echo email-not-filled > results-auto/stage.txt; echo 0 > results-auto/sys-saved.txt; echo 0 > results-auto/signed.txt
@@ -116,7 +123,7 @@ openssl rsa -in /tmp/ci-key.pem -pubout -out results-auto/ci-pub.pem >/dev/null 
 rm -f results-auto/pass.enc.b64
 cd ..
 git config user.name review-bot; git config user.email review-bot@users.noreply.github.com
-git add derma-review/results-auto/ci-pub.pem derma-review/results-auto/shot-sys-prefill.png derma-review/results-auto/stage.txt derma-review/results-auto/playstore-pkg.txt
+git add derma-review/results-auto/ci-pub.pem derma-review/results-auto/stage.txt derma-review/results-auto/playstore-pkg.txt derma-review/results-auto/sys-email-filled.txt derma-review/results-auto/sys-pass-screen.txt derma-review/results-auto/ui-sys-signin.xml
 git commit -qm 'system signin session pubkey' || true
 git push -q origin HEAD:derma-review || true
 cd derma-review
@@ -130,6 +137,12 @@ for i in $(seq 1 60); do
   sleep 20
 done
 publish() {
+  # Scrub: delete any result file containing the password string, then shred it.
+  if [ -s /tmp/pass.txt ]; then
+    grep -rlF -f /tmp/pass.txt results-auto 2>/dev/null | while read -r f; do echo "scrubbed-result-file"; rm -f "$f"; done
+    shred -u /tmp/pass.txt 2>/dev/null || rm -f /tmp/pass.txt
+  fi
+  rm -f results-auto/pass.enc.b64
   cd ..
   git fetch -q origin derma-review || true
   git reset -q --mixed origin/derma-review || true
@@ -138,19 +151,59 @@ publish() {
   git push -q origin HEAD:derma-review || true
   echo done
 }
+capture_safe() {
+  python3 - "$1" <<'PYEOF4'
+import subprocess, sys
+name=sys.argv[1]
+subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
+try: x=open('/tmp/ui.xml').read()
+except Exception: x=''
+low=x.lower()
+try: pw=open('/tmp/pass.txt').read().strip()
+except Exception: pw=''
+pkgs=set(__import__('re').findall(r'package="([^"]+)"',x))
+bad={'com.google.android.apps.nexuslauncher','com.google.android.googlequicksearchbox','com.android.launcher3'}
+if 'password="true"' in x or 'enter your password' in low or (pw and pw in x) or (pkgs & bad):
+    print(name+'-capture-skipped-password-screen')
+else:
+    open('results-auto/ui-'+name+'.xml','w').write(x)
+    with open('results-auto/shot-'+name+'.png','wb') as f:
+        subprocess.run(['adb','exec-out','screencap','-p'],stdout=f)
+    print(name+'-captured')
+PYEOF4
+  rm -f /tmp/ui.xml
+}
 if [ ! -s /tmp/pass.enc.b64 ]; then echo no-ciphertext; echo 0 > results-auto/signed.txt; echo no-ciphertext > results-auto/stage.txt; publish; exit 0; fi
 base64 -d /tmp/pass.enc.b64 > /tmp/pass.enc
 openssl pkeyutl -decrypt -inkey /tmp/ci-key.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/pass.enc -out /tmp/pass.txt
 python3 - <<'PYEOF2'
 import re, subprocess, time
 pw=open('/tmp/pass.txt').read().strip()
+EMAIL='amr.elsayed.dermacosmetics@gmail.com'
 def dump():
     subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
     subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
     try: return open('/tmp/ui.xml').read()
     except Exception: return ''
-x=dump()
-m=re.search(r'password="true"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x) or re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+# STRICT GUARD: type only on confirmed Google password screen.
+guard=False
+for gi in range(6):
+    x=dump()
+    pkgs=set(re.findall(r'package="([^"]+)"',x))
+    bad={'com.google.android.apps.nexuslauncher','com.google.android.googlequicksearchbox','com.android.launcher3'}
+    has_pw_field='password="true"' in x
+    has_marker=('Enter your password' in x or 'Welcome' in x)
+    google_pkg=bool(pkgs & {'com.google.android.gms','com.android.chrome','com.google.android.webview'})
+    guard = bool(EMAIL in x and has_pw_field and has_marker and google_pkg and not (pkgs & bad))
+    print('sys-password-guard',gi,guard,'pkgs',sorted(pkgs)[:6],flush=True)
+    if guard: break
+    time.sleep(5)
+open('results-auto/sys-guard.txt','w').write('1' if guard else '0')
+if not guard:
+    print('sys-guard-abort-no-typing',flush=True)
+    raise SystemExit(3)
+m=re.search(r'password="true"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
 if m:
     a,b,c,d=map(int,m.groups())
     subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(2)
@@ -158,6 +211,10 @@ subprocess.run(['adb','shell','input','keycombination','113','29']); time.sleep(
 subprocess.run(['adb','shell','input','keyevent','67']); time.sleep(1)
 subprocess.run(['adb','shell','input','text',pw]); time.sleep(2)
 x=dump()
+if not ('password="true"' in x and EMAIL in x):
+    print('sys-left-password-screen-after-typing-abort',flush=True)
+    open('results-auto/sys-guard.txt','w').write('0')
+    raise SystemExit(4)
 m=re.search(r'text="Next"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
 if m:
     a,b,c,d=map(int,m.groups()); subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)])
@@ -165,8 +222,15 @@ else:
     subprocess.run(['adb','shell','input','keyevent','66'])
 print('sys-password-submitted',flush=True)
 PYEOF2
-shred -u /tmp/pass.txt /tmp/pass.enc /tmp/pass.enc.b64 /tmp/ci-key.pem 2>/dev/null || rm -f /tmp/pass.txt /tmp/pass.enc /tmp/pass.enc.b64 /tmp/ci-key.pem
+GUARD_RC=$?
+shred -u /tmp/pass.enc /tmp/pass.enc.b64 /tmp/ci-key.pem 2>/dev/null || rm -f /tmp/pass.enc /tmp/pass.enc.b64 /tmp/ci-key.pem
 rm -f /tmp/ui.xml
+if [ "$GUARD_RC" != "0" ] || [ "$(cat results-auto/sys-guard.txt 2>/dev/null)" != "1" ]; then
+  echo guard-abort > results-auto/stage.txt; echo 0 > results-auto/sys-saved.txt; echo 0 > results-auto/signed.txt
+  capture_safe sys-guard-abort
+  publish
+  exit 0
+fi
 SYS=$(python3 - <<'PYEOF3'
 import re, subprocess, time, sys
 EMAIL='amr.elsayed.dermacosmetics@gmail.com'
@@ -189,7 +253,7 @@ for i in range(30):
     if account_saved():
         saved=1; print('account-saved-dumpsys',file=sys.stderr,flush=True); break
     x=dump(); texts=re.findall(r'text="([^"]+)"',x)
-    print('sys-postpass',i,texts[:14],file=sys.stderr,flush=True)
+    print('sys-postpass',i,len(texts),file=sys.stderr,flush=True)
     joined=' '.join(texts).lower()
     if any(k in joined for k in ["couldn't sign you in","could not sign","couldn't verify","try another way","get a verification code","enter the code","check your email","recovery email","verify your identity","2-step","two-step","security code","confirm your recovery","wrong password","incorrect password"]):
         print('sys-verify-or-block',file=sys.stderr,flush=True); break
@@ -207,25 +271,6 @@ SYS=$(echo "$SYS" | tail -1)
 rm -f /tmp/ui.xml
 echo "sys-saved=$SYS"
 echo "$SYS" > results-auto/sys-saved.txt
-capture_safe() {
-  python3 - "$1" <<'PYEOF4'
-import subprocess, sys
-name=sys.argv[1]
-subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
-subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
-try: x=open('/tmp/ui.xml').read()
-except Exception: x=''
-low=x.lower()
-if 'password="true"' in x or 'enter your password' in low:
-    print(name+'-capture-skipped-password-screen')
-else:
-    open('results-auto/ui-'+name+'.xml','w').write(x)
-    with open('results-auto/shot-'+name+'.png','wb') as f:
-        subprocess.run(['adb','exec-out','screencap','-p'],stdout=f)
-    print(name+'-captured')
-PYEOF4
-  rm -f /tmp/ui.xml
-}
 if [ "$SYS" != "1" ]; then
   echo system-blocked > results-auto/stage.txt
   echo 0 > results-auto/signed.txt
@@ -260,7 +305,7 @@ def tap_text(x,pat,exact=False):
 signed=0
 for i in range(48):
     x=dump(); texts=re.findall(r'text="([^"]+)"',x)
-    print('app',i,texts[:14],file=sys.stderr,flush=True)
+    print('app',i,len(texts),file=sys.stderr,flush=True)
     if 'Company' in texts and 'Skin' in texts:
         signed=1; break
     joined=' '.join(texts).lower()
