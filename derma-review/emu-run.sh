@@ -34,6 +34,8 @@ adb shell settings put secure user_setup_complete 1 >/dev/null 2>&1 || true
 adb shell settings put global device_provisioned 1 >/dev/null 2>&1 || true
 adb shell settings put global stay_on_while_plugged_in 3 >/dev/null 2>&1 || true
 adb shell svc power stayon true >/dev/null 2>&1 || true
+adb shell settings put system screen_off_timeout 2147483647 >/dev/null 2>&1 || true
+adb shell settings put secure lock_screen_lock_after_timeout 2147483647 >/dev/null 2>&1 || true
 sleep 5
 adb shell pm list packages com.android.vending > results-auto/playstore-pkg.txt 2>/dev/null || true
 cat results-auto/playstore-pkg.txt
@@ -147,12 +149,56 @@ git commit -qm 'system signin session pubkey' || true
 git push -q origin HEAD:derma-review || true
 cd derma-review
 echo pubkey-published
+cat > /tmp/refill.py <<'PYEOFR'
+import re, subprocess, time
+EMAIL='amr.elsayed.dermacosmetics@gmail.com'
+def dump():
+    subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+    subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
+    try: return open('/tmp/ui.xml').read()
+    except Exception: return ''
+def tap_text(x,pat):
+    m=re.search(r'text="'+re.escape(pat)+r'"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+    if m:
+        a,b,c,d=map(int,m.groups()); subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); return True
+    return False
+subprocess.run(['adb','shell','am','start','-a','android.settings.ADD_ACCOUNT_SETTINGS','--esa','account_types','com.google'],capture_output=True)
+for i in range(36):
+    x=dump()
+    if 'Use your Google Account' in x: break
+    if 'Checking info' in x: time.sleep(5); continue
+    for pat in ['Google','Add account','Sign in','Continue']:
+        if tap_text(x,pat): break
+    time.sleep(5)
+x=dump()
+m=re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+if m:
+    a,b,c,d=map(int,m.groups()); subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(3)
+subprocess.run(['adb','shell','input','text',EMAIL]); time.sleep(3)
+x=dump()
+if EMAIL in x and not tap_text(x,'Next'):
+    subprocess.run(['adb','shell','input','keyevent','66'])
+for i in range(12):
+    time.sleep(5); x=dump()
+    if EMAIL in x and ('password="true"' in x or 'Enter your password' in x or 'Welcome' in x):
+        print('refill-password-screen-ok',flush=True); break
+else:
+    print('refill-password-screen-fail',flush=True)
+PYEOFR
 for i in $(seq 1 60); do
   git -C .. fetch -q origin derma-review 2>/dev/null || true
   if git -C .. cat-file -e origin/derma-review:derma-review/results-auto/pass.enc.b64 2>/dev/null; then
     git -C .. show origin/derma-review:derma-review/results-auto/pass.enc.b64 > /tmp/pass.enc.b64
     break
   fi
+  adb shell input keyevent 224 >/dev/null 2>&1 || true
+  FOCUS=$(adb shell dumpsys activity activities 2>/dev/null | grep -m1 topResumedActivity || true)
+  echo "keepalive $i $FOCUS"
+  case "$FOCUS" in *nexuslauncher*|*googlequicksearchbox*|*launcher3*)
+    echo keepalive-relaunch-signin
+    python3 /tmp/refill.py || true
+    ;;
+  esac
   sleep 20
 done
 publish() {
