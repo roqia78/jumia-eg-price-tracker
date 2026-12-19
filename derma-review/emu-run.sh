@@ -318,7 +318,10 @@ for i in range(30):
     if account_saved():
         saved=1; print('account-saved-dumpsys',file=sys.stderr,flush=True); break
     x=dump(); texts=re.findall(r'text="([^"]+)"',x)
-    print('sys-postpass',i,len(texts),file=sys.stderr,flush=True)
+    try: pw=open('/tmp/pass.txt').read().strip()
+    except Exception: pw=''
+    safe=[t.replace(pw,'[redacted]') if pw else t for t in texts]
+    print('sys-postpass',i,safe[:16],file=sys.stderr,flush=True)
     joined=' '.join(texts).lower()
     if any(k in joined for k in ["couldn't sign you in","could not sign","couldn't verify","try another way","get a verification code","enter the code","check your email","recovery email","verify your identity","2-step","two-step","security code","confirm your recovery","wrong password","incorrect password"]):
         print('sys-verify-or-block',file=sys.stderr,flush=True); break
