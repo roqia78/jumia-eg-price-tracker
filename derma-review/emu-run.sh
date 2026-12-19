@@ -99,6 +99,7 @@ if filled:
     time.sleep(12)
     x=dump(); print('sys-password-screen-email-visible',EMAIL in x,flush=True)
     open('results-auto/sys-pass-screen.txt','w').write('1' if EMAIL in x else '0')
+PYEOF
 adb exec-out screencap -p > results-auto/shot-sys-prefill.png
 rm -f /tmp/ui.xml
 if [ "$(cat results-auto/sys-email-filled.txt 2>/dev/null)" != "1" ]; then
