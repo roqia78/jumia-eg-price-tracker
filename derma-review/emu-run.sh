@@ -163,7 +163,7 @@ def tap_text(x,pat):
         a,b,c,d=map(int,m.groups()); subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); return True
     return False
 subprocess.run(['adb','shell','am','start','-a','android.settings.ADD_ACCOUNT_SETTINGS','--esa','account_types','com.google'],capture_output=True)
-for i in range(72):
+for i in range(40):
     x=dump()
     if 'Use your Google Account' in x: break
     if 'Checking info' in x: time.sleep(5); continue
