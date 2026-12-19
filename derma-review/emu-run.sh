@@ -5,15 +5,11 @@
 set +x
 export ANDROID_HOME=${ANDROID_HOME:-$ANDROID_SDK_ROOT}
 export PATH=$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH
-mkdir -p derma-review/results-interactive $HOME/.android/avd
+mkdir -p derma-review/results-auto $HOME/.android/avd
 export ANDROID_AVD_HOME=$HOME/.android/avd
 cd derma-review
 
 # --- tools: Xvfb + x11vnc + noVNC + cloudflared (free) ---
-echo setup-start
-timeout 240 sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb x11vnc novnc websockify >/dev/null 2>&1; echo apt-done
-curl -sL -o /tmp/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
-chmod +x /tmp/cloudflared
 
 # --- app + emulator (same as proven probe) ---
 curl -sL -A 'Mozilla/5.0' -o app.xapk 'https://d.apkpure.net/b/XAPK/maaty.edu.derma_cosmetics?version=latest'
@@ -22,18 +18,16 @@ yes | sdkmanager --licenses >/dev/null 2>&1 || true
 ls $ANDROID_HOME/system-images/android-34/ >/dev/null 2>&1 || sdkmanager 'system-images;android-34;google_apis;x86_64' 'platform-tools' 'emulator' >/dev/null
 echo no | avdmanager create avd -n review -k 'system-images;android-34;google_apis;x86_64' -d pixel_6 --force >/dev/null
 sudo chmod 666 /dev/kvm || true
-Xvfb :99 -screen 0 1150x2550x24 -ac +extension GLX +render -noreset >/tmp/xvfb.log 2>&1 &
-export DISPLAY=:99
-emulator -avd review -no-audio -gpu angle_indirect -no-snapshot -wipe-data -no-boot-anim >/tmp/emu.log 2>&1 &
+emulator -avd review -no-window -no-audio -gpu angle_indirect -no-snapshot -wipe-data -no-boot-anim >/tmp/emu.log 2>&1 &
 timeout 120 adb wait-for-device || { echo no-device; tail -30 /tmp/emu.log; exit 1; }
-for i in $(seq 1 60); do
+for i in $(seq 1 36); do
   B=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
   [ "$B" = "1" ] && break; sleep 5
 done
 echo boot-done
 adb install-multiple -r -g maaty.edu.derma_cosmetics.apk config.en.apk config.mdpi.apk config.fr.apk config.arm64_v8a.apk >/dev/null
 adb shell monkey -p maaty.edu.derma_cosmetics -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
-sleep 25
+sleep 18
 # Navigate to Google password screen for the temp account (email is not secret).
 # After this point: NO screenshots, NO saved UI dumps until signed-in home detected.
 python3 - <<'PY'
@@ -50,14 +44,24 @@ def tap_text(x,pat):
         a,b,c,d=map(int,m.groups())
         subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); return True
     return False
-# Tap Sign in repeatedly until Google account/email UI appears
-for nav in range(8):
+subprocess.run(['adb','shell','input','tap','540','2029'])
+for wait_i in range(36):
+    time.sleep(5)
     x=dump()
-    if 'EditText' in x or 'Add account' in x or 'Use another account' in x or 'Choose an account' in x:
-        print('google-ui-reached',nav,flush=True); break
-    if not tap_text(x,'Sign in'):
+    texts=re.findall(r'text="([^"]+)"',x)
+    print('wait-screen',wait_i,texts[:12],flush=True)
+    if 'Email or phone' in x or 'Add account' in x or 'Use another account' in x:
+        break
+    if 'Checking info' in x:
+        continue
+    tapped=False
+    for pat in ['Skip','Not now',"Don't",'No thanks','Add account','Use another account']:
+        if tap_text(x,pat):
+            print('tapped',pat,flush=True); tapped=True; break
+    if tapped:
+        continue
+    if 'Sign in' in x and 'Derma' in x:
         subprocess.run(['adb','shell','input','tap','540','2029'])
-    time.sleep(8)
 x=dump()
 for pat in ['Add account','Use another account','add another']:
     if tap_text(x,pat): time.sleep(10); break
@@ -87,60 +91,64 @@ if filled:
     time.sleep(12)
     x=dump()
     print('password-screen-email-visible',EMAIL in x,flush=True)
-    # focus the (empty) password field so VNC typing lands there
-    m=re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
-    if m:
-        a,b,c,d=map(int,m.groups())
-        subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(2)
-        print('password-field-focused',True,flush=True)
 PY
-adb exec-out screencap -p > results-interactive/shot-prefill.png
+adb exec-out screencap -p > results-auto/shot-prefill.png
 rm -f /tmp/ui.xml
 
-# --- remote screen: x11vnc + noVNC + cloudflared quick tunnel ---
-VNCPASS=$(head -c 64 /dev/urandom | tr -dc 'a-zA-Z0-9' | head -c 8)
-x11vnc -storepasswd "$VNCPASS" /tmp/vncpass >/dev/null 2>&1
-x11vnc -display :99 -rfbauth /tmp/vncpass -forever -shared -noxdamage -xkb -modtweak -wait 5 -defer 5 -bg -o /tmp/x11vnc.log
-websockify --web=/usr/share/novnc 6080 localhost:5900 >/tmp/websockify.log 2>&1 &
-/tmp/cloudflared tunnel --url http://localhost:6080 --no-autoupdate >/tmp/tunnel.log 2>&1 &
-URL=""
-for i in $(seq 1 30); do
-  URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' /tmp/tunnel.log | head -1)
-  [ -n "$URL" ] && break; sleep 2
-done
-if [ -z "$URL" ]; then echo tunnel-failed; exit 1; fi
-echo tunnel-up
-
-# Encrypt {url, vnc password, expiry} to Muse's public key; commit ciphertext only.
-cat > /tmp/session-pub.pem <<'PEM'
------BEGIN PUBLIC KEY-----
-MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEArPcFsd11uCx5BIqHqifM
-Ylrc9ajvgkDn1lbSWsaOsThHvbDrI3WWsEaX6UlAYL3vDt9zPJ9YNjghO1USBXa5
-vTxc2ZXyczcCOxAwzR+owYV1gbpa6AyaMkCyPr1jaqMI2mzjTu5NB3OI/OBF0sHj
-PvSMjhvxTUo7Qs/eSyFAkdfH9wZh9+XVKbel/pqBnTi+NLTNrG99qrU2kb0DILIi
-5kD9zIS+WwBITEWvZBas7bQtTCHMS4QIhumPCdNNlJ/P05uA+njX8MZha8rW0sVk
-U4miHLKdgXNC2/cJFDyqUSw0ZfmsT39QXxXrCPglUbKFA8KMyJjWvM9ZcivR1AfZ
-bJVLNEQdbe7gDiGvSupzpIjH0D0RUqrRU622fFVK9422GKYKyGuXfMS/nkg8iSES
-ePFQg3paL1SF+Q42qEqYNiAdH4u8SaRVIgwZqnupO5V/qz5asP6ZnXwVRanHmUZj
-3ZkyprEjp4OhpUEUl3IcTgeC6El5GjUmyIGgpPMrRILZAgMBAAE=
------END PUBLIC KEY-----
-PEM
-EXPIRY=$(date -u -d '+28 minutes' +%Y-%m-%dT%H:%M:%SZ)
-printf '{"url":"%s/vnc.html?autoconnect=true&resize=scale","vnc_password":"%s","expiry_utc":"%s"}' "$URL" "$VNCPASS" "$EXPIRY" > /tmp/session.json
-openssl pkeyutl -encrypt -pubin -inkey /tmp/session-pub.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/session.json -out /tmp/session.enc
-base64 -w0 /tmp/session.enc > results-interactive/session.enc.b64
-rm -f /tmp/session.json
+# --- auto sign-in: ephemeral RSA keypair; Muse commits password ciphertext only ---
+openssl genrsa -out /tmp/ci-key.pem 2048 >/dev/null 2>&1
+openssl rsa -in /tmp/ci-key.pem -pubout -out results-auto/ci-pub.pem >/dev/null 2>&1
+rm -f results-auto/pass.enc.b64
 cd ..
 git config user.name review-bot; git config user.email review-bot@users.noreply.github.com
-git add derma-review/results-interactive/session.enc.b64 derma-review/results-interactive/shot-prefill.png
-git commit -qm 'interactive session link (encrypted)' || true
+git add derma-review/results-auto/ci-pub.pem derma-review/results-auto/shot-prefill.png
+git commit -qm 'auto session pubkey' || true
 git push -q origin HEAD:derma-review || true
 cd derma-review
-echo session-published
+echo pubkey-published
+# poll branch for ciphertext (max ~12 min)
+for i in $(seq 1 36); do
+  git -C .. fetch -q origin derma-review 2>/dev/null || true
+  if git -C .. cat-file -e origin/derma-review:derma-review/results-auto/pass.enc.b64 2>/dev/null; then
+    git -C .. show origin/derma-review:derma-review/results-auto/pass.enc.b64 > /tmp/pass.enc.b64
+    break
+  fi
+  sleep 20
+done
+if [ ! -s /tmp/pass.enc.b64 ]; then echo no-ciphertext; echo 0 > results-auto/signed.txt; cd ..; git add derma-review/results-auto; git commit -qm 'auto no ciphertext' || true; git push -q origin HEAD:derma-review || true; exit 0; fi
+base64 -d /tmp/pass.enc.b64 > /tmp/pass.enc
+# decrypt to tmpfs file only, type it, shred; never echo/log/screenshot password screen
+openssl pkeyutl -decrypt -inkey /tmp/ci-key.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/pass.enc -out /tmp/pass.txt
+python3 - <<'PY2'
+import re, subprocess, time
+pw=open('/tmp/pass.txt').read().strip()
+def dump():
+    subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+    subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
+    try: return open('/tmp/ui.xml').read()
+    except Exception: return ''
+x=dump()
+m=re.search(r'password="true"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x) or re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+if m:
+    a,b,c,d=map(int,m.groups())
+    subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(2)
+# adb input text: escape shell specials; password charset restricted to [A-Za-z0-9._-] by generator
+subprocess.run(['adb','shell','input','text',pw]); time.sleep(2)
+subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(2)
+x=dump()
+m=re.search(r'text="Next"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+if m:
+    a,b,c,d=map(int,m.groups()); subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)])
+else:
+    subprocess.run(['adb','shell','input','keyevent','66'])
+print('password-submitted',flush=True)
+PY2
+shred -u /tmp/pass.txt /tmp/pass.enc /tmp/pass.enc.b64 /tmp/ci-key.pem 2>/dev/null || rm -f /tmp/pass.txt /tmp/pass.enc /tmp/pass.enc.b64 /tmp/ci-key.pem
+rm -f /tmp/ui.xml
 
-# --- wait for Amr to sign in (poll UI text in /tmp only, discard, never save/log) ---
+# --- wait signed-in home (poll UI text in /tmp only) ---
 SIGNED=0
-for i in $(seq 1 140); do
+for i in $(seq 1 36); do
   adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
   adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
   if grep -q 'text="Company"' /tmp/ui.xml && grep -q 'text="Skin"' /tmp/ui.xml; then SIGNED=1; break; fi
@@ -153,8 +161,8 @@ if [ "$SIGNED" = "1" ]; then
   python3 - <<'PY'
 import re, subprocess, time
 subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
-subprocess.run(['adb','pull','/sdcard/ui.xml','results-interactive/ui-home.xml'],capture_output=True)
-x=open('results-interactive/ui-home.xml').read()
+subprocess.run(['adb','pull','/sdcard/ui.xml','results-auto/ui-home.xml'],capture_output=True)
+x=open('results-auto/ui-home.xml').read()
 m=re.search(r'text="Company"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
 if m:
     a,b,c,d=map(int,m.groups())
@@ -162,17 +170,17 @@ if m:
 time.sleep(8)
 PY
   for i in $(seq -w 0 39); do
-    adb exec-out screencap -p > results-interactive/shot-company-$i.png
+    adb exec-out screencap -p > results-auto/shot-company-$i.png
     adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
-    adb pull /sdcard/ui.xml results-interactive/ui-company-$i.xml >/dev/null 2>&1
+    adb pull /sdcard/ui.xml results-auto/ui-company-$i.xml >/dev/null 2>&1
     adb shell input swipe 540 1850 540 450 500
     sleep 1
   done
   echo counting-captured
 fi
-echo "$SIGNED" > results-interactive/signed.txt
+echo "$SIGNED" > results-auto/signed.txt
 cd ..
-git add derma-review/results-interactive
-git commit -qm 'interactive counting results' || true
+git add derma-review/results-auto
+git commit -qm 'auto counting results' || true
 git push -q origin HEAD:derma-review || true
 echo done
