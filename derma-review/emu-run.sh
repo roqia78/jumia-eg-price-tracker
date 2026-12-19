@@ -50,8 +50,14 @@ def tap_text(x,pat):
         a,b,c,d=map(int,m.groups())
         subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); return True
     return False
-subprocess.run(['adb','shell','input','tap','540','2029'])
-time.sleep(15)
+# Tap Sign in repeatedly until Google account/email UI appears
+for nav in range(8):
+    x=dump()
+    if 'EditText' in x or 'Add account' in x or 'Use another account' in x or 'Choose an account' in x:
+        print('google-ui-reached',nav,flush=True); break
+    if not tap_text(x,'Sign in'):
+        subprocess.run(['adb','shell','input','tap','540','2029'])
+    time.sleep(8)
 x=dump()
 for pat in ['Add account','Use another account','add another']:
     if tap_text(x,pat): time.sleep(10); break
