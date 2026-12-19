@@ -11,7 +11,7 @@ cd derma-review
 
 # --- tools: Xvfb + x11vnc + noVNC + cloudflared (free) ---
 sudo apt-get update -qq >/dev/null 2>&1
-sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb x11vnc novnc websockify libgl1-mesa-dri libegl1 libgles2 libxkbcommon0 libdbus-1-3 libpulse0 libnss3 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libasound2t64 libatk1.0-0 libatk-bridge2.0-0 libcups2t64 libdrm2 libxkbfile1 >/dev/null 2>&1
+sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb x11vnc novnc xdotool websockify libgl1-mesa-dri libegl1 libgles2 libxkbcommon0 libdbus-1-3 libpulse0 libnss3 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libasound2t64 libatk1.0-0 libatk-bridge2.0-0 libcups2t64 libdrm2 libxkbfile1 >/dev/null 2>&1
 curl -sL -o /tmp/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
 chmod +x /tmp/cloudflared
 
@@ -81,6 +81,12 @@ if filled:
     time.sleep(12)
     x=dump()
     print('password-screen-email-visible',EMAIL in x,flush=True)
+    # focus the (empty) password field so VNC typing lands there
+    m=re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+    if m:
+        a,b,c,d=map(int,m.groups())
+        subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(2)
+        print('password-field-focused',True,flush=True)
 PY
 adb exec-out screencap -p > results-interactive/shot-prefill.png
 rm -f /tmp/ui.xml
@@ -88,7 +94,7 @@ rm -f /tmp/ui.xml
 # --- remote screen: x11vnc + noVNC + cloudflared quick tunnel ---
 VNCPASS=$(head -c 64 /dev/urandom | tr -dc 'a-zA-Z0-9' | head -c 8)
 x11vnc -storepasswd "$VNCPASS" /tmp/vncpass >/dev/null 2>&1
-x11vnc -display :99 -rfbauth /tmp/vncpass -forever -shared -noxdamage -wait 10 -defer 10 -bg -o /tmp/x11vnc.log
+x11vnc -display :99 -rfbauth /tmp/vncpass -forever -shared -noxdamage -xkb -modtweak -wait 5 -defer 5 -bg -o /tmp/x11vnc.log
 websockify --web=/usr/share/novnc 6080 localhost:5900 >/tmp/websockify.log 2>&1 &
 /tmp/cloudflared tunnel --url http://localhost:6080 --no-autoupdate >/tmp/tunnel.log 2>&1 &
 URL=""
@@ -113,7 +119,7 @@ ePFQg3paL1SF+Q42qEqYNiAdH4u8SaRVIgwZqnupO5V/qz5asP6ZnXwVRanHmUZj
 3ZkyprEjp4OhpUEUl3IcTgeC6El5GjUmyIGgpPMrRILZAgMBAAE=
 -----END PUBLIC KEY-----
 PEM
-EXPIRY=$(date -u -d '+22 minutes' +%Y-%m-%dT%H:%M:%SZ)
+EXPIRY=$(date -u -d '+28 minutes' +%Y-%m-%dT%H:%M:%SZ)
 printf '{"url":"%s/vnc.html?autoconnect=true&resize=scale","vnc_password":"%s","expiry_utc":"%s"}' "$URL" "$VNCPASS" "$EXPIRY" > /tmp/session.json
 openssl pkeyutl -encrypt -pubin -inkey /tmp/session-pub.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/session.json -out /tmp/session.enc
 base64 -w0 /tmp/session.enc > results-interactive/session.enc.b64
@@ -128,7 +134,7 @@ echo session-published
 
 # --- wait for Amr to sign in (poll UI text in /tmp only, discard, never save/log) ---
 SIGNED=0
-for i in $(seq 1 105); do
+for i in $(seq 1 140); do
   adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
   adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1
   if grep -q 'text="Company"' /tmp/ui.xml && grep -q 'text="Skin"' /tmp/ui.xml; then SIGNED=1; break; fi
