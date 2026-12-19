@@ -15,28 +15,20 @@ yes | sdkmanager --licenses >/dev/null 2>&1 || true
 ls $ANDROID_HOME/system-images/android-34/google_apis_playstore >/dev/null 2>&1 || sdkmanager 'system-images;android-34;google_apis_playstore;x86_64' 'platform-tools' 'emulator' >/dev/null
 echo no | avdmanager create avd -n review -k 'system-images;android-34;google_apis_playstore;x86_64' -d pixel_6 --force >/dev/null
 sudo chmod 666 /dev/kvm || true
-boot_emu() {
-  adb kill-server >/dev/null 2>&1 || true
-  rm -f $HOME/.android/adbkey $HOME/.android/adbkey.pub
-  emulator -avd review -no-window -no-audio -gpu angle_indirect -no-snapshot -wipe-data -no-boot-anim >/tmp/emu.log 2>&1 &
-  for i in $(seq 1 60); do
-    ST=$(adb devices 2>/dev/null | awk '$1 ~ /emulator/ {print $2}')
-    echo "adb-state $i $ST"
-    if [ "$ST" = "device" ]; then
-      B=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
-      [ "$B" = "1" ] && return 0
-    elif [ "$ST" = "unauthorized" ] || [ "$ST" = "offline" ]; then
-      adb reconnect offline >/dev/null 2>&1 || true
-    fi
-    sleep 5
-  done
-  return 1
-}
-if ! boot_emu; then
-  echo boot-retry
-  pkill -f qemu-system || true; sleep 5
-  boot_emu || { echo no-device; tail -20 /tmp/emu.log; exit 1; }
-fi
+emulator -avd review -no-window -no-audio -gpu angle_indirect -no-snapshot -wipe-data -no-boot-anim >/tmp/emu.log 2>&1 &
+for i in $(seq 1 72); do
+  ST=$(adb devices 2>/dev/null | awk '$1 ~ /emulator/ {print $2}')
+  echo "adb-state $i $ST"
+  if [ "$ST" = "device" ]; then
+    B=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
+    [ "$B" = "1" ] && break
+  elif [ "$ST" = "unauthorized" ] || [ "$ST" = "offline" ]; then
+    adb reconnect offline >/dev/null 2>&1 || true
+  fi
+  sleep 5
+done
+B=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
+[ "$B" = "1" ] || { echo no-device; tail -20 /tmp/emu.log; exit 1; }
 echo boot-done
 adb shell settings put secure user_setup_complete 1 >/dev/null 2>&1 || true
 adb shell settings put global device_provisioned 1 >/dev/null 2>&1 || true
