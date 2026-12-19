@@ -24,6 +24,8 @@ done
 echo boot-done
 adb shell settings put secure user_setup_complete 1 >/dev/null 2>&1 || true
 adb shell settings put global device_provisioned 1 >/dev/null 2>&1 || true
+adb shell settings put global stay_on_while_plugged_in 3 >/dev/null 2>&1 || true
+adb shell svc power stayon true >/dev/null 2>&1 || true
 sleep 5
 adb shell pm list packages com.android.vending > results-auto/playstore-pkg.txt 2>/dev/null || true
 cat results-auto/playstore-pkg.txt
@@ -119,7 +121,7 @@ git commit -qm 'system signin session pubkey' || true
 git push -q origin HEAD:derma-review || true
 cd derma-review
 echo pubkey-published
-for i in $(seq 1 36); do
+for i in $(seq 1 60); do
   git -C .. fetch -q origin derma-review 2>/dev/null || true
   if git -C .. cat-file -e origin/derma-review:derma-review/results-auto/pass.enc.b64 2>/dev/null; then
     git -C .. show origin/derma-review:derma-review/results-auto/pass.enc.b64 > /tmp/pass.enc.b64
@@ -155,7 +157,6 @@ if m:
 subprocess.run(['adb','shell','input','keycombination','113','29']); time.sleep(1)
 subprocess.run(['adb','shell','input','keyevent','67']); time.sleep(1)
 subprocess.run(['adb','shell','input','text',pw]); time.sleep(2)
-subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(2)
 x=dump()
 m=re.search(r'text="Next"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
 if m:
