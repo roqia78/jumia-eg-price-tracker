@@ -120,7 +120,7 @@ print('sys-email-filled',filled,flush=True)
 open('results-auto/sys-email-filled.txt','w').write('1' if filled else '0')
 if filled:
     x=dump()
-    if EMAIL in x and not tap_text(x,'Next',exact=True):
+    if EMAIL in x:
         subprocess.run(['adb','shell','input','keyevent','66'])
     ok=False
     for i in range(12):
@@ -176,7 +176,7 @@ if m:
     a,b,c,d=map(int,m.groups()); subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(3)
 subprocess.run(['adb','shell','input','text',EMAIL]); time.sleep(3)
 x=dump()
-if EMAIL in x and not tap_text(x,'Next'):
+if EMAIL in x:
     subprocess.run(['adb','shell','input','keyevent','66'])
 for i in range(12):
     time.sleep(5); x=dump()
