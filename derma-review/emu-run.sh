@@ -1,1 +1,290 @@
-IyEvYmluL2Jhc2gKIyBBbXIgcm91dGUgMjAyNi0xMi0xOTogbm9ybWFsIHN5c3RlbSBzaWduLWluIGZpcnN0IChQbGF5IFN0b3JlIGltYWdlKSwKIyB2ZXJpZnkgYWNjb3VudCBzYXZlZCBpbiBlbXVsYXRvciwgdGhlbiBhcHAgc2lnbi1pbiB3aXRoIHNhdmVkIGFjY291bnQuCiMgUGFzc3dvcmQgb25seSB2aWEgUlNBIGNpcGhlcnRleHQsIGRlY3J5cHRlZCAvdG1wLCB0eXBlZCwgc2hyZWRkZWQuCnNldCAreApleHBvcnQgQU5EUk9JRF9IT01FPSR7QU5EUk9JRF9IT01FOi0kQU5EUk9JRF9TREtfUk9PVH0KZXhwb3J0IFBBVEg9JEFORFJPSURfSE9NRS9wbGF0Zm9ybS10b29sczokQU5EUk9JRF9IT01FL2VtdWxhdG9yOiRBTkRST0lEX0hPTUUvY21kbGluZS10b29scy9sYXRlc3QvYmluOiRQQVRICnJtIC1yZiBkZXJtYS1yZXZpZXcvcmVzdWx0cy1hdXRvOyBta2RpciAtcCBkZXJtYS1yZXZpZXcvcmVzdWx0cy1hdXRvICRIT01FLy5hbmRyb2lkL2F2ZApleHBvcnQgQU5EUk9JRF9BVkRfSE9NRT0kSE9NRS8uYW5kcm9pZC9hdmQKY2QgZGVybWEtcmV2aWV3CmVjaG8gc3lzdGVtLXNpZ25pbiA+IHJlc3VsdHMtYXV0by9zdGFnZS50eHQKY3VybCAtc0wgLUEgJ01vemlsbGEvNS4wJyAtbyBhcHAueGFwayAnaHR0cHM6Ly9kLmFwa3B1cmUubmV0L2IvWEFQSy9tYWF0eS5lZHUuZGVybWFfY29zbWV0aWNzP3ZlcnNpb249bGF0ZXN0Jwp1bnppcCAtb3EgYXBwLnhhcGsKeWVzIHwgc2RrbWFuYWdlciAtLWxpY2Vuc2VzID4vZGV2L251bGwgMj4mMSB8fCB0cnVlCmxzICRBTkRST0lEX0hPTUUvc3lzdGVtLWltYWdlcy9hbmRyb2lkLTM0L2dvb2dsZV9hcGlzX3BsYXlzdG9yZSA+L2Rldi9udWxsIDI+JjEgfHwgc2RrbWFuYWdlciAnc3lzdGVtLWltYWdlczthbmRyb2lkLTM0O2dvb2dsZV9hcGlzX3BsYXlzdG9yZTt4ODZfNjQnICdwbGF0Zm9ybS10b29scycgJ2VtdWxhdG9yJyA+L2Rldi9udWxsCmVjaG8gbm8gfCBhdmRtYW5hZ2VyIGNyZWF0ZSBhdmQgLW4gcmV2aWV3IC1rICdzeXN0ZW0taW1hZ2VzO2FuZHJvaWQtMzQ7Z29vZ2xlX2FwaXNfcGxheXN0b3JlO3g4Nl82NCcgLWQgcGl4ZWxfNiAtLWZvcmNlID4vZGV2L251bGwKc3VkbyBjaG1vZCA2NjYgL2Rldi9rdm0gfHwgdHJ1ZQplbXVsYXRvciAtYXZkIHJldmlldyAtbm8td2luZG93IC1uby1hdWRpbyAtZ3B1IGFuZ2xlX2luZGlyZWN0IC1uby1zbmFwc2hvdCAtd2lwZS1kYXRhIC1uby1ib290LWFuaW0gPi90bXAvZW11LmxvZyAyPiYxICYKdGltZW91dCAxODAgYWRiIHdhaXQtZm9yLWRldmljZSB8fCB7IGVjaG8gbm8tZGV2aWNlOyB0YWlsIC0zMCAvdG1wL2VtdS5sb2c7IGV4aXQgMTsgfQpmb3IgaSBpbiAkKHNlcSAxIDQ4KTsgZG8KICBCPSQoYWRiIHNoZWxsIGdldHByb3Agc3lzLmJvb3RfY29tcGxldGVkIDI+L2Rldi9udWxsIHwgdHIgLWQgJ1xyJykKICBbICIkQiIgPSAiMSIgXSAmJiBicmVhazsgc2xlZXAgNQpkb25lCmVjaG8gYm9vdC1kb25lCmFkYiBzaGVsbCBzZXR0aW5ncyBwdXQgc2VjdXJlIHVzZXJfc2V0dXBfY29tcGxldGUgMSA+L2Rldi9udWxsIDI+JjEgfHwgdHJ1ZQphZGIgc2hlbGwgc2V0dGluZ3MgcHV0IGdsb2JhbCBkZXZpY2VfcHJvdmlzaW9uZWQgMSA+L2Rldi9udWxsIDI+JjEgfHwgdHJ1ZQpzbGVlcCA1CmFkYiBzaGVsbCBwbSBsaXN0IHBhY2thZ2VzIGNvbS5hbmRyb2lkLnZlbmRpbmcgPiByZXN1bHRzLWF1dG8vcGxheXN0b3JlLXBrZy50eHQgMj4vZGV2L251bGwgfHwgdHJ1ZQpjYXQgcmVzdWx0cy1hdXRvL3BsYXlzdG9yZS1wa2cudHh0CmFkYiBzaGVsbCBhbSBzdGFydCAtYSBhbmRyb2lkLnNldHRpbmdzLkFERF9BQ0NPVU5UX1NFVFRJTkdTIC0tZXNhIGFjY291bnRfdHlwZXMgY29tLmdvb2dsZSA+L2Rldi9udWxsIDI+JjEgfHwgYWRiIHNoZWxsIGFtIHN0YXJ0IC1hIGFuZHJvaWQuc2V0dGluZ3MuU1lOQ19TRVRUSU5HUyA+L2Rldi9udWxsIDI+JjEKc2xlZXAgOApweXRob24zIC0gPDwnUFlFT0YnCmltcG9ydCByZSwgc3VicHJvY2VzcywgdGltZQpFTUFJTD0nYW1yLmVsc2F5ZWQuZGVybWFjb3NtZXRpY3NAZ21haWwuY29tJwpkZWYgZHVtcCgpOgogICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ3VpYXV0b21hdG9yJywnZHVtcCcsJy9zZGNhcmQvdWkueG1sJ10sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSkKICAgIHN1YnByb2Nlc3MucnVuKFsnYWRiJywncHVsbCcsJy9zZGNhcmQvdWkueG1sJywnL3RtcC91aS54bWwnXSxjYXB0dXJlX291dHB1dD1UcnVlKQogICAgdHJ5OiByZXR1cm4gb3BlbignL3RtcC91aS54bWwnKS5yZWFkKCkKICAgIGV4Y2VwdCBFeGNlcHRpb246IHJldHVybiAnJwpkZWYgdGFwX3RleHQoeCxwYXQsZXhhY3Q9RmFsc2UpOgogICAgaWYgZXhhY3Q6CiAgICAgICAgbT1yZS5zZWFyY2gocid0ZXh0PSInK3JlLmVzY2FwZShwYXQpK3InIltePl0qYm91bmRzPSJcWyhcZCspLChcZCspXF1cWyhcZCspLChcZCspXF0iJyx4KQogICAgZWxzZToKICAgICAgICBtPXJlLnNlYXJjaChyJ3RleHQ9IlteIl0qJytwYXQrcidbXiJdKiJbXj5dKmJvdW5kcz0iXFsoXGQrKSwoXGQrKVxdXFsoXGQrKSwoXGQrKVxdIicseCxyZS5JKQogICAgaWYgbToKICAgICAgICBhLGIsYyxkPW1hcChpbnQsbS5ncm91cHMoKSkKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3NoZWxsJywnaW5wdXQnLCd0YXAnLHN0cigoYStjKS8vMiksc3RyKChiK2QpLy8yKV0pOyByZXR1cm4gVHJ1ZQogICAgcmV0dXJuIEZhbHNlCmZvciBpIGluIHJhbmdlKDM2KToKICAgIHg9ZHVtcCgpOyB0ZXh0cz1yZS5maW5kYWxsKHIndGV4dD0iKFteIl0rKSInLHgpCiAgICBwcmludCgnc3lzLXdhaXQnLGksdGV4dHNbOjEyXSxmbHVzaD1UcnVlKQogICAgaWYgJ0VtYWlsIG9yIHBob25lJyBpbiB4IG9yICdVc2UgeW91ciBHb29nbGUgQWNjb3VudCcgaW4geCBvciBFTUFJTCBpbiB4OgogICAgICAgIGJyZWFrCiAgICBpZiAnQ2hlY2tpbmcgaW5mbycgaW4geDoKICAgICAgICB0aW1lLnNsZWVwKDUpOyBjb250aW51ZQogICAgdGFwcGVkPUZhbHNlCiAgICBmb3IgcGF0IGluIFsnR29vZ2xlJywnQWRkIGFjY291bnQnLCdTaWduIGluJywnR2V0IHN0YXJ0ZWQnLCdTdGFydCcsJ1NraXAnLCdOb3Qgbm93JywiRG9uJ3QgY29weSIsJ1NldCB1cCBvZmZsaW5lJywnQ29udGludWUnXToKICAgICAgICBpZiB0YXBfdGV4dCh4LHBhdCxleGFjdD1UcnVlKToKICAgICAgICAgICAgcHJpbnQoJ3N5cy10YXBwZWQnLHBhdCxmbHVzaD1UcnVlKTsgdGFwcGVkPVRydWU7IGJyZWFrCiAgICBpZiBub3QgdGFwcGVkIGFuZCBpIGluICg4LDE2LDI0KToKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3NoZWxsJywnYW0nLCdzdGFydCcsJy1hJywnYW5kcm9pZC5zZXR0aW5ncy5BRERfQUNDT1VOVF9TRVRUSU5HUycsJy0tZXNhJywnYWNjb3VudF90eXBlcycsJ2NvbS5nb29nbGUnXSxjYXB0dXJlX291dHB1dD1UcnVlKQogICAgdGltZS5zbGVlcCg1KQpmaWxsZWQ9RmFsc2UKZm9yIGF0dGVtcHQgaW4gcmFuZ2UoNik6CiAgICB4PWR1bXAoKQogICAgaWYgRU1BSUwgaW4geDoKICAgICAgICBmaWxsZWQ9VHJ1ZTsgYnJlYWsKICAgIG09cmUuc2VhcmNoKHInY2xhc3M9ImFuZHJvaWQud2lkZ2V0LkVkaXRUZXh0IltePl0qYm91bmRzPSJcWyhcZCspLChcZCspXF1cWyhcZCspLChcZCspXF0iJyx4KQogICAgaWYgbm90IG06CiAgICAgICAgdGltZS5zbGVlcCgzKTsgY29udGludWUKICAgIGEsYixjLGQ9bWFwKGludCxtLmdyb3VwcygpKQogICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ2lucHV0JywndGFwJyxzdHIoKGErYykvLzIpLHN0cigoYitkKS8vMildKTsgdGltZS5zbGVlcCgyKQogICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ2lucHV0Jywna2V5Y29tYmluYXRpb24nLCcxMTMnLCcyOSddKTsgdGltZS5zbGVlcCgxKQogICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ2lucHV0Jywna2V5ZXZlbnQnLCc2NyddKTsgdGltZS5zbGVlcCgxKQogICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ2lucHV0JywndGV4dCcsRU1BSUxdKTsgdGltZS5zbGVlcCgzKQogICAgeD1kdW1wKCk7IHByaW50KCdzeXMtcHJlZmlsbCcsYXR0ZW1wdCwnb2snLEVNQUlMIGluIHgsZmx1c2g9VHJ1ZSkKICAgIGlmIEVNQUlMIGluIHg6CiAgICAgICAgZmlsbGVkPVRydWU7IGJyZWFrCnByaW50KCdzeXMtZW1haWwtZmlsbGVkJyxmaWxsZWQsZmx1c2g9VHJ1ZSkKaWYgZmlsbGVkOgogICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ2lucHV0Jywna2V5ZXZlbnQnLCc0J10pOyB0aW1lLnNsZWVwKDIpCiAgICB4PWR1bXAoKQogICAgaWYgRU1BSUwgaW4geCBhbmQgbm90IHRhcF90ZXh0KHgsJ05leHQnLGV4YWN0PVRydWUpOgogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnYWRiJywnc2hlbGwnLCdpbnB1dCcsJ2tleWV2ZW50JywnNjYnXSkKICAgIHRpbWUuc2xlZXAoMTIpCiAgICB4PWR1bXAoKTsgcHJpbnQoJ3N5cy1wYXNzd29yZC1zY3JlZW4tZW1haWwtdmlzaWJsZScsRU1BSUwgaW4geCxmbHVzaD1UcnVlKQpQWUVPRgphZGIgZXhlYy1vdXQgc2NyZWVuY2FwIC1wID4gcmVzdWx0cy1hdXRvL3Nob3Qtc3lzLXByZWZpbGwucG5nCnJtIC1mIC90bXAvdWkueG1sCm9wZW5zc2wgZ2VucnNhIC1vdXQgL3RtcC9jaS1rZXkucGVtIDIwNDggPi9kZXYvbnVsbCAyPiYxCm9wZW5zc2wgcnNhIC1pbiAvdG1wL2NpLWtleS5wZW0gLXB1Ym91dCAtb3V0IHJlc3VsdHMtYXV0by9jaS1wdWIucGVtID4vZGV2L251bGwgMj4mMQpybSAtZiByZXN1bHRzLWF1dG8vcGFzcy5lbmMuYjY0CmNkIC4uCmdpdCBjb25maWcgdXNlci5uYW1lIHJldmlldy1ib3Q7IGdpdCBjb25maWcgdXNlci5lbWFpbCByZXZpZXctYm90QHVzZXJzLm5vcmVwbHkuZ2l0aHViLmNvbQpnaXQgYWRkIGRlcm1hLXJldmlldy9yZXN1bHRzLWF1dG8vY2ktcHViLnBlbSBkZXJtYS1yZXZpZXcvcmVzdWx0cy1hdXRvL3Nob3Qtc3lzLXByZWZpbGwucG5nIGRlcm1hLXJldmlldy9yZXN1bHRzLWF1dG8vc3RhZ2UudHh0IGRlcm1hLXJldmlldy9yZXN1bHRzLWF1dG8vcGxheXN0b3JlLXBrZy50eHQKZ2l0IGNvbW1pdCAtcW0gJ3N5c3RlbSBzaWduaW4gc2Vzc2lvbiBwdWJrZXknIHx8IHRydWUKZ2l0IHB1c2ggLXEgb3JpZ2luIEhFQUQ6ZGVybWEtcmV2aWV3IHx8IHRydWUKY2QgZGVybWEtcmV2aWV3CmVjaG8gcHVia2V5LXB1Ymxpc2hlZApmb3IgaSBpbiAkKHNlcSAxIDM2KTsgZG8KICBnaXQgLUMgLi4gZmV0Y2ggLXEgb3JpZ2luIGRlcm1hLXJldmlldyAyPi9kZXYvbnVsbCB8fCB0cnVlCiAgaWYgZ2l0IC1DIC4uIGNhdC1maWxlIC1lIG9yaWdpbi9kZXJtYS1yZXZpZXc6ZGVybWEtcmV2aWV3L3Jlc3VsdHMtYXV0by9wYXNzLmVuYy5iNjQgMj4vZGV2L251bGw7IHRoZW4KICAgIGdpdCAtQyAuLiBzaG93IG9yaWdpbi9kZXJtYS1yZXZpZXc6ZGVybWEtcmV2aWV3L3Jlc3VsdHMtYXV0by9wYXNzLmVuYy5iNjQgPiAvdG1wL3Bhc3MuZW5jLmI2NAogICAgYnJlYWsKICBmaQogIHNsZWVwIDIwCmRvbmUKcHVibGlzaCgpIHsKICBjZCAuLgogIGdpdCBmZXRjaCAtcSBvcmlnaW4gZGVybWEtcmV2aWV3IHx8IHRydWUKICBnaXQgcmVzZXQgLXEgLS1taXhlZCBvcmlnaW4vZGVybWEtcmV2aWV3IHx8IHRydWUKICBnaXQgYWRkIC1BIGRlcm1hLXJldmlldy9yZXN1bHRzLWF1dG8KICBnaXQgY29tbWl0IC1xbSAnc3lzdGVtIHNpZ25pbiBjb3VudGluZyByZXN1bHRzJyB8fCB0cnVlCiAgZ2l0IHB1c2ggLXEgb3JpZ2luIEhFQUQ6ZGVybWEtcmV2aWV3IHx8IHRydWUKICBlY2hvIGRvbmUKfQppZiBbICEgLXMgL3RtcC9wYXNzLmVuYy5iNjQgXTsgdGhlbiBlY2hvIG5vLWNpcGhlcnRleHQ7IGVjaG8gMCA+IHJlc3VsdHMtYXV0by9zaWduZWQudHh0OyBlY2hvIG5vLWNpcGhlcnRleHQgPiByZXN1bHRzLWF1dG8vc3RhZ2UudHh0OyBwdWJsaXNoOyBleGl0IDA7IGZpCmJhc2U2NCAtZCAvdG1wL3Bhc3MuZW5jLmI2NCA+IC90bXAvcGFzcy5lbmMKb3BlbnNzbCBwa2V5dXRsIC1kZWNyeXB0IC1pbmtleSAvdG1wL2NpLWtleS5wZW0gLXBrZXlvcHQgcnNhX3BhZGRpbmdfbW9kZTpvYWVwIC1pbiAvdG1wL3Bhc3MuZW5jIC1vdXQgL3RtcC9wYXNzLnR4dApweXRob24zIC0gPDwnUFlFT0YyJwppbXBvcnQgcmUsIHN1YnByb2Nlc3MsIHRpbWUKcHc9b3BlbignL3RtcC9wYXNzLnR4dCcpLnJlYWQoKS5zdHJpcCgpCmRlZiBkdW1wKCk6CiAgICBzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3NoZWxsJywndWlhdXRvbWF0b3InLCdkdW1wJywnL3NkY2FyZC91aS54bWwnXSxjYXB0dXJlX291dHB1dD1UcnVlKQogICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdwdWxsJywnL3NkY2FyZC91aS54bWwnLCcvdG1wL3VpLnhtbCddLGNhcHR1cmVfb3V0cHV0PVRydWUpCiAgICB0cnk6IHJldHVybiBvcGVuKCcvdG1wL3VpLnhtbCcpLnJlYWQoKQogICAgZXhjZXB0IEV4Y2VwdGlvbjogcmV0dXJuICcnCng9ZHVtcCgpCm09cmUuc2VhcmNoKHIncGFzc3dvcmQ9InRydWUiW14+XSpib3VuZHM9IlxbKFxkKyksKFxkKylcXVxbKFxkKyksKFxkKylcXSInLHgpIG9yIHJlLnNlYXJjaChyJ2NsYXNzPSJhbmRyb2lkLndpZGdldC5FZGl0VGV4dCJbXj5dKmJvdW5kcz0iXFsoXGQrKSwoXGQrKVxdXFsoXGQrKSwoXGQrKVxdIicseCkKaWYgbToKICAgIGEsYixjLGQ9bWFwKGludCxtLmdyb3VwcygpKQogICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ2lucHV0JywndGFwJyxzdHIoKGErYykvLzIpLHN0cigoYitkKS8vMildKTsgdGltZS5zbGVlcCgyKQpzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3NoZWxsJywnaW5wdXQnLCdrZXljb21iaW5hdGlvbicsJzExMycsJzI5J10pOyB0aW1lLnNsZWVwKDEpCnN1YnByb2Nlc3MucnVuKFsnYWRiJywnc2hlbGwnLCdpbnB1dCcsJ2tleWV2ZW50JywnNjcnXSk7IHRpbWUuc2xlZXAoMSkKc3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ2lucHV0JywndGV4dCcscHddKTsgdGltZS5zbGVlcCgyKQpzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3NoZWxsJywnaW5wdXQnLCdrZXlldmVudCcsJzQnXSk7IHRpbWUuc2xlZXAoMikKeD1kdW1wKCkKbT1yZS5zZWFyY2gocid0ZXh0PSJOZXh0IltePl0qYm91bmRzPSJcWyhcZCspLChcZCspXF1cWyhcZCspLChcZCspXF0iJyx4KQppZiBtOgogICAgYSxiLGMsZD1tYXAoaW50LG0uZ3JvdXBzKCkpOyBzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3NoZWxsJywnaW5wdXQnLCd0YXAnLHN0cigoYStjKS8vMiksc3RyKChiK2QpLy8yKV0pCmVsc2U6CiAgICBzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3NoZWxsJywnaW5wdXQnLCdrZXlldmVudCcsJzY2J10pCnByaW50KCdzeXMtcGFzc3dvcmQtc3VibWl0dGVkJyxmbHVzaD1UcnVlKQpQWUVPRjIKc2hyZWQgLXUgL3RtcC9wYXNzLnR4dCAvdG1wL3Bhc3MuZW5jIC90bXAvcGFzcy5lbmMuYjY0IC90bXAvY2kta2V5LnBlbSAyPi9kZXYvbnVsbCB8fCBybSAtZiAvdG1wL3Bhc3MudHh0IC90bXAvcGFzcy5lbmMgL3RtcC9wYXNzLmVuYy5iNjQgL3RtcC9jaS1rZXkucGVtCnJtIC1mIC90bXAvdWkueG1sClNZUz0kKHB5dGhvbjMgLSA8PCdQWUVPRjMnCmltcG9ydCByZSwgc3VicHJvY2VzcywgdGltZSwgc3lzCkVNQUlMPSdhbXIuZWxzYXllZC5kZXJtYWNvc21ldGljc0BnbWFpbC5jb20nCmRlZiBkdW1wKCk6CiAgICBzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3NoZWxsJywndWlhdXRvbWF0b3InLCdkdW1wJywnL3NkY2FyZC91aS54bWwnXSxjYXB0dXJlX291dHB1dD1UcnVlKQogICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdwdWxsJywnL3NkY2FyZC91aS54bWwnLCcvdG1wL3VpLnhtbCddLGNhcHR1cmVfb3V0cHV0PVRydWUpCiAgICB0cnk6IHJldHVybiBvcGVuKCcvdG1wL3VpLnhtbCcpLnJlYWQoKQogICAgZXhjZXB0IEV4Y2VwdGlvbjogcmV0dXJuICcnCmRlZiB0YXBfdGV4dCh4LHBhdCk6CiAgICBtPXJlLnNlYXJjaChyJ3RleHQ9IicrcmUuZXNjYXBlKHBhdCkrciciW14+XSpib3VuZHM9IlxbKFxkKyksKFxkKylcXVxbKFxkKyksKFxkKylcXSInLHgpCiAgICBpZiBtOgogICAgICAgIGEsYixjLGQ9bWFwKGludCxtLmdyb3VwcygpKQogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnYWRiJywnc2hlbGwnLCdpbnB1dCcsJ3RhcCcsc3RyKChhK2MpLy8yKSxzdHIoKGIrZCkvLzIpXSk7IHJldHVybiBUcnVlCiAgICByZXR1cm4gRmFsc2UKZGVmIGFjY291bnRfc2F2ZWQoKToKICAgIHI9c3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ2R1bXBzeXMnLCdhY2NvdW50J10sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUpCiAgICByZXR1cm4gRU1BSUwgaW4gKHIuc3Rkb3V0IG9yICcnKQpzYXZlZD0wCmZvciBpIGluIHJhbmdlKDQyKToKICAgIGlmIGFjY291bnRfc2F2ZWQoKToKICAgICAgICBzYXZlZD0xOyBwcmludCgnYWNjb3VudC1zYXZlZC1kdW1wc3lzJyxmaWxlPXN5cy5zdGRlcnIsZmx1c2g9VHJ1ZSk7IGJyZWFrCiAgICB4PWR1bXAoKTsgdGV4dHM9cmUuZmluZGFsbChyJ3RleHQ9IihbXiJdKykiJyx4KQogICAgcHJpbnQoJ3N5cy1wb3N0cGFzcycsaSx0ZXh0c1s6MTRdLGZpbGU9c3lzLnN0ZGVycixmbHVzaD1UcnVlKQogICAgam9pbmVkPScgJy5qb2luKHRleHRzKS5sb3dlcigpCiAgICBpZiBhbnkoayBpbiBqb2luZWQgZm9yIGsgaW4gWyJjb3VsZG4ndCBzaWduIHlvdSBpbiIsImNvdWxkIG5vdCBzaWduIiwiY291bGRuJ3QgdmVyaWZ5IiwidHJ5IGFub3RoZXIgd2F5IiwiZ2V0IGEgdmVyaWZpY2F0aW9uIGNvZGUiLCJlbnRlciB0aGUgY29kZSIsImNoZWNrIHlvdXIgZW1haWwiLCJyZWNvdmVyeSBlbWFpbCIsInZlcmlmeSB5b3VyIGlkZW50aXR5IiwiMi1zdGVwIiwidHdvLXN0ZXAiLCJzZWN1cml0eSBjb2RlIiwiY29uZmlybSB5b3VyIHJlY292ZXJ5Iiwid3JvbmcgcGFzc3dvcmQiLCJpbmNvcnJlY3QgcGFzc3dvcmQiXSk6CiAgICAgICAgcHJpbnQoJ3N5cy12ZXJpZnktb3ItYmxvY2snLGZpbGU9c3lzLnN0ZGVycixmbHVzaD1UcnVlKTsgYnJlYWsKICAgIHRhcHBlZD1GYWxzZQogICAgZm9yIHBhdCBpbiBbJ0kgYWdyZWUnLCdBY2NlcHQnLCdDb250aW51ZScsJ01vcmUnLCdOZXh0JywnU2tpcCcsJ05vdCBub3cnLCdPSycsJ0FsbG93JywnVHVybiBvbicsJ0RvbmUnXToKICAgICAgICBpZiBwYXQgaW4gdGV4dHMgYW5kIHRhcF90ZXh0KHgscGF0KToKICAgICAgICAgICAgcHJpbnQoJ3N5cy10YXBwZWQnLHBhdCxmaWxlPXN5cy5zdGRlcnIsZmx1c2g9VHJ1ZSk7IHRhcHBlZD1UcnVlOyBicmVhawogICAgdGltZS5zbGVlcCg4IGlmIHRhcHBlZCBlbHNlIDEwKQppZiBub3Qgc2F2ZWQgYW5kIGFjY291bnRfc2F2ZWQoKToKICAgIHNhdmVkPTEKcHJpbnQoc2F2ZWQpClBZRU9GMwopClNZUz0kKGVjaG8gIiRTWVMiIHwgdGFpbCAtMSkKcm0gLWYgL3RtcC91aS54bWwKZWNobyAic3lzLXNhdmVkPSRTWVMiCmVjaG8gIiRTWVMiID4gcmVzdWx0cy1hdXRvL3N5cy1zYXZlZC50eHQKY2FwdHVyZV9zYWZlKCkgewogIHB5dGhvbjMgLSAiJDEiIDw8J1BZRU9GNCcKaW1wb3J0IHN1YnByb2Nlc3MsIHN5cwpuYW1lPXN5cy5hcmd2WzFdCnN1YnByb2Nlc3MucnVuKFsnYWRiJywnc2hlbGwnLCd1aWF1dG9tYXRvcicsJ2R1bXAnLCcvc2RjYXJkL3VpLnhtbCddLGNhcHR1cmVfb3V0cHV0PVRydWUpCnN1YnByb2Nlc3MucnVuKFsnYWRiJywncHVsbCcsJy9zZGNhcmQvdWkueG1sJywnL3RtcC91aS54bWwnXSxjYXB0dXJlX291dHB1dD1UcnVlKQp0cnk6IHg9b3BlbignL3RtcC91aS54bWwnKS5yZWFkKCkKZXhjZXB0IEV4Y2VwdGlvbjogeD0nJwpsb3c9eC5sb3dlcigpCmlmICdwYXNzd29yZD0idHJ1ZSInIGluIHggb3IgJ2VudGVyIHlvdXIgcGFzc3dvcmQnIGluIGxvdzoKICAgIHByaW50KG5hbWUrJy1jYXB0dXJlLXNraXBwZWQtcGFzc3dvcmQtc2NyZWVuJykKZWxzZToKICAgIG9wZW4oJ3Jlc3VsdHMtYXV0by91aS0nK25hbWUrJy54bWwnLCd3Jykud3JpdGUoeCkKICAgIHdpdGggb3BlbigncmVzdWx0cy1hdXRvL3Nob3QtJytuYW1lKycucG5nJywnd2InKSBhcyBmOgogICAgICAgIHN1YnByb2Nlc3MucnVuKFsnYWRiJywnZXhlYy1vdXQnLCdzY3JlZW5jYXAnLCctcCddLHN0ZG91dD1mKQogICAgcHJpbnQobmFtZSsnLWNhcHR1cmVkJykKUFlFT0Y0CiAgcm0gLWYgL3RtcC91aS54bWwKfQppZiBbICIkU1lTIiAhPSAiMSIgXTsgdGhlbgogIGVjaG8gc3lzdGVtLWJsb2NrZWQgPiByZXN1bHRzLWF1dG8vc3RhZ2UudHh0CiAgZWNobyAwID4gcmVzdWx0cy1hdXRvL3NpZ25lZC50eHQKICBjYXB0dXJlX3NhZmUgc3lzLXBvc3RwYXNzCiAgcHVibGlzaAogIGV4aXQgMApmaQphZGIgc2hlbGwgYW0gc3RhcnQgLWEgYW5kcm9pZC5zZXR0aW5ncy5TWU5DX1NFVFRJTkdTID4vZGV2L251bGwgMj4mMQpzbGVlcCA2CmNhcHR1cmVfc2FmZSBhY2NvdW50cy1zYXZlZAplY2hvIGFwcC1zaWduaW4gPiByZXN1bHRzLWF1dG8vc3RhZ2UudHh0CmFkYiBpbnN0YWxsLW11bHRpcGxlIC1yIC1nIG1hYXR5LmVkdS5kZXJtYV9jb3NtZXRpY3MuYXBrIGNvbmZpZy5lbi5hcGsgY29uZmlnLm1kcGkuYXBrIGNvbmZpZy5mci5hcGsgY29uZmlnLmFybTY0X3Y4YS5hcGsgPi9kZXYvbnVsbAphZGIgc2hlbGwgbW9ua2V5IC1wIG1hYXR5LmVkdS5kZXJtYV9jb3NtZXRpY3MgLWMgYW5kcm9pZC5pbnRlbnQuY2F0ZWdvcnkuTEFVTkNIRVIgMSA+L2Rldi9udWxsIDI+JjEKc2xlZXAgMTgKU0lHTkVEPSQocHl0aG9uMyAtIDw8J1BZRU9GNScKaW1wb3J0IHJlLCBzdWJwcm9jZXNzLCB0aW1lLCBzeXMKRU1BSUw9J2Ftci5lbHNheWVkLmRlcm1hY29zbWV0aWNzQGdtYWlsLmNvbScKZGVmIGR1bXAoKToKICAgIHN1YnByb2Nlc3MucnVuKFsnYWRiJywnc2hlbGwnLCd1aWF1dG9tYXRvcicsJ2R1bXAnLCcvc2RjYXJkL3VpLnhtbCddLGNhcHR1cmVfb3V0cHV0PVRydWUpCiAgICBzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3B1bGwnLCcvc2RjYXJkL3VpLnhtbCcsJy90bXAvdWkueG1sJ10sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSkKICAgIHRyeTogcmV0dXJuIG9wZW4oJy90bXAvdWkueG1sJykucmVhZCgpCiAgICBleGNlcHQgRXhjZXB0aW9uOiByZXR1cm4gJycKZGVmIHRhcF90ZXh0KHgscGF0LGV4YWN0PUZhbHNlKToKICAgIGlmIGV4YWN0OgogICAgICAgIG09cmUuc2VhcmNoKHIndGV4dD0iJytyZS5lc2NhcGUocGF0KStyJyJbXj5dKmJvdW5kcz0iXFsoXGQrKSwoXGQrKVxdXFsoXGQrKSwoXGQrKVxdIicseCkKICAgIGVsc2U6CiAgICAgICAgbT1yZS5zZWFyY2gocid0ZXh0PSJbXiJdKicrcmUuZXNjYXBlKHBhdCkrcidbXiJdKiJbXj5dKmJvdW5kcz0iXFsoXGQrKSwoXGQrKVxdXFsoXGQrKSwoXGQrKVxdIicseCxyZS5JKQogICAgaWYgbToKICAgICAgICBhLGIsYyxkPW1hcChpbnQsbS5ncm91cHMoKSkKICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3NoZWxsJywnaW5wdXQnLCd0YXAnLHN0cigoYStjKS8vMiksc3RyKChiK2QpLy8yKV0pOyByZXR1cm4gVHJ1ZQogICAgcmV0dXJuIEZhbHNlCnNpZ25lZD0wCmZvciBpIGluIHJhbmdlKDQ4KToKICAgIHg9ZHVtcCgpOyB0ZXh0cz1yZS5maW5kYWxsKHIndGV4dD0iKFteIl0rKSInLHgpCiAgICBwcmludCgnYXBwJyxpLHRleHRzWzoxNF0sZmlsZT1zeXMuc3RkZXJyLGZsdXNoPVRydWUpCiAgICBpZiAnQ29tcGFueScgaW4gdGV4dHMgYW5kICdTa2luJyBpbiB0ZXh0czoKICAgICAgICBzaWduZWQ9MTsgYnJlYWsKICAgIGpvaW5lZD0nICcuam9pbih0ZXh0cykubG93ZXIoKQogICAgaWYgYW55KGsgaW4gam9pbmVkIGZvciBrIGluIFsiY291bGRuJ3Qgc2lnbiB5b3UgaW4iLCJjb3VsZCBub3Qgc2lnbiIsImNvdWxkbid0IHZlcmlmeSIsInRyeSBhbm90aGVyIHdheSIsImdldCBhIHZlcmlmaWNhdGlvbiBjb2RlIiwiZW50ZXIgdGhlIGNvZGUiLCJjaGVjayB5b3VyIGVtYWlsIiwidmVyaWZ5IHlvdXIgaWRlbnRpdHkiLCIyLXN0ZXAiLCJ0d28tc3RlcCIsInNlY3VyaXR5IGNvZGUiLCJ3cm9uZyBwYXNzd29yZCJdKToKICAgICAgICBwcmludCgnYXBwLXZlcmlmeS1vci1ibG9jaycsZmlsZT1zeXMuc3RkZXJyLGZsdXNoPVRydWUpOyBicmVhawogICAgdGFwcGVkPUZhbHNlCiAgICBpZiBFTUFJTCBpbiB4IGFuZCB0YXBfdGV4dCh4LEVNQUlMKToKICAgICAgICBwcmludCgnYXBwLXRhcHBlZC1zYXZlZC1hY2NvdW50JyxmaWxlPXN5cy5zdGRlcnIsZmx1c2g9VHJ1ZSk7IHRhcHBlZD1UcnVlCiAgICBlbHNlOgogICAgICAgIGZvciBwYXQgaW4gWydTaWduIGluJywnQ29udGludWUgYXMnLCdDb250aW51ZScsJ0kgYWdyZWUnLCdBY2NlcHQnLCdBbGxvdycsJ09LJywnTmV4dCcsJ1NraXAnLCdOb3Qgbm93J106CiAgICAgICAgICAgIGlmIHRhcF90ZXh0KHgscGF0LGV4YWN0PVRydWUpOgogICAgICAgICAgICAgICAgcHJpbnQoJ2FwcC10YXBwZWQnLHBhdCxmaWxlPXN5cy5zdGRlcnIsZmx1c2g9VHJ1ZSk7IHRhcHBlZD1UcnVlOyBicmVhawogICAgaWYgbm90IHRhcHBlZCBhbmQgaSBpbiAoNiwxNCwyMik6CiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ2lucHV0JywndGFwJywnNTQwJywnMjAyOSddKQogICAgdGltZS5zbGVlcCg4IGlmIHRhcHBlZCBlbHNlIDEwKQpwcmludChzaWduZWQpClBZRU9GNQopClNJR05FRD0kKGVjaG8gIiRTSUdORUQiIHwgdGFpbCAtMSkKcm0gLWYgL3RtcC91aS54bWwKZWNobyAic2lnbmVkPSRTSUdORUQiCmVjaG8gIiRTSUdORUQiID4gcmVzdWx0cy1hdXRvL3NpZ25lZC50eHQKaWYgWyAiJFNJR05FRCIgPSAiMSIgXTsgdGhlbgogIGVjaG8gY291bnRpbmcgPiByZXN1bHRzLWF1dG8vc3RhZ2UudHh0CiAgc2xlZXAgMwogIGFkYiBleGVjLW91dCBzY3JlZW5jYXAgLXAgPiByZXN1bHRzLWF1dG8vc2hvdC1ob21lLnBuZwogIHB5dGhvbjMgLSA8PCdQWUVPRjYnCmltcG9ydCByZSwgc3VicHJvY2VzcywgdGltZQpzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3NoZWxsJywndWlhdXRvbWF0b3InLCdkdW1wJywnL3NkY2FyZC91aS54bWwnXSxjYXB0dXJlX291dHB1dD1UcnVlKQpzdWJwcm9jZXNzLnJ1bihbJ2FkYicsJ3B1bGwnLCcvc2RjYXJkL3VpLnhtbCcsJ3Jlc3VsdHMtYXV0by91aS1ob21lLnhtbCddLGNhcHR1cmVfb3V0cHV0PVRydWUpCng9b3BlbigncmVzdWx0cy1hdXRvL3VpLWhvbWUueG1sJykucmVhZCgpCm09cmUuc2VhcmNoKHIndGV4dD0iQ29tcGFueSJbXj5dKmJvdW5kcz0iXFsoXGQrKSwoXGQrKVxdXFsoXGQrKSwoXGQrKVxdIicseCkKaWYgbToKICAgIGEsYixjLGQ9bWFwKGludCxtLmdyb3VwcygpKQogICAgc3VicHJvY2Vzcy5ydW4oWydhZGInLCdzaGVsbCcsJ2lucHV0JywndGFwJyxzdHIoKGErYykvLzIpLHN0cigoYitkKS8vMildKQp0aW1lLnNsZWVwKDgpClBZRU9GNgogIGZvciBpIGluICQoc2VxIC13IDAgNTkpOyBkbwogICAgYWRiIGV4ZWMtb3V0IHNjcmVlbmNhcCAtcCA+IHJlc3VsdHMtYXV0by9zaG90LWNvbXBhbnktJGkucG5nCiAgICBhZGIgc2hlbGwgdWlhdXRvbWF0b3IgZHVtcCAvc2RjYXJkL3VpLnhtbCA+L2Rldi9udWxsIDI+JjEKICAgIGFkYiBwdWxsIC9zZGNhcmQvdWkueG1sIHJlc3VsdHMtYXV0by91aS1jb21wYW55LSRpLnhtbCA+L2Rldi9udWxsIDI+JjEKICAgIGFkYiBzaGVsbCBpbnB1dCBzd2lwZSA1NDAgMTg1MCA1NDAgNDUwIDUwMAogICAgc2xlZXAgMQogIGRvbmUKICBlY2hvIGNvdW50aW5nLWNhcHR1cmVkCmVsc2UKICBlY2hvIGFwcC1ibG9ja2VkID4gcmVzdWx0cy1hdXRvL3N0YWdlLnR4dAogIGNhcHR1cmVfc2FmZSBhcHAtcG9zdHBhc3MKZmkKcHVibGlzaAo=
+#!/bin/bash
+# Amr route 2026-12-19: normal system sign-in first (Play Store image),
+# verify account saved in emulator, then app sign-in with saved account.
+# Password only via RSA ciphertext, decrypted /tmp, typed, shredded.
+set +x
+export ANDROID_HOME=${ANDROID_HOME:-$ANDROID_SDK_ROOT}
+export PATH=$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH
+rm -rf derma-review/results-auto; mkdir -p derma-review/results-auto $HOME/.android/avd
+export ANDROID_AVD_HOME=$HOME/.android/avd
+cd derma-review
+echo system-signin > results-auto/stage.txt
+curl -sL -A 'Mozilla/5.0' -o app.xapk 'https://d.apkpure.net/b/XAPK/maaty.edu.derma_cosmetics?version=latest'
+unzip -oq app.xapk
+yes | sdkmanager --licenses >/dev/null 2>&1 || true
+ls $ANDROID_HOME/system-images/android-34/google_apis_playstore >/dev/null 2>&1 || sdkmanager 'system-images;android-34;google_apis_playstore;x86_64' 'platform-tools' 'emulator' >/dev/null
+echo no | avdmanager create avd -n review -k 'system-images;android-34;google_apis_playstore;x86_64' -d pixel_6 --force >/dev/null
+sudo chmod 666 /dev/kvm || true
+emulator -avd review -no-window -no-audio -gpu angle_indirect -no-snapshot -wipe-data -no-boot-anim >/tmp/emu.log 2>&1 &
+timeout 180 adb wait-for-device || { echo no-device; tail -30 /tmp/emu.log; exit 1; }
+for i in $(seq 1 48); do
+  B=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
+  [ "$B" = "1" ] && break; sleep 5
+done
+echo boot-done
+adb shell settings put secure user_setup_complete 1 >/dev/null 2>&1 || true
+adb shell settings put global device_provisioned 1 >/dev/null 2>&1 || true
+sleep 5
+adb shell pm list packages com.android.vending > results-auto/playstore-pkg.txt 2>/dev/null || true
+cat results-auto/playstore-pkg.txt
+adb shell am start -a android.settings.ADD_ACCOUNT_SETTINGS --esa account_types com.google >/dev/null 2>&1 || adb shell am start -a android.settings.SYNC_SETTINGS >/dev/null 2>&1
+sleep 8
+python3 - <<'PYEOF'
+import re, subprocess, time
+EMAIL='amr.elsayed.dermacosmetics@gmail.com'
+def dump():
+    subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+    subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
+    try: return open('/tmp/ui.xml').read()
+    except Exception: return ''
+def tap_text(x,pat,exact=False):
+    if exact:
+        m=re.search(r'text="'+re.escape(pat)+r'"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+    else:
+        m=re.search(r'text="[^"]*'+pat+r'[^"]*"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x,re.I)
+    if m:
+        a,b,c,d=map(int,m.groups())
+        subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); return True
+    return False
+for i in range(36):
+    x=dump(); texts=re.findall(r'text="([^"]+)"',x)
+    print('sys-wait',i,texts[:12],flush=True)
+    if 'Email or phone' in x or 'Use your Google Account' in x or EMAIL in x:
+        break
+    if 'Checking info' in x:
+        time.sleep(5); continue
+    tapped=False
+    for pat in ['Google','Add account','Sign in','Get started','Start','Skip','Not now',"Don't copy",'Set up offline','Continue']:
+        if tap_text(x,pat,exact=True):
+            print('sys-tapped',pat,flush=True); tapped=True; break
+    if not tapped and i in (8,16,24):
+        subprocess.run(['adb','shell','am','start','-a','android.settings.ADD_ACCOUNT_SETTINGS','--esa','account_types','com.google'],capture_output=True)
+    time.sleep(5)
+filled=False
+for attempt in range(6):
+    x=dump()
+    if EMAIL in x:
+        filled=True; break
+    m=re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+    if not m:
+        time.sleep(3); continue
+    a,b,c,d=map(int,m.groups())
+    subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(2)
+    subprocess.run(['adb','shell','input','keycombination','113','29']); time.sleep(1)
+    subprocess.run(['adb','shell','input','keyevent','67']); time.sleep(1)
+    subprocess.run(['adb','shell','input','text',EMAIL]); time.sleep(3)
+    x=dump(); print('sys-prefill',attempt,'ok',EMAIL in x,flush=True)
+    if EMAIL in x:
+        filled=True; break
+print('sys-email-filled',filled,flush=True)
+if filled:
+    subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(2)
+    x=dump()
+    if EMAIL in x and not tap_text(x,'Next',exact=True):
+        subprocess.run(['adb','shell','input','keyevent','66'])
+    time.sleep(12)
+    x=dump(); print('sys-password-screen-email-visible',EMAIL in x,flush=True)
+PYEOF
+adb exec-out screencap -p > results-auto/shot-sys-prefill.png
+rm -f /tmp/ui.xml
+openssl genrsa -out /tmp/ci-key.pem 2048 >/dev/null 2>&1
+openssl rsa -in /tmp/ci-key.pem -pubout -out results-auto/ci-pub.pem >/dev/null 2>&1
+rm -f results-auto/pass.enc.b64
+cd ..
+git config user.name review-bot; git config user.email review-bot@users.noreply.github.com
+git add derma-review/results-auto/ci-pub.pem derma-review/results-auto/shot-sys-prefill.png derma-review/results-auto/stage.txt derma-review/results-auto/playstore-pkg.txt
+git commit -qm 'system signin session pubkey' || true
+git push -q origin HEAD:derma-review || true
+cd derma-review
+echo pubkey-published
+for i in $(seq 1 36); do
+  git -C .. fetch -q origin derma-review 2>/dev/null || true
+  if git -C .. cat-file -e origin/derma-review:derma-review/results-auto/pass.enc.b64 2>/dev/null; then
+    git -C .. show origin/derma-review:derma-review/results-auto/pass.enc.b64 > /tmp/pass.enc.b64
+    break
+  fi
+  sleep 20
+done
+publish() {
+  cd ..
+  git fetch -q origin derma-review || true
+  git reset -q --mixed origin/derma-review || true
+  git add -A derma-review/results-auto
+  git commit -qm 'system signin counting results' || true
+  git push -q origin HEAD:derma-review || true
+  echo done
+}
+if [ ! -s /tmp/pass.enc.b64 ]; then echo no-ciphertext; echo 0 > results-auto/signed.txt; echo no-ciphertext > results-auto/stage.txt; publish; exit 0; fi
+base64 -d /tmp/pass.enc.b64 > /tmp/pass.enc
+openssl pkeyutl -decrypt -inkey /tmp/ci-key.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/pass.enc -out /tmp/pass.txt
+python3 - <<'PYEOF2'
+import re, subprocess, time
+pw=open('/tmp/pass.txt').read().strip()
+def dump():
+    subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+    subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
+    try: return open('/tmp/ui.xml').read()
+    except Exception: return ''
+x=dump()
+m=re.search(r'password="true"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x) or re.search(r'class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+if m:
+    a,b,c,d=map(int,m.groups())
+    subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); time.sleep(2)
+subprocess.run(['adb','shell','input','keycombination','113','29']); time.sleep(1)
+subprocess.run(['adb','shell','input','keyevent','67']); time.sleep(1)
+subprocess.run(['adb','shell','input','text',pw]); time.sleep(2)
+subprocess.run(['adb','shell','input','keyevent','4']); time.sleep(2)
+x=dump()
+m=re.search(r'text="Next"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+if m:
+    a,b,c,d=map(int,m.groups()); subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)])
+else:
+    subprocess.run(['adb','shell','input','keyevent','66'])
+print('sys-password-submitted',flush=True)
+PYEOF2
+shred -u /tmp/pass.txt /tmp/pass.enc /tmp/pass.enc.b64 /tmp/ci-key.pem 2>/dev/null || rm -f /tmp/pass.txt /tmp/pass.enc /tmp/pass.enc.b64 /tmp/ci-key.pem
+rm -f /tmp/ui.xml
+SYS=$(python3 - <<'PYEOF3'
+import re, subprocess, time, sys
+EMAIL='amr.elsayed.dermacosmetics@gmail.com'
+def dump():
+    subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+    subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
+    try: return open('/tmp/ui.xml').read()
+    except Exception: return ''
+def tap_text(x,pat):
+    m=re.search(r'text="'+re.escape(pat)+r'"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+    if m:
+        a,b,c,d=map(int,m.groups())
+        subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); return True
+    return False
+def account_saved():
+    r=subprocess.run(['adb','shell','dumpsys','account'],capture_output=True,text=True)
+    return EMAIL in (r.stdout or '')
+saved=0
+for i in range(42):
+    if account_saved():
+        saved=1; print('account-saved-dumpsys',file=sys.stderr,flush=True); break
+    x=dump(); texts=re.findall(r'text="([^"]+)"',x)
+    print('sys-postpass',i,texts[:14],file=sys.stderr,flush=True)
+    joined=' '.join(texts).lower()
+    if any(k in joined for k in ["couldn't sign you in","could not sign","couldn't verify","try another way","get a verification code","enter the code","check your email","recovery email","verify your identity","2-step","two-step","security code","confirm your recovery","wrong password","incorrect password"]):
+        print('sys-verify-or-block',file=sys.stderr,flush=True); break
+    tapped=False
+    for pat in ['I agree','Accept','Continue','More','Next','Skip','Not now','OK','Allow','Turn on','Done']:
+        if pat in texts and tap_text(x,pat):
+            print('sys-tapped',pat,file=sys.stderr,flush=True); tapped=True; break
+    time.sleep(8 if tapped else 10)
+if not saved and account_saved():
+    saved=1
+print(saved)
+PYEOF3
+)
+SYS=$(echo "$SYS" | tail -1)
+rm -f /tmp/ui.xml
+echo "sys-saved=$SYS"
+echo "$SYS" > results-auto/sys-saved.txt
+capture_safe() {
+  python3 - "$1" <<'PYEOF4'
+import subprocess, sys
+name=sys.argv[1]
+subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
+try: x=open('/tmp/ui.xml').read()
+except Exception: x=''
+low=x.lower()
+if 'password="true"' in x or 'enter your password' in low:
+    print(name+'-capture-skipped-password-screen')
+else:
+    open('results-auto/ui-'+name+'.xml','w').write(x)
+    with open('results-auto/shot-'+name+'.png','wb') as f:
+        subprocess.run(['adb','exec-out','screencap','-p'],stdout=f)
+    print(name+'-captured')
+PYEOF4
+  rm -f /tmp/ui.xml
+}
+if [ "$SYS" != "1" ]; then
+  echo system-blocked > results-auto/stage.txt
+  echo 0 > results-auto/signed.txt
+  capture_safe sys-postpass
+  publish
+  exit 0
+fi
+adb shell am start -a android.settings.SYNC_SETTINGS >/dev/null 2>&1
+sleep 6
+capture_safe accounts-saved
+echo app-signin > results-auto/stage.txt
+adb install-multiple -r -g maaty.edu.derma_cosmetics.apk config.en.apk config.mdpi.apk config.fr.apk config.arm64_v8a.apk >/dev/null
+adb shell monkey -p maaty.edu.derma_cosmetics -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
+sleep 18
+SIGNED=$(python3 - <<'PYEOF5'
+import re, subprocess, time, sys
+EMAIL='amr.elsayed.dermacosmetics@gmail.com'
+def dump():
+    subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+    subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
+    try: return open('/tmp/ui.xml').read()
+    except Exception: return ''
+def tap_text(x,pat,exact=False):
+    if exact:
+        m=re.search(r'text="'+re.escape(pat)+r'"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+    else:
+        m=re.search(r'text="[^"]*'+re.escape(pat)+r'[^"]*"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x,re.I)
+    if m:
+        a,b,c,d=map(int,m.groups())
+        subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)]); return True
+    return False
+signed=0
+for i in range(48):
+    x=dump(); texts=re.findall(r'text="([^"]+)"',x)
+    print('app',i,texts[:14],file=sys.stderr,flush=True)
+    if 'Company' in texts and 'Skin' in texts:
+        signed=1; break
+    joined=' '.join(texts).lower()
+    if any(k in joined for k in ["couldn't sign you in","could not sign","couldn't verify","try another way","get a verification code","enter the code","check your email","verify your identity","2-step","two-step","security code","wrong password"]):
+        print('app-verify-or-block',file=sys.stderr,flush=True); break
+    tapped=False
+    if EMAIL in x and tap_text(x,EMAIL):
+        print('app-tapped-saved-account',file=sys.stderr,flush=True); tapped=True
+    else:
+        for pat in ['Sign in','Continue as','Continue','I agree','Accept','Allow','OK','Next','Skip','Not now']:
+            if tap_text(x,pat,exact=True):
+                print('app-tapped',pat,file=sys.stderr,flush=True); tapped=True; break
+    if not tapped and i in (6,14,22):
+        subprocess.run(['adb','shell','input','tap','540','2029'])
+    time.sleep(8 if tapped else 10)
+print(signed)
+PYEOF5
+)
+SIGNED=$(echo "$SIGNED" | tail -1)
+rm -f /tmp/ui.xml
+echo "signed=$SIGNED"
+echo "$SIGNED" > results-auto/signed.txt
+if [ "$SIGNED" = "1" ]; then
+  echo counting > results-auto/stage.txt
+  sleep 3
+  adb exec-out screencap -p > results-auto/shot-home.png
+  python3 - <<'PYEOF6'
+import re, subprocess, time
+subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+subprocess.run(['adb','pull','/sdcard/ui.xml','results-auto/ui-home.xml'],capture_output=True)
+x=open('results-auto/ui-home.xml').read()
+m=re.search(r'text="Company"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+if m:
+    a,b,c,d=map(int,m.groups())
+    subprocess.run(['adb','shell','input','tap',str((a+c)//2),str((b+d)//2)])
+time.sleep(8)
+PYEOF6
+  for i in $(seq -w 0 59); do
+    adb exec-out screencap -p > results-auto/shot-company-$i.png
+    adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+    adb pull /sdcard/ui.xml results-auto/ui-company-$i.xml >/dev/null 2>&1
+    adb shell input swipe 540 1850 540 450 500
+    sleep 1
+  done
+  echo counting-captured
+else
+  echo app-blocked > results-auto/stage.txt
+  capture_safe app-postpass
+fi
+publish
