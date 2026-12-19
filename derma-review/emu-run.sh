@@ -171,6 +171,9 @@ for i in range(42):
         signed=1; break
     if any('wrong password' in t.lower() or 'incorrect' in t.lower() for t in texts):
         print('password-rejected',file=sys.stderr,flush=True); break
+    joined=' '.join(texts).lower()
+    if any(k in joined for k in ["verify it's you","confirm it's you","couldn't sign you in","could not sign","try another way","get a verification code","enter the code","check your email","recovery email","verify your identity","2-step","two-step","security code","confirm your recovery","couldn't verify"]):
+        print('verify-prompt',file=sys.stderr,flush=True); break
     tapped=False
     for pat in ['I agree','Accept','Continue','Get started','Allow','OK','Next','Skip','Not now']:
         if pat in texts and tap_text(x,pat):
@@ -206,6 +209,25 @@ PY
   echo counting-captured
 fi
 echo "$SIGNED" > results-auto/signed.txt
+if [ "$SIGNED" != "1" ]; then
+  # Capture post-password prompt ONLY if no password field/text is present.
+  python3 - <<'PY4'
+import subprocess
+subprocess.run(['adb','shell','uiautomator','dump','/sdcard/ui.xml'],capture_output=True)
+subprocess.run(['adb','pull','/sdcard/ui.xml','/tmp/ui.xml'],capture_output=True)
+try: x=open('/tmp/ui.xml').read()
+except Exception: x=''
+low=x.lower()
+if 'password="true"' in x or 'enter your password' in low or 'كلمة المرور' in x:
+    print('postpass-capture-skipped-password-screen')
+else:
+    open('results-auto/ui-postpass.xml','w').write(x)
+    with open('results-auto/shot-postpass.png','wb') as f:
+        subprocess.run(['adb','exec-out','screencap','-p'],stdout=f)
+    print('postpass-captured')
+PY4
+  rm -f /tmp/ui.xml
+fi
 cd ..
 git fetch -q origin derma-review || true
 git reset -q --mixed origin/derma-review || true
