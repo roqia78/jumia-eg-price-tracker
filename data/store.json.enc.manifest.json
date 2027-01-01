@@ -1,15 +1,15 @@
 {
   "format": "enc-split-1",
   "original_name": "store.json.enc",
-  "total_size": 4685629,
-  "sha256": "d76757e671a383e70ecc03473cc487498cb137e8937454cdf08f6b480b3ea538",
+  "total_size": 4686731,
+  "sha256": "df7e23dae0688c1888d61b841590c900ed62925f3bf8f8528e8c4bd45ea54922",
   "part_size": 26214400,
   "parts": [
     {
       "index": 1,
       "file": "store.json.enc.part001",
-      "size": 4685629,
-      "sha256": "d76757e671a383e70ecc03473cc487498cb137e8937454cdf08f6b480b3ea538"
+      "size": 4686731,
+      "sha256": "df7e23dae0688c1888d61b841590c900ed62925f3bf8f8528e8c4bd45ea54922"
     }
   ]
 }
